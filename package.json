@@ -2,7 +2,7 @@
   "name": "tkwind",
   "displayName": "tkwind",
   "description": "Autocomplete, hover docs and typo warnings for tkwind class strings in Python.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "devstorm",
   "license": "MIT",
   "icon": "icon.png",
@@ -61,5 +61,9 @@
   "devDependencies": {
     "@vscode/vsce": "^4.1.1",
     "@vscode/test-electron": "^3.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AhmedSamehGad/tkwind-vscode.git"
   }
 }
