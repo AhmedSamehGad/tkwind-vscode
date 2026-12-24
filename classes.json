@@ -1,0 +1,12522 @@
+{
+ "arbitrary_prefixes": [
+  "bg",
+  "border",
+  "fg",
+  "gap",
+  "h",
+  "rounded",
+  "text",
+  "w"
+ ],
+ "classes": {
+  "bg-amber-100": {
+   "props": {
+    "bg": "#fef3c7"
+   },
+   "text": [
+    "Background colour #fef3c7"
+   ]
+  },
+  "bg-amber-200": {
+   "props": {
+    "bg": "#fde68a"
+   },
+   "text": [
+    "Background colour #fde68a"
+   ]
+  },
+  "bg-amber-300": {
+   "props": {
+    "bg": "#fcd34d"
+   },
+   "text": [
+    "Background colour #fcd34d"
+   ]
+  },
+  "bg-amber-400": {
+   "props": {
+    "bg": "#fbbf24"
+   },
+   "text": [
+    "Background colour #fbbf24"
+   ]
+  },
+  "bg-amber-50": {
+   "props": {
+    "bg": "#fffbeb"
+   },
+   "text": [
+    "Background colour #fffbeb"
+   ]
+  },
+  "bg-amber-500": {
+   "props": {
+    "bg": "#f59e0b"
+   },
+   "text": [
+    "Background colour #f59e0b"
+   ]
+  },
+  "bg-amber-600": {
+   "props": {
+    "bg": "#d97706"
+   },
+   "text": [
+    "Background colour #d97706"
+   ]
+  },
+  "bg-amber-700": {
+   "props": {
+    "bg": "#b45309"
+   },
+   "text": [
+    "Background colour #b45309"
+   ]
+  },
+  "bg-amber-800": {
+   "props": {
+    "bg": "#92400e"
+   },
+   "text": [
+    "Background colour #92400e"
+   ]
+  },
+  "bg-amber-900": {
+   "props": {
+    "bg": "#78350f"
+   },
+   "text": [
+    "Background colour #78350f"
+   ]
+  },
+  "bg-amber-950": {
+   "props": {
+    "bg": "#451a03"
+   },
+   "text": [
+    "Background colour #451a03"
+   ]
+  },
+  "bg-black": {
+   "props": {
+    "bg": "#000000"
+   },
+   "text": [
+    "Background colour #000000"
+   ]
+  },
+  "bg-blue-100": {
+   "props": {
+    "bg": "#dbeafe"
+   },
+   "text": [
+    "Background colour #dbeafe"
+   ]
+  },
+  "bg-blue-200": {
+   "props": {
+    "bg": "#bfdbfe"
+   },
+   "text": [
+    "Background colour #bfdbfe"
+   ]
+  },
+  "bg-blue-300": {
+   "props": {
+    "bg": "#93c5fd"
+   },
+   "text": [
+    "Background colour #93c5fd"
+   ]
+  },
+  "bg-blue-400": {
+   "props": {
+    "bg": "#60a5fa"
+   },
+   "text": [
+    "Background colour #60a5fa"
+   ]
+  },
+  "bg-blue-50": {
+   "props": {
+    "bg": "#eff6ff"
+   },
+   "text": [
+    "Background colour #eff6ff"
+   ]
+  },
+  "bg-blue-500": {
+   "props": {
+    "bg": "#3b82f6"
+   },
+   "text": [
+    "Background colour #3b82f6"
+   ]
+  },
+  "bg-blue-600": {
+   "props": {
+    "bg": "#2563eb"
+   },
+   "text": [
+    "Background colour #2563eb"
+   ]
+  },
+  "bg-blue-700": {
+   "props": {
+    "bg": "#1d4ed8"
+   },
+   "text": [
+    "Background colour #1d4ed8"
+   ]
+  },
+  "bg-blue-800": {
+   "props": {
+    "bg": "#1e40af"
+   },
+   "text": [
+    "Background colour #1e40af"
+   ]
+  },
+  "bg-blue-900": {
+   "props": {
+    "bg": "#1e3a8a"
+   },
+   "text": [
+    "Background colour #1e3a8a"
+   ]
+  },
+  "bg-blue-950": {
+   "props": {
+    "bg": "#172554"
+   },
+   "text": [
+    "Background colour #172554"
+   ]
+  },
+  "bg-cyan-100": {
+   "props": {
+    "bg": "#cffafe"
+   },
+   "text": [
+    "Background colour #cffafe"
+   ]
+  },
+  "bg-cyan-200": {
+   "props": {
+    "bg": "#a5f3fc"
+   },
+   "text": [
+    "Background colour #a5f3fc"
+   ]
+  },
+  "bg-cyan-300": {
+   "props": {
+    "bg": "#67e8f9"
+   },
+   "text": [
+    "Background colour #67e8f9"
+   ]
+  },
+  "bg-cyan-400": {
+   "props": {
+    "bg": "#22d3ee"
+   },
+   "text": [
+    "Background colour #22d3ee"
+   ]
+  },
+  "bg-cyan-50": {
+   "props": {
+    "bg": "#ecfeff"
+   },
+   "text": [
+    "Background colour #ecfeff"
+   ]
+  },
+  "bg-cyan-500": {
+   "props": {
+    "bg": "#06b6d4"
+   },
+   "text": [
+    "Background colour #06b6d4"
+   ]
+  },
+  "bg-cyan-600": {
+   "props": {
+    "bg": "#0891b2"
+   },
+   "text": [
+    "Background colour #0891b2"
+   ]
+  },
+  "bg-cyan-700": {
+   "props": {
+    "bg": "#0e7490"
+   },
+   "text": [
+    "Background colour #0e7490"
+   ]
+  },
+  "bg-cyan-800": {
+   "props": {
+    "bg": "#155e75"
+   },
+   "text": [
+    "Background colour #155e75"
+   ]
+  },
+  "bg-cyan-900": {
+   "props": {
+    "bg": "#164e63"
+   },
+   "text": [
+    "Background colour #164e63"
+   ]
+  },
+  "bg-cyan-950": {
+   "props": {
+    "bg": "#083344"
+   },
+   "text": [
+    "Background colour #083344"
+   ]
+  },
+  "bg-emerald-100": {
+   "props": {
+    "bg": "#d1fae5"
+   },
+   "text": [
+    "Background colour #d1fae5"
+   ]
+  },
+  "bg-emerald-200": {
+   "props": {
+    "bg": "#a7f3d0"
+   },
+   "text": [
+    "Background colour #a7f3d0"
+   ]
+  },
+  "bg-emerald-300": {
+   "props": {
+    "bg": "#6ee7b7"
+   },
+   "text": [
+    "Background colour #6ee7b7"
+   ]
+  },
+  "bg-emerald-400": {
+   "props": {
+    "bg": "#34d399"
+   },
+   "text": [
+    "Background colour #34d399"
+   ]
+  },
+  "bg-emerald-50": {
+   "props": {
+    "bg": "#ecfdf5"
+   },
+   "text": [
+    "Background colour #ecfdf5"
+   ]
+  },
+  "bg-emerald-500": {
+   "props": {
+    "bg": "#10b981"
+   },
+   "text": [
+    "Background colour #10b981"
+   ]
+  },
+  "bg-emerald-600": {
+   "props": {
+    "bg": "#059669"
+   },
+   "text": [
+    "Background colour #059669"
+   ]
+  },
+  "bg-emerald-700": {
+   "props": {
+    "bg": "#047857"
+   },
+   "text": [
+    "Background colour #047857"
+   ]
+  },
+  "bg-emerald-800": {
+   "props": {
+    "bg": "#065f46"
+   },
+   "text": [
+    "Background colour #065f46"
+   ]
+  },
+  "bg-emerald-900": {
+   "props": {
+    "bg": "#064e3b"
+   },
+   "text": [
+    "Background colour #064e3b"
+   ]
+  },
+  "bg-emerald-950": {
+   "props": {
+    "bg": "#022c22"
+   },
+   "text": [
+    "Background colour #022c22"
+   ]
+  },
+  "bg-fuchsia-100": {
+   "props": {
+    "bg": "#fae8ff"
+   },
+   "text": [
+    "Background colour #fae8ff"
+   ]
+  },
+  "bg-fuchsia-200": {
+   "props": {
+    "bg": "#f5d0fe"
+   },
+   "text": [
+    "Background colour #f5d0fe"
+   ]
+  },
+  "bg-fuchsia-300": {
+   "props": {
+    "bg": "#f0abfc"
+   },
+   "text": [
+    "Background colour #f0abfc"
+   ]
+  },
+  "bg-fuchsia-400": {
+   "props": {
+    "bg": "#e879f9"
+   },
+   "text": [
+    "Background colour #e879f9"
+   ]
+  },
+  "bg-fuchsia-50": {
+   "props": {
+    "bg": "#fdf4ff"
+   },
+   "text": [
+    "Background colour #fdf4ff"
+   ]
+  },
+  "bg-fuchsia-500": {
+   "props": {
+    "bg": "#d946ef"
+   },
+   "text": [
+    "Background colour #d946ef"
+   ]
+  },
+  "bg-fuchsia-600": {
+   "props": {
+    "bg": "#c026d3"
+   },
+   "text": [
+    "Background colour #c026d3"
+   ]
+  },
+  "bg-fuchsia-700": {
+   "props": {
+    "bg": "#a21caf"
+   },
+   "text": [
+    "Background colour #a21caf"
+   ]
+  },
+  "bg-fuchsia-800": {
+   "props": {
+    "bg": "#86198f"
+   },
+   "text": [
+    "Background colour #86198f"
+   ]
+  },
+  "bg-fuchsia-900": {
+   "props": {
+    "bg": "#701a75"
+   },
+   "text": [
+    "Background colour #701a75"
+   ]
+  },
+  "bg-fuchsia-950": {
+   "props": {
+    "bg": "#4a044e"
+   },
+   "text": [
+    "Background colour #4a044e"
+   ]
+  },
+  "bg-gray-100": {
+   "props": {
+    "bg": "#f3f4f6"
+   },
+   "text": [
+    "Background colour #f3f4f6"
+   ]
+  },
+  "bg-gray-200": {
+   "props": {
+    "bg": "#e5e7eb"
+   },
+   "text": [
+    "Background colour #e5e7eb"
+   ]
+  },
+  "bg-gray-300": {
+   "props": {
+    "bg": "#d1d5db"
+   },
+   "text": [
+    "Background colour #d1d5db"
+   ]
+  },
+  "bg-gray-400": {
+   "props": {
+    "bg": "#9ca3af"
+   },
+   "text": [
+    "Background colour #9ca3af"
+   ]
+  },
+  "bg-gray-50": {
+   "props": {
+    "bg": "#f9fafb"
+   },
+   "text": [
+    "Background colour #f9fafb"
+   ]
+  },
+  "bg-gray-500": {
+   "props": {
+    "bg": "#6b7280"
+   },
+   "text": [
+    "Background colour #6b7280"
+   ]
+  },
+  "bg-gray-600": {
+   "props": {
+    "bg": "#4b5563"
+   },
+   "text": [
+    "Background colour #4b5563"
+   ]
+  },
+  "bg-gray-700": {
+   "props": {
+    "bg": "#374151"
+   },
+   "text": [
+    "Background colour #374151"
+   ]
+  },
+  "bg-gray-800": {
+   "props": {
+    "bg": "#1f2937"
+   },
+   "text": [
+    "Background colour #1f2937"
+   ]
+  },
+  "bg-gray-900": {
+   "props": {
+    "bg": "#111827"
+   },
+   "text": [
+    "Background colour #111827"
+   ]
+  },
+  "bg-gray-950": {
+   "props": {
+    "bg": "#030712"
+   },
+   "text": [
+    "Background colour #030712"
+   ]
+  },
+  "bg-green-100": {
+   "props": {
+    "bg": "#dcfce7"
+   },
+   "text": [
+    "Background colour #dcfce7"
+   ]
+  },
+  "bg-green-200": {
+   "props": {
+    "bg": "#bbf7d0"
+   },
+   "text": [
+    "Background colour #bbf7d0"
+   ]
+  },
+  "bg-green-300": {
+   "props": {
+    "bg": "#86efac"
+   },
+   "text": [
+    "Background colour #86efac"
+   ]
+  },
+  "bg-green-400": {
+   "props": {
+    "bg": "#4ade80"
+   },
+   "text": [
+    "Background colour #4ade80"
+   ]
+  },
+  "bg-green-50": {
+   "props": {
+    "bg": "#f0fdf4"
+   },
+   "text": [
+    "Background colour #f0fdf4"
+   ]
+  },
+  "bg-green-500": {
+   "props": {
+    "bg": "#22c55e"
+   },
+   "text": [
+    "Background colour #22c55e"
+   ]
+  },
+  "bg-green-600": {
+   "props": {
+    "bg": "#16a34a"
+   },
+   "text": [
+    "Background colour #16a34a"
+   ]
+  },
+  "bg-green-700": {
+   "props": {
+    "bg": "#15803d"
+   },
+   "text": [
+    "Background colour #15803d"
+   ]
+  },
+  "bg-green-800": {
+   "props": {
+    "bg": "#166534"
+   },
+   "text": [
+    "Background colour #166534"
+   ]
+  },
+  "bg-green-900": {
+   "props": {
+    "bg": "#14532d"
+   },
+   "text": [
+    "Background colour #14532d"
+   ]
+  },
+  "bg-green-950": {
+   "props": {
+    "bg": "#052e16"
+   },
+   "text": [
+    "Background colour #052e16"
+   ]
+  },
+  "bg-indigo-100": {
+   "props": {
+    "bg": "#e0e7ff"
+   },
+   "text": [
+    "Background colour #e0e7ff"
+   ]
+  },
+  "bg-indigo-200": {
+   "props": {
+    "bg": "#c7d2fe"
+   },
+   "text": [
+    "Background colour #c7d2fe"
+   ]
+  },
+  "bg-indigo-300": {
+   "props": {
+    "bg": "#a5b4fc"
+   },
+   "text": [
+    "Background colour #a5b4fc"
+   ]
+  },
+  "bg-indigo-400": {
+   "props": {
+    "bg": "#818cf8"
+   },
+   "text": [
+    "Background colour #818cf8"
+   ]
+  },
+  "bg-indigo-50": {
+   "props": {
+    "bg": "#eef2ff"
+   },
+   "text": [
+    "Background colour #eef2ff"
+   ]
+  },
+  "bg-indigo-500": {
+   "props": {
+    "bg": "#6366f1"
+   },
+   "text": [
+    "Background colour #6366f1"
+   ]
+  },
+  "bg-indigo-600": {
+   "props": {
+    "bg": "#4f46e5"
+   },
+   "text": [
+    "Background colour #4f46e5"
+   ]
+  },
+  "bg-indigo-700": {
+   "props": {
+    "bg": "#4338ca"
+   },
+   "text": [
+    "Background colour #4338ca"
+   ]
+  },
+  "bg-indigo-800": {
+   "props": {
+    "bg": "#3730a3"
+   },
+   "text": [
+    "Background colour #3730a3"
+   ]
+  },
+  "bg-indigo-900": {
+   "props": {
+    "bg": "#312e81"
+   },
+   "text": [
+    "Background colour #312e81"
+   ]
+  },
+  "bg-indigo-950": {
+   "props": {
+    "bg": "#1e1b4b"
+   },
+   "text": [
+    "Background colour #1e1b4b"
+   ]
+  },
+  "bg-lime-100": {
+   "props": {
+    "bg": "#ecfccb"
+   },
+   "text": [
+    "Background colour #ecfccb"
+   ]
+  },
+  "bg-lime-200": {
+   "props": {
+    "bg": "#d9f99d"
+   },
+   "text": [
+    "Background colour #d9f99d"
+   ]
+  },
+  "bg-lime-300": {
+   "props": {
+    "bg": "#bef264"
+   },
+   "text": [
+    "Background colour #bef264"
+   ]
+  },
+  "bg-lime-400": {
+   "props": {
+    "bg": "#a3e635"
+   },
+   "text": [
+    "Background colour #a3e635"
+   ]
+  },
+  "bg-lime-50": {
+   "props": {
+    "bg": "#f7fee7"
+   },
+   "text": [
+    "Background colour #f7fee7"
+   ]
+  },
+  "bg-lime-500": {
+   "props": {
+    "bg": "#84cc16"
+   },
+   "text": [
+    "Background colour #84cc16"
+   ]
+  },
+  "bg-lime-600": {
+   "props": {
+    "bg": "#65a30d"
+   },
+   "text": [
+    "Background colour #65a30d"
+   ]
+  },
+  "bg-lime-700": {
+   "props": {
+    "bg": "#4d7c0f"
+   },
+   "text": [
+    "Background colour #4d7c0f"
+   ]
+  },
+  "bg-lime-800": {
+   "props": {
+    "bg": "#3f6212"
+   },
+   "text": [
+    "Background colour #3f6212"
+   ]
+  },
+  "bg-lime-900": {
+   "props": {
+    "bg": "#365314"
+   },
+   "text": [
+    "Background colour #365314"
+   ]
+  },
+  "bg-lime-950": {
+   "props": {
+    "bg": "#1a2e05"
+   },
+   "text": [
+    "Background colour #1a2e05"
+   ]
+  },
+  "bg-neutral-100": {
+   "props": {
+    "bg": "#f5f5f5"
+   },
+   "text": [
+    "Background colour #f5f5f5"
+   ]
+  },
+  "bg-neutral-200": {
+   "props": {
+    "bg": "#e5e5e5"
+   },
+   "text": [
+    "Background colour #e5e5e5"
+   ]
+  },
+  "bg-neutral-300": {
+   "props": {
+    "bg": "#d4d4d4"
+   },
+   "text": [
+    "Background colour #d4d4d4"
+   ]
+  },
+  "bg-neutral-400": {
+   "props": {
+    "bg": "#a3a3a3"
+   },
+   "text": [
+    "Background colour #a3a3a3"
+   ]
+  },
+  "bg-neutral-50": {
+   "props": {
+    "bg": "#fafafa"
+   },
+   "text": [
+    "Background colour #fafafa"
+   ]
+  },
+  "bg-neutral-500": {
+   "props": {
+    "bg": "#737373"
+   },
+   "text": [
+    "Background colour #737373"
+   ]
+  },
+  "bg-neutral-600": {
+   "props": {
+    "bg": "#525252"
+   },
+   "text": [
+    "Background colour #525252"
+   ]
+  },
+  "bg-neutral-700": {
+   "props": {
+    "bg": "#404040"
+   },
+   "text": [
+    "Background colour #404040"
+   ]
+  },
+  "bg-neutral-800": {
+   "props": {
+    "bg": "#262626"
+   },
+   "text": [
+    "Background colour #262626"
+   ]
+  },
+  "bg-neutral-900": {
+   "props": {
+    "bg": "#171717"
+   },
+   "text": [
+    "Background colour #171717"
+   ]
+  },
+  "bg-neutral-950": {
+   "props": {
+    "bg": "#0a0a0a"
+   },
+   "text": [
+    "Background colour #0a0a0a"
+   ]
+  },
+  "bg-orange-100": {
+   "props": {
+    "bg": "#ffedd5"
+   },
+   "text": [
+    "Background colour #ffedd5"
+   ]
+  },
+  "bg-orange-200": {
+   "props": {
+    "bg": "#fed7aa"
+   },
+   "text": [
+    "Background colour #fed7aa"
+   ]
+  },
+  "bg-orange-300": {
+   "props": {
+    "bg": "#fdba74"
+   },
+   "text": [
+    "Background colour #fdba74"
+   ]
+  },
+  "bg-orange-400": {
+   "props": {
+    "bg": "#fb923c"
+   },
+   "text": [
+    "Background colour #fb923c"
+   ]
+  },
+  "bg-orange-50": {
+   "props": {
+    "bg": "#fff7ed"
+   },
+   "text": [
+    "Background colour #fff7ed"
+   ]
+  },
+  "bg-orange-500": {
+   "props": {
+    "bg": "#f97316"
+   },
+   "text": [
+    "Background colour #f97316"
+   ]
+  },
+  "bg-orange-600": {
+   "props": {
+    "bg": "#ea580c"
+   },
+   "text": [
+    "Background colour #ea580c"
+   ]
+  },
+  "bg-orange-700": {
+   "props": {
+    "bg": "#c2410c"
+   },
+   "text": [
+    "Background colour #c2410c"
+   ]
+  },
+  "bg-orange-800": {
+   "props": {
+    "bg": "#9a3412"
+   },
+   "text": [
+    "Background colour #9a3412"
+   ]
+  },
+  "bg-orange-900": {
+   "props": {
+    "bg": "#7c2d12"
+   },
+   "text": [
+    "Background colour #7c2d12"
+   ]
+  },
+  "bg-orange-950": {
+   "props": {
+    "bg": "#431407"
+   },
+   "text": [
+    "Background colour #431407"
+   ]
+  },
+  "bg-pink-100": {
+   "props": {
+    "bg": "#fce7f3"
+   },
+   "text": [
+    "Background colour #fce7f3"
+   ]
+  },
+  "bg-pink-200": {
+   "props": {
+    "bg": "#fbcfe8"
+   },
+   "text": [
+    "Background colour #fbcfe8"
+   ]
+  },
+  "bg-pink-300": {
+   "props": {
+    "bg": "#f9a8d4"
+   },
+   "text": [
+    "Background colour #f9a8d4"
+   ]
+  },
+  "bg-pink-400": {
+   "props": {
+    "bg": "#f472b6"
+   },
+   "text": [
+    "Background colour #f472b6"
+   ]
+  },
+  "bg-pink-50": {
+   "props": {
+    "bg": "#fdf2f8"
+   },
+   "text": [
+    "Background colour #fdf2f8"
+   ]
+  },
+  "bg-pink-500": {
+   "props": {
+    "bg": "#ec4899"
+   },
+   "text": [
+    "Background colour #ec4899"
+   ]
+  },
+  "bg-pink-600": {
+   "props": {
+    "bg": "#db2777"
+   },
+   "text": [
+    "Background colour #db2777"
+   ]
+  },
+  "bg-pink-700": {
+   "props": {
+    "bg": "#be185d"
+   },
+   "text": [
+    "Background colour #be185d"
+   ]
+  },
+  "bg-pink-800": {
+   "props": {
+    "bg": "#9d174d"
+   },
+   "text": [
+    "Background colour #9d174d"
+   ]
+  },
+  "bg-pink-900": {
+   "props": {
+    "bg": "#831843"
+   },
+   "text": [
+    "Background colour #831843"
+   ]
+  },
+  "bg-pink-950": {
+   "props": {
+    "bg": "#500724"
+   },
+   "text": [
+    "Background colour #500724"
+   ]
+  },
+  "bg-purple-100": {
+   "props": {
+    "bg": "#f3e8ff"
+   },
+   "text": [
+    "Background colour #f3e8ff"
+   ]
+  },
+  "bg-purple-200": {
+   "props": {
+    "bg": "#e9d5ff"
+   },
+   "text": [
+    "Background colour #e9d5ff"
+   ]
+  },
+  "bg-purple-300": {
+   "props": {
+    "bg": "#d8b4fe"
+   },
+   "text": [
+    "Background colour #d8b4fe"
+   ]
+  },
+  "bg-purple-400": {
+   "props": {
+    "bg": "#c084fc"
+   },
+   "text": [
+    "Background colour #c084fc"
+   ]
+  },
+  "bg-purple-50": {
+   "props": {
+    "bg": "#faf5ff"
+   },
+   "text": [
+    "Background colour #faf5ff"
+   ]
+  },
+  "bg-purple-500": {
+   "props": {
+    "bg": "#a855f7"
+   },
+   "text": [
+    "Background colour #a855f7"
+   ]
+  },
+  "bg-purple-600": {
+   "props": {
+    "bg": "#9333ea"
+   },
+   "text": [
+    "Background colour #9333ea"
+   ]
+  },
+  "bg-purple-700": {
+   "props": {
+    "bg": "#7e22ce"
+   },
+   "text": [
+    "Background colour #7e22ce"
+   ]
+  },
+  "bg-purple-800": {
+   "props": {
+    "bg": "#6b21a8"
+   },
+   "text": [
+    "Background colour #6b21a8"
+   ]
+  },
+  "bg-purple-900": {
+   "props": {
+    "bg": "#581c87"
+   },
+   "text": [
+    "Background colour #581c87"
+   ]
+  },
+  "bg-purple-950": {
+   "props": {
+    "bg": "#3b0764"
+   },
+   "text": [
+    "Background colour #3b0764"
+   ]
+  },
+  "bg-red-100": {
+   "props": {
+    "bg": "#fee2e2"
+   },
+   "text": [
+    "Background colour #fee2e2"
+   ]
+  },
+  "bg-red-200": {
+   "props": {
+    "bg": "#fecaca"
+   },
+   "text": [
+    "Background colour #fecaca"
+   ]
+  },
+  "bg-red-300": {
+   "props": {
+    "bg": "#fca5a5"
+   },
+   "text": [
+    "Background colour #fca5a5"
+   ]
+  },
+  "bg-red-400": {
+   "props": {
+    "bg": "#f87171"
+   },
+   "text": [
+    "Background colour #f87171"
+   ]
+  },
+  "bg-red-50": {
+   "props": {
+    "bg": "#fef2f2"
+   },
+   "text": [
+    "Background colour #fef2f2"
+   ]
+  },
+  "bg-red-500": {
+   "props": {
+    "bg": "#ef4444"
+   },
+   "text": [
+    "Background colour #ef4444"
+   ]
+  },
+  "bg-red-600": {
+   "props": {
+    "bg": "#dc2626"
+   },
+   "text": [
+    "Background colour #dc2626"
+   ]
+  },
+  "bg-red-700": {
+   "props": {
+    "bg": "#b91c1c"
+   },
+   "text": [
+    "Background colour #b91c1c"
+   ]
+  },
+  "bg-red-800": {
+   "props": {
+    "bg": "#991b1b"
+   },
+   "text": [
+    "Background colour #991b1b"
+   ]
+  },
+  "bg-red-900": {
+   "props": {
+    "bg": "#7f1d1d"
+   },
+   "text": [
+    "Background colour #7f1d1d"
+   ]
+  },
+  "bg-red-950": {
+   "props": {
+    "bg": "#450a0a"
+   },
+   "text": [
+    "Background colour #450a0a"
+   ]
+  },
+  "bg-rose-100": {
+   "props": {
+    "bg": "#ffe4e6"
+   },
+   "text": [
+    "Background colour #ffe4e6"
+   ]
+  },
+  "bg-rose-200": {
+   "props": {
+    "bg": "#fecdd3"
+   },
+   "text": [
+    "Background colour #fecdd3"
+   ]
+  },
+  "bg-rose-300": {
+   "props": {
+    "bg": "#fda4af"
+   },
+   "text": [
+    "Background colour #fda4af"
+   ]
+  },
+  "bg-rose-400": {
+   "props": {
+    "bg": "#fb7185"
+   },
+   "text": [
+    "Background colour #fb7185"
+   ]
+  },
+  "bg-rose-50": {
+   "props": {
+    "bg": "#fff1f2"
+   },
+   "text": [
+    "Background colour #fff1f2"
+   ]
+  },
+  "bg-rose-500": {
+   "props": {
+    "bg": "#f43f5e"
+   },
+   "text": [
+    "Background colour #f43f5e"
+   ]
+  },
+  "bg-rose-600": {
+   "props": {
+    "bg": "#e11d48"
+   },
+   "text": [
+    "Background colour #e11d48"
+   ]
+  },
+  "bg-rose-700": {
+   "props": {
+    "bg": "#be123c"
+   },
+   "text": [
+    "Background colour #be123c"
+   ]
+  },
+  "bg-rose-800": {
+   "props": {
+    "bg": "#9f1239"
+   },
+   "text": [
+    "Background colour #9f1239"
+   ]
+  },
+  "bg-rose-900": {
+   "props": {
+    "bg": "#881337"
+   },
+   "text": [
+    "Background colour #881337"
+   ]
+  },
+  "bg-rose-950": {
+   "props": {
+    "bg": "#4c0519"
+   },
+   "text": [
+    "Background colour #4c0519"
+   ]
+  },
+  "bg-sky-100": {
+   "props": {
+    "bg": "#e0f2fe"
+   },
+   "text": [
+    "Background colour #e0f2fe"
+   ]
+  },
+  "bg-sky-200": {
+   "props": {
+    "bg": "#bae6fd"
+   },
+   "text": [
+    "Background colour #bae6fd"
+   ]
+  },
+  "bg-sky-300": {
+   "props": {
+    "bg": "#7dd3fc"
+   },
+   "text": [
+    "Background colour #7dd3fc"
+   ]
+  },
+  "bg-sky-400": {
+   "props": {
+    "bg": "#38bdf8"
+   },
+   "text": [
+    "Background colour #38bdf8"
+   ]
+  },
+  "bg-sky-50": {
+   "props": {
+    "bg": "#f0f9ff"
+   },
+   "text": [
+    "Background colour #f0f9ff"
+   ]
+  },
+  "bg-sky-500": {
+   "props": {
+    "bg": "#0ea5e9"
+   },
+   "text": [
+    "Background colour #0ea5e9"
+   ]
+  },
+  "bg-sky-600": {
+   "props": {
+    "bg": "#0284c7"
+   },
+   "text": [
+    "Background colour #0284c7"
+   ]
+  },
+  "bg-sky-700": {
+   "props": {
+    "bg": "#0369a1"
+   },
+   "text": [
+    "Background colour #0369a1"
+   ]
+  },
+  "bg-sky-800": {
+   "props": {
+    "bg": "#075985"
+   },
+   "text": [
+    "Background colour #075985"
+   ]
+  },
+  "bg-sky-900": {
+   "props": {
+    "bg": "#0c4a6e"
+   },
+   "text": [
+    "Background colour #0c4a6e"
+   ]
+  },
+  "bg-sky-950": {
+   "props": {
+    "bg": "#082f49"
+   },
+   "text": [
+    "Background colour #082f49"
+   ]
+  },
+  "bg-slate-100": {
+   "props": {
+    "bg": "#f1f5f9"
+   },
+   "text": [
+    "Background colour #f1f5f9"
+   ]
+  },
+  "bg-slate-200": {
+   "props": {
+    "bg": "#e2e8f0"
+   },
+   "text": [
+    "Background colour #e2e8f0"
+   ]
+  },
+  "bg-slate-300": {
+   "props": {
+    "bg": "#cbd5e1"
+   },
+   "text": [
+    "Background colour #cbd5e1"
+   ]
+  },
+  "bg-slate-400": {
+   "props": {
+    "bg": "#94a3b8"
+   },
+   "text": [
+    "Background colour #94a3b8"
+   ]
+  },
+  "bg-slate-50": {
+   "props": {
+    "bg": "#f8fafc"
+   },
+   "text": [
+    "Background colour #f8fafc"
+   ]
+  },
+  "bg-slate-500": {
+   "props": {
+    "bg": "#64748b"
+   },
+   "text": [
+    "Background colour #64748b"
+   ]
+  },
+  "bg-slate-600": {
+   "props": {
+    "bg": "#475569"
+   },
+   "text": [
+    "Background colour #475569"
+   ]
+  },
+  "bg-slate-700": {
+   "props": {
+    "bg": "#334155"
+   },
+   "text": [
+    "Background colour #334155"
+   ]
+  },
+  "bg-slate-800": {
+   "props": {
+    "bg": "#1e293b"
+   },
+   "text": [
+    "Background colour #1e293b"
+   ]
+  },
+  "bg-slate-900": {
+   "props": {
+    "bg": "#0f172a"
+   },
+   "text": [
+    "Background colour #0f172a"
+   ]
+  },
+  "bg-slate-950": {
+   "props": {
+    "bg": "#020617"
+   },
+   "text": [
+    "Background colour #020617"
+   ]
+  },
+  "bg-stone-100": {
+   "props": {
+    "bg": "#f5f5f4"
+   },
+   "text": [
+    "Background colour #f5f5f4"
+   ]
+  },
+  "bg-stone-200": {
+   "props": {
+    "bg": "#e7e5e4"
+   },
+   "text": [
+    "Background colour #e7e5e4"
+   ]
+  },
+  "bg-stone-300": {
+   "props": {
+    "bg": "#d6d3d1"
+   },
+   "text": [
+    "Background colour #d6d3d1"
+   ]
+  },
+  "bg-stone-400": {
+   "props": {
+    "bg": "#a8a29e"
+   },
+   "text": [
+    "Background colour #a8a29e"
+   ]
+  },
+  "bg-stone-50": {
+   "props": {
+    "bg": "#fafaf9"
+   },
+   "text": [
+    "Background colour #fafaf9"
+   ]
+  },
+  "bg-stone-500": {
+   "props": {
+    "bg": "#78716c"
+   },
+   "text": [
+    "Background colour #78716c"
+   ]
+  },
+  "bg-stone-600": {
+   "props": {
+    "bg": "#57534e"
+   },
+   "text": [
+    "Background colour #57534e"
+   ]
+  },
+  "bg-stone-700": {
+   "props": {
+    "bg": "#44403c"
+   },
+   "text": [
+    "Background colour #44403c"
+   ]
+  },
+  "bg-stone-800": {
+   "props": {
+    "bg": "#292524"
+   },
+   "text": [
+    "Background colour #292524"
+   ]
+  },
+  "bg-stone-900": {
+   "props": {
+    "bg": "#1c1917"
+   },
+   "text": [
+    "Background colour #1c1917"
+   ]
+  },
+  "bg-stone-950": {
+   "props": {
+    "bg": "#0c0a09"
+   },
+   "text": [
+    "Background colour #0c0a09"
+   ]
+  },
+  "bg-teal-100": {
+   "props": {
+    "bg": "#ccfbf1"
+   },
+   "text": [
+    "Background colour #ccfbf1"
+   ]
+  },
+  "bg-teal-200": {
+   "props": {
+    "bg": "#99f6e4"
+   },
+   "text": [
+    "Background colour #99f6e4"
+   ]
+  },
+  "bg-teal-300": {
+   "props": {
+    "bg": "#5eead4"
+   },
+   "text": [
+    "Background colour #5eead4"
+   ]
+  },
+  "bg-teal-400": {
+   "props": {
+    "bg": "#2dd4bf"
+   },
+   "text": [
+    "Background colour #2dd4bf"
+   ]
+  },
+  "bg-teal-50": {
+   "props": {
+    "bg": "#f0fdfa"
+   },
+   "text": [
+    "Background colour #f0fdfa"
+   ]
+  },
+  "bg-teal-500": {
+   "props": {
+    "bg": "#14b8a6"
+   },
+   "text": [
+    "Background colour #14b8a6"
+   ]
+  },
+  "bg-teal-600": {
+   "props": {
+    "bg": "#0d9488"
+   },
+   "text": [
+    "Background colour #0d9488"
+   ]
+  },
+  "bg-teal-700": {
+   "props": {
+    "bg": "#0f766e"
+   },
+   "text": [
+    "Background colour #0f766e"
+   ]
+  },
+  "bg-teal-800": {
+   "props": {
+    "bg": "#115e59"
+   },
+   "text": [
+    "Background colour #115e59"
+   ]
+  },
+  "bg-teal-900": {
+   "props": {
+    "bg": "#134e4a"
+   },
+   "text": [
+    "Background colour #134e4a"
+   ]
+  },
+  "bg-teal-950": {
+   "props": {
+    "bg": "#042f2e"
+   },
+   "text": [
+    "Background colour #042f2e"
+   ]
+  },
+  "bg-transparent": {
+   "props": {
+    "bg": "transparent"
+   },
+   "text": [
+    "Background transparent (Tk always paints a background, so this is accepted and nothing is painted)"
+   ]
+  },
+  "bg-violet-100": {
+   "props": {
+    "bg": "#ede9fe"
+   },
+   "text": [
+    "Background colour #ede9fe"
+   ]
+  },
+  "bg-violet-200": {
+   "props": {
+    "bg": "#ddd6fe"
+   },
+   "text": [
+    "Background colour #ddd6fe"
+   ]
+  },
+  "bg-violet-300": {
+   "props": {
+    "bg": "#c4b5fd"
+   },
+   "text": [
+    "Background colour #c4b5fd"
+   ]
+  },
+  "bg-violet-400": {
+   "props": {
+    "bg": "#a78bfa"
+   },
+   "text": [
+    "Background colour #a78bfa"
+   ]
+  },
+  "bg-violet-50": {
+   "props": {
+    "bg": "#f5f3ff"
+   },
+   "text": [
+    "Background colour #f5f3ff"
+   ]
+  },
+  "bg-violet-500": {
+   "props": {
+    "bg": "#8b5cf6"
+   },
+   "text": [
+    "Background colour #8b5cf6"
+   ]
+  },
+  "bg-violet-600": {
+   "props": {
+    "bg": "#7c3aed"
+   },
+   "text": [
+    "Background colour #7c3aed"
+   ]
+  },
+  "bg-violet-700": {
+   "props": {
+    "bg": "#6d28d9"
+   },
+   "text": [
+    "Background colour #6d28d9"
+   ]
+  },
+  "bg-violet-800": {
+   "props": {
+    "bg": "#5b21b6"
+   },
+   "text": [
+    "Background colour #5b21b6"
+   ]
+  },
+  "bg-violet-900": {
+   "props": {
+    "bg": "#4c1d95"
+   },
+   "text": [
+    "Background colour #4c1d95"
+   ]
+  },
+  "bg-violet-950": {
+   "props": {
+    "bg": "#2e1065"
+   },
+   "text": [
+    "Background colour #2e1065"
+   ]
+  },
+  "bg-white": {
+   "props": {
+    "bg": "#ffffff"
+   },
+   "text": [
+    "Background colour #ffffff"
+   ]
+  },
+  "bg-yellow-100": {
+   "props": {
+    "bg": "#fef9c3"
+   },
+   "text": [
+    "Background colour #fef9c3"
+   ]
+  },
+  "bg-yellow-200": {
+   "props": {
+    "bg": "#fef08a"
+   },
+   "text": [
+    "Background colour #fef08a"
+   ]
+  },
+  "bg-yellow-300": {
+   "props": {
+    "bg": "#fde047"
+   },
+   "text": [
+    "Background colour #fde047"
+   ]
+  },
+  "bg-yellow-400": {
+   "props": {
+    "bg": "#facc15"
+   },
+   "text": [
+    "Background colour #facc15"
+   ]
+  },
+  "bg-yellow-50": {
+   "props": {
+    "bg": "#fefce8"
+   },
+   "text": [
+    "Background colour #fefce8"
+   ]
+  },
+  "bg-yellow-500": {
+   "props": {
+    "bg": "#eab308"
+   },
+   "text": [
+    "Background colour #eab308"
+   ]
+  },
+  "bg-yellow-600": {
+   "props": {
+    "bg": "#ca8a04"
+   },
+   "text": [
+    "Background colour #ca8a04"
+   ]
+  },
+  "bg-yellow-700": {
+   "props": {
+    "bg": "#a16207"
+   },
+   "text": [
+    "Background colour #a16207"
+   ]
+  },
+  "bg-yellow-800": {
+   "props": {
+    "bg": "#854d0e"
+   },
+   "text": [
+    "Background colour #854d0e"
+   ]
+  },
+  "bg-yellow-900": {
+   "props": {
+    "bg": "#713f12"
+   },
+   "text": [
+    "Background colour #713f12"
+   ]
+  },
+  "bg-yellow-950": {
+   "props": {
+    "bg": "#422006"
+   },
+   "text": [
+    "Background colour #422006"
+   ]
+  },
+  "bg-zinc-100": {
+   "props": {
+    "bg": "#f4f4f5"
+   },
+   "text": [
+    "Background colour #f4f4f5"
+   ]
+  },
+  "bg-zinc-200": {
+   "props": {
+    "bg": "#e4e4e7"
+   },
+   "text": [
+    "Background colour #e4e4e7"
+   ]
+  },
+  "bg-zinc-300": {
+   "props": {
+    "bg": "#d4d4d8"
+   },
+   "text": [
+    "Background colour #d4d4d8"
+   ]
+  },
+  "bg-zinc-400": {
+   "props": {
+    "bg": "#a1a1aa"
+   },
+   "text": [
+    "Background colour #a1a1aa"
+   ]
+  },
+  "bg-zinc-50": {
+   "props": {
+    "bg": "#fafafa"
+   },
+   "text": [
+    "Background colour #fafafa"
+   ]
+  },
+  "bg-zinc-500": {
+   "props": {
+    "bg": "#71717a"
+   },
+   "text": [
+    "Background colour #71717a"
+   ]
+  },
+  "bg-zinc-600": {
+   "props": {
+    "bg": "#52525b"
+   },
+   "text": [
+    "Background colour #52525b"
+   ]
+  },
+  "bg-zinc-700": {
+   "props": {
+    "bg": "#3f3f46"
+   },
+   "text": [
+    "Background colour #3f3f46"
+   ]
+  },
+  "bg-zinc-800": {
+   "props": {
+    "bg": "#27272a"
+   },
+   "text": [
+    "Background colour #27272a"
+   ]
+  },
+  "bg-zinc-900": {
+   "props": {
+    "bg": "#18181b"
+   },
+   "text": [
+    "Background colour #18181b"
+   ]
+  },
+  "bg-zinc-950": {
+   "props": {
+    "bg": "#09090b"
+   },
+   "text": [
+    "Background colour #09090b"
+   ]
+  },
+  "border": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 1
+   },
+   "text": [
+    "A 1px border in the default colour #e5e7eb"
+   ]
+  },
+  "border-": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 1
+   },
+   "text": [
+    "A 1px border in the default colour #e5e7eb"
+   ]
+  },
+  "border-0": {
+   "props": {
+    "border_width": 0
+   },
+   "text": [
+    "No border"
+   ]
+  },
+  "border-2": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 2
+   },
+   "text": [
+    "A 2px border in the default colour #e5e7eb"
+   ]
+  },
+  "border-4": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 4
+   },
+   "text": [
+    "A 4px border in the default colour #e5e7eb"
+   ]
+  },
+  "border-8": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 8
+   },
+   "text": [
+    "A 8px border in the default colour #e5e7eb"
+   ]
+  },
+  "border-amber-100": {
+   "props": {
+    "border_color": "#fef3c7"
+   },
+   "text": [
+    "Border colour #fef3c7"
+   ]
+  },
+  "border-amber-200": {
+   "props": {
+    "border_color": "#fde68a"
+   },
+   "text": [
+    "Border colour #fde68a"
+   ]
+  },
+  "border-amber-300": {
+   "props": {
+    "border_color": "#fcd34d"
+   },
+   "text": [
+    "Border colour #fcd34d"
+   ]
+  },
+  "border-amber-400": {
+   "props": {
+    "border_color": "#fbbf24"
+   },
+   "text": [
+    "Border colour #fbbf24"
+   ]
+  },
+  "border-amber-50": {
+   "props": {
+    "border_color": "#fffbeb"
+   },
+   "text": [
+    "Border colour #fffbeb"
+   ]
+  },
+  "border-amber-500": {
+   "props": {
+    "border_color": "#f59e0b"
+   },
+   "text": [
+    "Border colour #f59e0b"
+   ]
+  },
+  "border-amber-600": {
+   "props": {
+    "border_color": "#d97706"
+   },
+   "text": [
+    "Border colour #d97706"
+   ]
+  },
+  "border-amber-700": {
+   "props": {
+    "border_color": "#b45309"
+   },
+   "text": [
+    "Border colour #b45309"
+   ]
+  },
+  "border-amber-800": {
+   "props": {
+    "border_color": "#92400e"
+   },
+   "text": [
+    "Border colour #92400e"
+   ]
+  },
+  "border-amber-900": {
+   "props": {
+    "border_color": "#78350f"
+   },
+   "text": [
+    "Border colour #78350f"
+   ]
+  },
+  "border-amber-950": {
+   "props": {
+    "border_color": "#451a03"
+   },
+   "text": [
+    "Border colour #451a03"
+   ]
+  },
+  "border-black": {
+   "props": {
+    "border_color": "#000000"
+   },
+   "text": [
+    "Border colour #000000"
+   ]
+  },
+  "border-blue-100": {
+   "props": {
+    "border_color": "#dbeafe"
+   },
+   "text": [
+    "Border colour #dbeafe"
+   ]
+  },
+  "border-blue-200": {
+   "props": {
+    "border_color": "#bfdbfe"
+   },
+   "text": [
+    "Border colour #bfdbfe"
+   ]
+  },
+  "border-blue-300": {
+   "props": {
+    "border_color": "#93c5fd"
+   },
+   "text": [
+    "Border colour #93c5fd"
+   ]
+  },
+  "border-blue-400": {
+   "props": {
+    "border_color": "#60a5fa"
+   },
+   "text": [
+    "Border colour #60a5fa"
+   ]
+  },
+  "border-blue-50": {
+   "props": {
+    "border_color": "#eff6ff"
+   },
+   "text": [
+    "Border colour #eff6ff"
+   ]
+  },
+  "border-blue-500": {
+   "props": {
+    "border_color": "#3b82f6"
+   },
+   "text": [
+    "Border colour #3b82f6"
+   ]
+  },
+  "border-blue-600": {
+   "props": {
+    "border_color": "#2563eb"
+   },
+   "text": [
+    "Border colour #2563eb"
+   ]
+  },
+  "border-blue-700": {
+   "props": {
+    "border_color": "#1d4ed8"
+   },
+   "text": [
+    "Border colour #1d4ed8"
+   ]
+  },
+  "border-blue-800": {
+   "props": {
+    "border_color": "#1e40af"
+   },
+   "text": [
+    "Border colour #1e40af"
+   ]
+  },
+  "border-blue-900": {
+   "props": {
+    "border_color": "#1e3a8a"
+   },
+   "text": [
+    "Border colour #1e3a8a"
+   ]
+  },
+  "border-blue-950": {
+   "props": {
+    "border_color": "#172554"
+   },
+   "text": [
+    "Border colour #172554"
+   ]
+  },
+  "border-cyan-100": {
+   "props": {
+    "border_color": "#cffafe"
+   },
+   "text": [
+    "Border colour #cffafe"
+   ]
+  },
+  "border-cyan-200": {
+   "props": {
+    "border_color": "#a5f3fc"
+   },
+   "text": [
+    "Border colour #a5f3fc"
+   ]
+  },
+  "border-cyan-300": {
+   "props": {
+    "border_color": "#67e8f9"
+   },
+   "text": [
+    "Border colour #67e8f9"
+   ]
+  },
+  "border-cyan-400": {
+   "props": {
+    "border_color": "#22d3ee"
+   },
+   "text": [
+    "Border colour #22d3ee"
+   ]
+  },
+  "border-cyan-50": {
+   "props": {
+    "border_color": "#ecfeff"
+   },
+   "text": [
+    "Border colour #ecfeff"
+   ]
+  },
+  "border-cyan-500": {
+   "props": {
+    "border_color": "#06b6d4"
+   },
+   "text": [
+    "Border colour #06b6d4"
+   ]
+  },
+  "border-cyan-600": {
+   "props": {
+    "border_color": "#0891b2"
+   },
+   "text": [
+    "Border colour #0891b2"
+   ]
+  },
+  "border-cyan-700": {
+   "props": {
+    "border_color": "#0e7490"
+   },
+   "text": [
+    "Border colour #0e7490"
+   ]
+  },
+  "border-cyan-800": {
+   "props": {
+    "border_color": "#155e75"
+   },
+   "text": [
+    "Border colour #155e75"
+   ]
+  },
+  "border-cyan-900": {
+   "props": {
+    "border_color": "#164e63"
+   },
+   "text": [
+    "Border colour #164e63"
+   ]
+  },
+  "border-cyan-950": {
+   "props": {
+    "border_color": "#083344"
+   },
+   "text": [
+    "Border colour #083344"
+   ]
+  },
+  "border-emerald-100": {
+   "props": {
+    "border_color": "#d1fae5"
+   },
+   "text": [
+    "Border colour #d1fae5"
+   ]
+  },
+  "border-emerald-200": {
+   "props": {
+    "border_color": "#a7f3d0"
+   },
+   "text": [
+    "Border colour #a7f3d0"
+   ]
+  },
+  "border-emerald-300": {
+   "props": {
+    "border_color": "#6ee7b7"
+   },
+   "text": [
+    "Border colour #6ee7b7"
+   ]
+  },
+  "border-emerald-400": {
+   "props": {
+    "border_color": "#34d399"
+   },
+   "text": [
+    "Border colour #34d399"
+   ]
+  },
+  "border-emerald-50": {
+   "props": {
+    "border_color": "#ecfdf5"
+   },
+   "text": [
+    "Border colour #ecfdf5"
+   ]
+  },
+  "border-emerald-500": {
+   "props": {
+    "border_color": "#10b981"
+   },
+   "text": [
+    "Border colour #10b981"
+   ]
+  },
+  "border-emerald-600": {
+   "props": {
+    "border_color": "#059669"
+   },
+   "text": [
+    "Border colour #059669"
+   ]
+  },
+  "border-emerald-700": {
+   "props": {
+    "border_color": "#047857"
+   },
+   "text": [
+    "Border colour #047857"
+   ]
+  },
+  "border-emerald-800": {
+   "props": {
+    "border_color": "#065f46"
+   },
+   "text": [
+    "Border colour #065f46"
+   ]
+  },
+  "border-emerald-900": {
+   "props": {
+    "border_color": "#064e3b"
+   },
+   "text": [
+    "Border colour #064e3b"
+   ]
+  },
+  "border-emerald-950": {
+   "props": {
+    "border_color": "#022c22"
+   },
+   "text": [
+    "Border colour #022c22"
+   ]
+  },
+  "border-fuchsia-100": {
+   "props": {
+    "border_color": "#fae8ff"
+   },
+   "text": [
+    "Border colour #fae8ff"
+   ]
+  },
+  "border-fuchsia-200": {
+   "props": {
+    "border_color": "#f5d0fe"
+   },
+   "text": [
+    "Border colour #f5d0fe"
+   ]
+  },
+  "border-fuchsia-300": {
+   "props": {
+    "border_color": "#f0abfc"
+   },
+   "text": [
+    "Border colour #f0abfc"
+   ]
+  },
+  "border-fuchsia-400": {
+   "props": {
+    "border_color": "#e879f9"
+   },
+   "text": [
+    "Border colour #e879f9"
+   ]
+  },
+  "border-fuchsia-50": {
+   "props": {
+    "border_color": "#fdf4ff"
+   },
+   "text": [
+    "Border colour #fdf4ff"
+   ]
+  },
+  "border-fuchsia-500": {
+   "props": {
+    "border_color": "#d946ef"
+   },
+   "text": [
+    "Border colour #d946ef"
+   ]
+  },
+  "border-fuchsia-600": {
+   "props": {
+    "border_color": "#c026d3"
+   },
+   "text": [
+    "Border colour #c026d3"
+   ]
+  },
+  "border-fuchsia-700": {
+   "props": {
+    "border_color": "#a21caf"
+   },
+   "text": [
+    "Border colour #a21caf"
+   ]
+  },
+  "border-fuchsia-800": {
+   "props": {
+    "border_color": "#86198f"
+   },
+   "text": [
+    "Border colour #86198f"
+   ]
+  },
+  "border-fuchsia-900": {
+   "props": {
+    "border_color": "#701a75"
+   },
+   "text": [
+    "Border colour #701a75"
+   ]
+  },
+  "border-fuchsia-950": {
+   "props": {
+    "border_color": "#4a044e"
+   },
+   "text": [
+    "Border colour #4a044e"
+   ]
+  },
+  "border-gray-100": {
+   "props": {
+    "border_color": "#f3f4f6"
+   },
+   "text": [
+    "Border colour #f3f4f6"
+   ]
+  },
+  "border-gray-200": {
+   "props": {
+    "border_color": "#e5e7eb"
+   },
+   "text": [
+    "Border colour #e5e7eb"
+   ]
+  },
+  "border-gray-300": {
+   "props": {
+    "border_color": "#d1d5db"
+   },
+   "text": [
+    "Border colour #d1d5db"
+   ]
+  },
+  "border-gray-400": {
+   "props": {
+    "border_color": "#9ca3af"
+   },
+   "text": [
+    "Border colour #9ca3af"
+   ]
+  },
+  "border-gray-50": {
+   "props": {
+    "border_color": "#f9fafb"
+   },
+   "text": [
+    "Border colour #f9fafb"
+   ]
+  },
+  "border-gray-500": {
+   "props": {
+    "border_color": "#6b7280"
+   },
+   "text": [
+    "Border colour #6b7280"
+   ]
+  },
+  "border-gray-600": {
+   "props": {
+    "border_color": "#4b5563"
+   },
+   "text": [
+    "Border colour #4b5563"
+   ]
+  },
+  "border-gray-700": {
+   "props": {
+    "border_color": "#374151"
+   },
+   "text": [
+    "Border colour #374151"
+   ]
+  },
+  "border-gray-800": {
+   "props": {
+    "border_color": "#1f2937"
+   },
+   "text": [
+    "Border colour #1f2937"
+   ]
+  },
+  "border-gray-900": {
+   "props": {
+    "border_color": "#111827"
+   },
+   "text": [
+    "Border colour #111827"
+   ]
+  },
+  "border-gray-950": {
+   "props": {
+    "border_color": "#030712"
+   },
+   "text": [
+    "Border colour #030712"
+   ]
+  },
+  "border-green-100": {
+   "props": {
+    "border_color": "#dcfce7"
+   },
+   "text": [
+    "Border colour #dcfce7"
+   ]
+  },
+  "border-green-200": {
+   "props": {
+    "border_color": "#bbf7d0"
+   },
+   "text": [
+    "Border colour #bbf7d0"
+   ]
+  },
+  "border-green-300": {
+   "props": {
+    "border_color": "#86efac"
+   },
+   "text": [
+    "Border colour #86efac"
+   ]
+  },
+  "border-green-400": {
+   "props": {
+    "border_color": "#4ade80"
+   },
+   "text": [
+    "Border colour #4ade80"
+   ]
+  },
+  "border-green-50": {
+   "props": {
+    "border_color": "#f0fdf4"
+   },
+   "text": [
+    "Border colour #f0fdf4"
+   ]
+  },
+  "border-green-500": {
+   "props": {
+    "border_color": "#22c55e"
+   },
+   "text": [
+    "Border colour #22c55e"
+   ]
+  },
+  "border-green-600": {
+   "props": {
+    "border_color": "#16a34a"
+   },
+   "text": [
+    "Border colour #16a34a"
+   ]
+  },
+  "border-green-700": {
+   "props": {
+    "border_color": "#15803d"
+   },
+   "text": [
+    "Border colour #15803d"
+   ]
+  },
+  "border-green-800": {
+   "props": {
+    "border_color": "#166534"
+   },
+   "text": [
+    "Border colour #166534"
+   ]
+  },
+  "border-green-900": {
+   "props": {
+    "border_color": "#14532d"
+   },
+   "text": [
+    "Border colour #14532d"
+   ]
+  },
+  "border-green-950": {
+   "props": {
+    "border_color": "#052e16"
+   },
+   "text": [
+    "Border colour #052e16"
+   ]
+  },
+  "border-indigo-100": {
+   "props": {
+    "border_color": "#e0e7ff"
+   },
+   "text": [
+    "Border colour #e0e7ff"
+   ]
+  },
+  "border-indigo-200": {
+   "props": {
+    "border_color": "#c7d2fe"
+   },
+   "text": [
+    "Border colour #c7d2fe"
+   ]
+  },
+  "border-indigo-300": {
+   "props": {
+    "border_color": "#a5b4fc"
+   },
+   "text": [
+    "Border colour #a5b4fc"
+   ]
+  },
+  "border-indigo-400": {
+   "props": {
+    "border_color": "#818cf8"
+   },
+   "text": [
+    "Border colour #818cf8"
+   ]
+  },
+  "border-indigo-50": {
+   "props": {
+    "border_color": "#eef2ff"
+   },
+   "text": [
+    "Border colour #eef2ff"
+   ]
+  },
+  "border-indigo-500": {
+   "props": {
+    "border_color": "#6366f1"
+   },
+   "text": [
+    "Border colour #6366f1"
+   ]
+  },
+  "border-indigo-600": {
+   "props": {
+    "border_color": "#4f46e5"
+   },
+   "text": [
+    "Border colour #4f46e5"
+   ]
+  },
+  "border-indigo-700": {
+   "props": {
+    "border_color": "#4338ca"
+   },
+   "text": [
+    "Border colour #4338ca"
+   ]
+  },
+  "border-indigo-800": {
+   "props": {
+    "border_color": "#3730a3"
+   },
+   "text": [
+    "Border colour #3730a3"
+   ]
+  },
+  "border-indigo-900": {
+   "props": {
+    "border_color": "#312e81"
+   },
+   "text": [
+    "Border colour #312e81"
+   ]
+  },
+  "border-indigo-950": {
+   "props": {
+    "border_color": "#1e1b4b"
+   },
+   "text": [
+    "Border colour #1e1b4b"
+   ]
+  },
+  "border-lime-100": {
+   "props": {
+    "border_color": "#ecfccb"
+   },
+   "text": [
+    "Border colour #ecfccb"
+   ]
+  },
+  "border-lime-200": {
+   "props": {
+    "border_color": "#d9f99d"
+   },
+   "text": [
+    "Border colour #d9f99d"
+   ]
+  },
+  "border-lime-300": {
+   "props": {
+    "border_color": "#bef264"
+   },
+   "text": [
+    "Border colour #bef264"
+   ]
+  },
+  "border-lime-400": {
+   "props": {
+    "border_color": "#a3e635"
+   },
+   "text": [
+    "Border colour #a3e635"
+   ]
+  },
+  "border-lime-50": {
+   "props": {
+    "border_color": "#f7fee7"
+   },
+   "text": [
+    "Border colour #f7fee7"
+   ]
+  },
+  "border-lime-500": {
+   "props": {
+    "border_color": "#84cc16"
+   },
+   "text": [
+    "Border colour #84cc16"
+   ]
+  },
+  "border-lime-600": {
+   "props": {
+    "border_color": "#65a30d"
+   },
+   "text": [
+    "Border colour #65a30d"
+   ]
+  },
+  "border-lime-700": {
+   "props": {
+    "border_color": "#4d7c0f"
+   },
+   "text": [
+    "Border colour #4d7c0f"
+   ]
+  },
+  "border-lime-800": {
+   "props": {
+    "border_color": "#3f6212"
+   },
+   "text": [
+    "Border colour #3f6212"
+   ]
+  },
+  "border-lime-900": {
+   "props": {
+    "border_color": "#365314"
+   },
+   "text": [
+    "Border colour #365314"
+   ]
+  },
+  "border-lime-950": {
+   "props": {
+    "border_color": "#1a2e05"
+   },
+   "text": [
+    "Border colour #1a2e05"
+   ]
+  },
+  "border-neutral-100": {
+   "props": {
+    "border_color": "#f5f5f5"
+   },
+   "text": [
+    "Border colour #f5f5f5"
+   ]
+  },
+  "border-neutral-200": {
+   "props": {
+    "border_color": "#e5e5e5"
+   },
+   "text": [
+    "Border colour #e5e5e5"
+   ]
+  },
+  "border-neutral-300": {
+   "props": {
+    "border_color": "#d4d4d4"
+   },
+   "text": [
+    "Border colour #d4d4d4"
+   ]
+  },
+  "border-neutral-400": {
+   "props": {
+    "border_color": "#a3a3a3"
+   },
+   "text": [
+    "Border colour #a3a3a3"
+   ]
+  },
+  "border-neutral-50": {
+   "props": {
+    "border_color": "#fafafa"
+   },
+   "text": [
+    "Border colour #fafafa"
+   ]
+  },
+  "border-neutral-500": {
+   "props": {
+    "border_color": "#737373"
+   },
+   "text": [
+    "Border colour #737373"
+   ]
+  },
+  "border-neutral-600": {
+   "props": {
+    "border_color": "#525252"
+   },
+   "text": [
+    "Border colour #525252"
+   ]
+  },
+  "border-neutral-700": {
+   "props": {
+    "border_color": "#404040"
+   },
+   "text": [
+    "Border colour #404040"
+   ]
+  },
+  "border-neutral-800": {
+   "props": {
+    "border_color": "#262626"
+   },
+   "text": [
+    "Border colour #262626"
+   ]
+  },
+  "border-neutral-900": {
+   "props": {
+    "border_color": "#171717"
+   },
+   "text": [
+    "Border colour #171717"
+   ]
+  },
+  "border-neutral-950": {
+   "props": {
+    "border_color": "#0a0a0a"
+   },
+   "text": [
+    "Border colour #0a0a0a"
+   ]
+  },
+  "border-orange-100": {
+   "props": {
+    "border_color": "#ffedd5"
+   },
+   "text": [
+    "Border colour #ffedd5"
+   ]
+  },
+  "border-orange-200": {
+   "props": {
+    "border_color": "#fed7aa"
+   },
+   "text": [
+    "Border colour #fed7aa"
+   ]
+  },
+  "border-orange-300": {
+   "props": {
+    "border_color": "#fdba74"
+   },
+   "text": [
+    "Border colour #fdba74"
+   ]
+  },
+  "border-orange-400": {
+   "props": {
+    "border_color": "#fb923c"
+   },
+   "text": [
+    "Border colour #fb923c"
+   ]
+  },
+  "border-orange-50": {
+   "props": {
+    "border_color": "#fff7ed"
+   },
+   "text": [
+    "Border colour #fff7ed"
+   ]
+  },
+  "border-orange-500": {
+   "props": {
+    "border_color": "#f97316"
+   },
+   "text": [
+    "Border colour #f97316"
+   ]
+  },
+  "border-orange-600": {
+   "props": {
+    "border_color": "#ea580c"
+   },
+   "text": [
+    "Border colour #ea580c"
+   ]
+  },
+  "border-orange-700": {
+   "props": {
+    "border_color": "#c2410c"
+   },
+   "text": [
+    "Border colour #c2410c"
+   ]
+  },
+  "border-orange-800": {
+   "props": {
+    "border_color": "#9a3412"
+   },
+   "text": [
+    "Border colour #9a3412"
+   ]
+  },
+  "border-orange-900": {
+   "props": {
+    "border_color": "#7c2d12"
+   },
+   "text": [
+    "Border colour #7c2d12"
+   ]
+  },
+  "border-orange-950": {
+   "props": {
+    "border_color": "#431407"
+   },
+   "text": [
+    "Border colour #431407"
+   ]
+  },
+  "border-pink-100": {
+   "props": {
+    "border_color": "#fce7f3"
+   },
+   "text": [
+    "Border colour #fce7f3"
+   ]
+  },
+  "border-pink-200": {
+   "props": {
+    "border_color": "#fbcfe8"
+   },
+   "text": [
+    "Border colour #fbcfe8"
+   ]
+  },
+  "border-pink-300": {
+   "props": {
+    "border_color": "#f9a8d4"
+   },
+   "text": [
+    "Border colour #f9a8d4"
+   ]
+  },
+  "border-pink-400": {
+   "props": {
+    "border_color": "#f472b6"
+   },
+   "text": [
+    "Border colour #f472b6"
+   ]
+  },
+  "border-pink-50": {
+   "props": {
+    "border_color": "#fdf2f8"
+   },
+   "text": [
+    "Border colour #fdf2f8"
+   ]
+  },
+  "border-pink-500": {
+   "props": {
+    "border_color": "#ec4899"
+   },
+   "text": [
+    "Border colour #ec4899"
+   ]
+  },
+  "border-pink-600": {
+   "props": {
+    "border_color": "#db2777"
+   },
+   "text": [
+    "Border colour #db2777"
+   ]
+  },
+  "border-pink-700": {
+   "props": {
+    "border_color": "#be185d"
+   },
+   "text": [
+    "Border colour #be185d"
+   ]
+  },
+  "border-pink-800": {
+   "props": {
+    "border_color": "#9d174d"
+   },
+   "text": [
+    "Border colour #9d174d"
+   ]
+  },
+  "border-pink-900": {
+   "props": {
+    "border_color": "#831843"
+   },
+   "text": [
+    "Border colour #831843"
+   ]
+  },
+  "border-pink-950": {
+   "props": {
+    "border_color": "#500724"
+   },
+   "text": [
+    "Border colour #500724"
+   ]
+  },
+  "border-purple-100": {
+   "props": {
+    "border_color": "#f3e8ff"
+   },
+   "text": [
+    "Border colour #f3e8ff"
+   ]
+  },
+  "border-purple-200": {
+   "props": {
+    "border_color": "#e9d5ff"
+   },
+   "text": [
+    "Border colour #e9d5ff"
+   ]
+  },
+  "border-purple-300": {
+   "props": {
+    "border_color": "#d8b4fe"
+   },
+   "text": [
+    "Border colour #d8b4fe"
+   ]
+  },
+  "border-purple-400": {
+   "props": {
+    "border_color": "#c084fc"
+   },
+   "text": [
+    "Border colour #c084fc"
+   ]
+  },
+  "border-purple-50": {
+   "props": {
+    "border_color": "#faf5ff"
+   },
+   "text": [
+    "Border colour #faf5ff"
+   ]
+  },
+  "border-purple-500": {
+   "props": {
+    "border_color": "#a855f7"
+   },
+   "text": [
+    "Border colour #a855f7"
+   ]
+  },
+  "border-purple-600": {
+   "props": {
+    "border_color": "#9333ea"
+   },
+   "text": [
+    "Border colour #9333ea"
+   ]
+  },
+  "border-purple-700": {
+   "props": {
+    "border_color": "#7e22ce"
+   },
+   "text": [
+    "Border colour #7e22ce"
+   ]
+  },
+  "border-purple-800": {
+   "props": {
+    "border_color": "#6b21a8"
+   },
+   "text": [
+    "Border colour #6b21a8"
+   ]
+  },
+  "border-purple-900": {
+   "props": {
+    "border_color": "#581c87"
+   },
+   "text": [
+    "Border colour #581c87"
+   ]
+  },
+  "border-purple-950": {
+   "props": {
+    "border_color": "#3b0764"
+   },
+   "text": [
+    "Border colour #3b0764"
+   ]
+  },
+  "border-red-100": {
+   "props": {
+    "border_color": "#fee2e2"
+   },
+   "text": [
+    "Border colour #fee2e2"
+   ]
+  },
+  "border-red-200": {
+   "props": {
+    "border_color": "#fecaca"
+   },
+   "text": [
+    "Border colour #fecaca"
+   ]
+  },
+  "border-red-300": {
+   "props": {
+    "border_color": "#fca5a5"
+   },
+   "text": [
+    "Border colour #fca5a5"
+   ]
+  },
+  "border-red-400": {
+   "props": {
+    "border_color": "#f87171"
+   },
+   "text": [
+    "Border colour #f87171"
+   ]
+  },
+  "border-red-50": {
+   "props": {
+    "border_color": "#fef2f2"
+   },
+   "text": [
+    "Border colour #fef2f2"
+   ]
+  },
+  "border-red-500": {
+   "props": {
+    "border_color": "#ef4444"
+   },
+   "text": [
+    "Border colour #ef4444"
+   ]
+  },
+  "border-red-600": {
+   "props": {
+    "border_color": "#dc2626"
+   },
+   "text": [
+    "Border colour #dc2626"
+   ]
+  },
+  "border-red-700": {
+   "props": {
+    "border_color": "#b91c1c"
+   },
+   "text": [
+    "Border colour #b91c1c"
+   ]
+  },
+  "border-red-800": {
+   "props": {
+    "border_color": "#991b1b"
+   },
+   "text": [
+    "Border colour #991b1b"
+   ]
+  },
+  "border-red-900": {
+   "props": {
+    "border_color": "#7f1d1d"
+   },
+   "text": [
+    "Border colour #7f1d1d"
+   ]
+  },
+  "border-red-950": {
+   "props": {
+    "border_color": "#450a0a"
+   },
+   "text": [
+    "Border colour #450a0a"
+   ]
+  },
+  "border-rose-100": {
+   "props": {
+    "border_color": "#ffe4e6"
+   },
+   "text": [
+    "Border colour #ffe4e6"
+   ]
+  },
+  "border-rose-200": {
+   "props": {
+    "border_color": "#fecdd3"
+   },
+   "text": [
+    "Border colour #fecdd3"
+   ]
+  },
+  "border-rose-300": {
+   "props": {
+    "border_color": "#fda4af"
+   },
+   "text": [
+    "Border colour #fda4af"
+   ]
+  },
+  "border-rose-400": {
+   "props": {
+    "border_color": "#fb7185"
+   },
+   "text": [
+    "Border colour #fb7185"
+   ]
+  },
+  "border-rose-50": {
+   "props": {
+    "border_color": "#fff1f2"
+   },
+   "text": [
+    "Border colour #fff1f2"
+   ]
+  },
+  "border-rose-500": {
+   "props": {
+    "border_color": "#f43f5e"
+   },
+   "text": [
+    "Border colour #f43f5e"
+   ]
+  },
+  "border-rose-600": {
+   "props": {
+    "border_color": "#e11d48"
+   },
+   "text": [
+    "Border colour #e11d48"
+   ]
+  },
+  "border-rose-700": {
+   "props": {
+    "border_color": "#be123c"
+   },
+   "text": [
+    "Border colour #be123c"
+   ]
+  },
+  "border-rose-800": {
+   "props": {
+    "border_color": "#9f1239"
+   },
+   "text": [
+    "Border colour #9f1239"
+   ]
+  },
+  "border-rose-900": {
+   "props": {
+    "border_color": "#881337"
+   },
+   "text": [
+    "Border colour #881337"
+   ]
+  },
+  "border-rose-950": {
+   "props": {
+    "border_color": "#4c0519"
+   },
+   "text": [
+    "Border colour #4c0519"
+   ]
+  },
+  "border-sky-100": {
+   "props": {
+    "border_color": "#e0f2fe"
+   },
+   "text": [
+    "Border colour #e0f2fe"
+   ]
+  },
+  "border-sky-200": {
+   "props": {
+    "border_color": "#bae6fd"
+   },
+   "text": [
+    "Border colour #bae6fd"
+   ]
+  },
+  "border-sky-300": {
+   "props": {
+    "border_color": "#7dd3fc"
+   },
+   "text": [
+    "Border colour #7dd3fc"
+   ]
+  },
+  "border-sky-400": {
+   "props": {
+    "border_color": "#38bdf8"
+   },
+   "text": [
+    "Border colour #38bdf8"
+   ]
+  },
+  "border-sky-50": {
+   "props": {
+    "border_color": "#f0f9ff"
+   },
+   "text": [
+    "Border colour #f0f9ff"
+   ]
+  },
+  "border-sky-500": {
+   "props": {
+    "border_color": "#0ea5e9"
+   },
+   "text": [
+    "Border colour #0ea5e9"
+   ]
+  },
+  "border-sky-600": {
+   "props": {
+    "border_color": "#0284c7"
+   },
+   "text": [
+    "Border colour #0284c7"
+   ]
+  },
+  "border-sky-700": {
+   "props": {
+    "border_color": "#0369a1"
+   },
+   "text": [
+    "Border colour #0369a1"
+   ]
+  },
+  "border-sky-800": {
+   "props": {
+    "border_color": "#075985"
+   },
+   "text": [
+    "Border colour #075985"
+   ]
+  },
+  "border-sky-900": {
+   "props": {
+    "border_color": "#0c4a6e"
+   },
+   "text": [
+    "Border colour #0c4a6e"
+   ]
+  },
+  "border-sky-950": {
+   "props": {
+    "border_color": "#082f49"
+   },
+   "text": [
+    "Border colour #082f49"
+   ]
+  },
+  "border-slate-100": {
+   "props": {
+    "border_color": "#f1f5f9"
+   },
+   "text": [
+    "Border colour #f1f5f9"
+   ]
+  },
+  "border-slate-200": {
+   "props": {
+    "border_color": "#e2e8f0"
+   },
+   "text": [
+    "Border colour #e2e8f0"
+   ]
+  },
+  "border-slate-300": {
+   "props": {
+    "border_color": "#cbd5e1"
+   },
+   "text": [
+    "Border colour #cbd5e1"
+   ]
+  },
+  "border-slate-400": {
+   "props": {
+    "border_color": "#94a3b8"
+   },
+   "text": [
+    "Border colour #94a3b8"
+   ]
+  },
+  "border-slate-50": {
+   "props": {
+    "border_color": "#f8fafc"
+   },
+   "text": [
+    "Border colour #f8fafc"
+   ]
+  },
+  "border-slate-500": {
+   "props": {
+    "border_color": "#64748b"
+   },
+   "text": [
+    "Border colour #64748b"
+   ]
+  },
+  "border-slate-600": {
+   "props": {
+    "border_color": "#475569"
+   },
+   "text": [
+    "Border colour #475569"
+   ]
+  },
+  "border-slate-700": {
+   "props": {
+    "border_color": "#334155"
+   },
+   "text": [
+    "Border colour #334155"
+   ]
+  },
+  "border-slate-800": {
+   "props": {
+    "border_color": "#1e293b"
+   },
+   "text": [
+    "Border colour #1e293b"
+   ]
+  },
+  "border-slate-900": {
+   "props": {
+    "border_color": "#0f172a"
+   },
+   "text": [
+    "Border colour #0f172a"
+   ]
+  },
+  "border-slate-950": {
+   "props": {
+    "border_color": "#020617"
+   },
+   "text": [
+    "Border colour #020617"
+   ]
+  },
+  "border-stone-100": {
+   "props": {
+    "border_color": "#f5f5f4"
+   },
+   "text": [
+    "Border colour #f5f5f4"
+   ]
+  },
+  "border-stone-200": {
+   "props": {
+    "border_color": "#e7e5e4"
+   },
+   "text": [
+    "Border colour #e7e5e4"
+   ]
+  },
+  "border-stone-300": {
+   "props": {
+    "border_color": "#d6d3d1"
+   },
+   "text": [
+    "Border colour #d6d3d1"
+   ]
+  },
+  "border-stone-400": {
+   "props": {
+    "border_color": "#a8a29e"
+   },
+   "text": [
+    "Border colour #a8a29e"
+   ]
+  },
+  "border-stone-50": {
+   "props": {
+    "border_color": "#fafaf9"
+   },
+   "text": [
+    "Border colour #fafaf9"
+   ]
+  },
+  "border-stone-500": {
+   "props": {
+    "border_color": "#78716c"
+   },
+   "text": [
+    "Border colour #78716c"
+   ]
+  },
+  "border-stone-600": {
+   "props": {
+    "border_color": "#57534e"
+   },
+   "text": [
+    "Border colour #57534e"
+   ]
+  },
+  "border-stone-700": {
+   "props": {
+    "border_color": "#44403c"
+   },
+   "text": [
+    "Border colour #44403c"
+   ]
+  },
+  "border-stone-800": {
+   "props": {
+    "border_color": "#292524"
+   },
+   "text": [
+    "Border colour #292524"
+   ]
+  },
+  "border-stone-900": {
+   "props": {
+    "border_color": "#1c1917"
+   },
+   "text": [
+    "Border colour #1c1917"
+   ]
+  },
+  "border-stone-950": {
+   "props": {
+    "border_color": "#0c0a09"
+   },
+   "text": [
+    "Border colour #0c0a09"
+   ]
+  },
+  "border-teal-100": {
+   "props": {
+    "border_color": "#ccfbf1"
+   },
+   "text": [
+    "Border colour #ccfbf1"
+   ]
+  },
+  "border-teal-200": {
+   "props": {
+    "border_color": "#99f6e4"
+   },
+   "text": [
+    "Border colour #99f6e4"
+   ]
+  },
+  "border-teal-300": {
+   "props": {
+    "border_color": "#5eead4"
+   },
+   "text": [
+    "Border colour #5eead4"
+   ]
+  },
+  "border-teal-400": {
+   "props": {
+    "border_color": "#2dd4bf"
+   },
+   "text": [
+    "Border colour #2dd4bf"
+   ]
+  },
+  "border-teal-50": {
+   "props": {
+    "border_color": "#f0fdfa"
+   },
+   "text": [
+    "Border colour #f0fdfa"
+   ]
+  },
+  "border-teal-500": {
+   "props": {
+    "border_color": "#14b8a6"
+   },
+   "text": [
+    "Border colour #14b8a6"
+   ]
+  },
+  "border-teal-600": {
+   "props": {
+    "border_color": "#0d9488"
+   },
+   "text": [
+    "Border colour #0d9488"
+   ]
+  },
+  "border-teal-700": {
+   "props": {
+    "border_color": "#0f766e"
+   },
+   "text": [
+    "Border colour #0f766e"
+   ]
+  },
+  "border-teal-800": {
+   "props": {
+    "border_color": "#115e59"
+   },
+   "text": [
+    "Border colour #115e59"
+   ]
+  },
+  "border-teal-900": {
+   "props": {
+    "border_color": "#134e4a"
+   },
+   "text": [
+    "Border colour #134e4a"
+   ]
+  },
+  "border-teal-950": {
+   "props": {
+    "border_color": "#042f2e"
+   },
+   "text": [
+    "Border colour #042f2e"
+   ]
+  },
+  "border-transparent": {
+   "props": {
+    "border_color": "transparent"
+   },
+   "text": [
+    "Border colour transparent"
+   ]
+  },
+  "border-violet-100": {
+   "props": {
+    "border_color": "#ede9fe"
+   },
+   "text": [
+    "Border colour #ede9fe"
+   ]
+  },
+  "border-violet-200": {
+   "props": {
+    "border_color": "#ddd6fe"
+   },
+   "text": [
+    "Border colour #ddd6fe"
+   ]
+  },
+  "border-violet-300": {
+   "props": {
+    "border_color": "#c4b5fd"
+   },
+   "text": [
+    "Border colour #c4b5fd"
+   ]
+  },
+  "border-violet-400": {
+   "props": {
+    "border_color": "#a78bfa"
+   },
+   "text": [
+    "Border colour #a78bfa"
+   ]
+  },
+  "border-violet-50": {
+   "props": {
+    "border_color": "#f5f3ff"
+   },
+   "text": [
+    "Border colour #f5f3ff"
+   ]
+  },
+  "border-violet-500": {
+   "props": {
+    "border_color": "#8b5cf6"
+   },
+   "text": [
+    "Border colour #8b5cf6"
+   ]
+  },
+  "border-violet-600": {
+   "props": {
+    "border_color": "#7c3aed"
+   },
+   "text": [
+    "Border colour #7c3aed"
+   ]
+  },
+  "border-violet-700": {
+   "props": {
+    "border_color": "#6d28d9"
+   },
+   "text": [
+    "Border colour #6d28d9"
+   ]
+  },
+  "border-violet-800": {
+   "props": {
+    "border_color": "#5b21b6"
+   },
+   "text": [
+    "Border colour #5b21b6"
+   ]
+  },
+  "border-violet-900": {
+   "props": {
+    "border_color": "#4c1d95"
+   },
+   "text": [
+    "Border colour #4c1d95"
+   ]
+  },
+  "border-violet-950": {
+   "props": {
+    "border_color": "#2e1065"
+   },
+   "text": [
+    "Border colour #2e1065"
+   ]
+  },
+  "border-white": {
+   "props": {
+    "border_color": "#ffffff"
+   },
+   "text": [
+    "Border colour #ffffff"
+   ]
+  },
+  "border-yellow-100": {
+   "props": {
+    "border_color": "#fef9c3"
+   },
+   "text": [
+    "Border colour #fef9c3"
+   ]
+  },
+  "border-yellow-200": {
+   "props": {
+    "border_color": "#fef08a"
+   },
+   "text": [
+    "Border colour #fef08a"
+   ]
+  },
+  "border-yellow-300": {
+   "props": {
+    "border_color": "#fde047"
+   },
+   "text": [
+    "Border colour #fde047"
+   ]
+  },
+  "border-yellow-400": {
+   "props": {
+    "border_color": "#facc15"
+   },
+   "text": [
+    "Border colour #facc15"
+   ]
+  },
+  "border-yellow-50": {
+   "props": {
+    "border_color": "#fefce8"
+   },
+   "text": [
+    "Border colour #fefce8"
+   ]
+  },
+  "border-yellow-500": {
+   "props": {
+    "border_color": "#eab308"
+   },
+   "text": [
+    "Border colour #eab308"
+   ]
+  },
+  "border-yellow-600": {
+   "props": {
+    "border_color": "#ca8a04"
+   },
+   "text": [
+    "Border colour #ca8a04"
+   ]
+  },
+  "border-yellow-700": {
+   "props": {
+    "border_color": "#a16207"
+   },
+   "text": [
+    "Border colour #a16207"
+   ]
+  },
+  "border-yellow-800": {
+   "props": {
+    "border_color": "#854d0e"
+   },
+   "text": [
+    "Border colour #854d0e"
+   ]
+  },
+  "border-yellow-900": {
+   "props": {
+    "border_color": "#713f12"
+   },
+   "text": [
+    "Border colour #713f12"
+   ]
+  },
+  "border-yellow-950": {
+   "props": {
+    "border_color": "#422006"
+   },
+   "text": [
+    "Border colour #422006"
+   ]
+  },
+  "border-zinc-100": {
+   "props": {
+    "border_color": "#f4f4f5"
+   },
+   "text": [
+    "Border colour #f4f4f5"
+   ]
+  },
+  "border-zinc-200": {
+   "props": {
+    "border_color": "#e4e4e7"
+   },
+   "text": [
+    "Border colour #e4e4e7"
+   ]
+  },
+  "border-zinc-300": {
+   "props": {
+    "border_color": "#d4d4d8"
+   },
+   "text": [
+    "Border colour #d4d4d8"
+   ]
+  },
+  "border-zinc-400": {
+   "props": {
+    "border_color": "#a1a1aa"
+   },
+   "text": [
+    "Border colour #a1a1aa"
+   ]
+  },
+  "border-zinc-50": {
+   "props": {
+    "border_color": "#fafafa"
+   },
+   "text": [
+    "Border colour #fafafa"
+   ]
+  },
+  "border-zinc-500": {
+   "props": {
+    "border_color": "#71717a"
+   },
+   "text": [
+    "Border colour #71717a"
+   ]
+  },
+  "border-zinc-600": {
+   "props": {
+    "border_color": "#52525b"
+   },
+   "text": [
+    "Border colour #52525b"
+   ]
+  },
+  "border-zinc-700": {
+   "props": {
+    "border_color": "#3f3f46"
+   },
+   "text": [
+    "Border colour #3f3f46"
+   ]
+  },
+  "border-zinc-800": {
+   "props": {
+    "border_color": "#27272a"
+   },
+   "text": [
+    "Border colour #27272a"
+   ]
+  },
+  "border-zinc-900": {
+   "props": {
+    "border_color": "#18181b"
+   },
+   "text": [
+    "Border colour #18181b"
+   ]
+  },
+  "border-zinc-950": {
+   "props": {
+    "border_color": "#09090b"
+   },
+   "text": [
+    "Border colour #09090b"
+   ]
+  },
+  "cursor-arrow": {
+   "props": {
+    "cursor": "arrow"
+   },
+   "text": [
+    "The mouse cursor becomes arrow over this widget"
+   ]
+  },
+  "cursor-crosshair": {
+   "props": {
+    "cursor": "crosshair"
+   },
+   "text": [
+    "The mouse cursor becomes crosshair over this widget"
+   ]
+  },
+  "cursor-default": {
+   "props": {
+    "cursor": "arrow"
+   },
+   "text": [
+    "The mouse cursor becomes arrow over this widget"
+   ]
+  },
+  "cursor-hand": {
+   "props": {
+    "cursor": "hand2"
+   },
+   "text": [
+    "The mouse cursor becomes hand2 over this widget"
+   ]
+  },
+  "cursor-help": {
+   "props": {
+    "cursor": "question_arrow"
+   },
+   "text": [
+    "The mouse cursor becomes question_arrow over this widget"
+   ]
+  },
+  "cursor-move": {
+   "props": {
+    "cursor": "fleur"
+   },
+   "text": [
+    "The mouse cursor becomes fleur over this widget"
+   ]
+  },
+  "cursor-none": {
+   "props": {
+    "cursor": "none"
+   },
+   "text": [
+    "The mouse cursor becomes none over this widget"
+   ]
+  },
+  "cursor-not-allowed": {
+   "props": {
+    "cursor": "X_cursor"
+   },
+   "text": [
+    "The mouse cursor becomes X_cursor over this widget"
+   ]
+  },
+  "cursor-pointer": {
+   "props": {
+    "cursor": "hand2"
+   },
+   "text": [
+    "The mouse cursor becomes hand2 over this widget"
+   ]
+  },
+  "cursor-progress": {
+   "props": {
+    "cursor": "watch"
+   },
+   "text": [
+    "The mouse cursor becomes watch over this widget"
+   ]
+  },
+  "cursor-text": {
+   "props": {
+    "cursor": "xterm"
+   },
+   "text": [
+    "The mouse cursor becomes xterm over this widget"
+   ]
+  },
+  "cursor-wait": {
+   "props": {
+    "cursor": "watch"
+   },
+   "text": [
+    "The mouse cursor becomes watch over this widget"
+   ]
+  },
+  "fg-amber-100": {
+   "props": {
+    "fg": "#fef3c7"
+   },
+   "text": [
+    "Text colour #fef3c7"
+   ]
+  },
+  "fg-amber-200": {
+   "props": {
+    "fg": "#fde68a"
+   },
+   "text": [
+    "Text colour #fde68a"
+   ]
+  },
+  "fg-amber-300": {
+   "props": {
+    "fg": "#fcd34d"
+   },
+   "text": [
+    "Text colour #fcd34d"
+   ]
+  },
+  "fg-amber-400": {
+   "props": {
+    "fg": "#fbbf24"
+   },
+   "text": [
+    "Text colour #fbbf24"
+   ]
+  },
+  "fg-amber-50": {
+   "props": {
+    "fg": "#fffbeb"
+   },
+   "text": [
+    "Text colour #fffbeb"
+   ]
+  },
+  "fg-amber-500": {
+   "props": {
+    "fg": "#f59e0b"
+   },
+   "text": [
+    "Text colour #f59e0b"
+   ]
+  },
+  "fg-amber-600": {
+   "props": {
+    "fg": "#d97706"
+   },
+   "text": [
+    "Text colour #d97706"
+   ]
+  },
+  "fg-amber-700": {
+   "props": {
+    "fg": "#b45309"
+   },
+   "text": [
+    "Text colour #b45309"
+   ]
+  },
+  "fg-amber-800": {
+   "props": {
+    "fg": "#92400e"
+   },
+   "text": [
+    "Text colour #92400e"
+   ]
+  },
+  "fg-amber-900": {
+   "props": {
+    "fg": "#78350f"
+   },
+   "text": [
+    "Text colour #78350f"
+   ]
+  },
+  "fg-amber-950": {
+   "props": {
+    "fg": "#451a03"
+   },
+   "text": [
+    "Text colour #451a03"
+   ]
+  },
+  "fg-black": {
+   "props": {
+    "fg": "#000000"
+   },
+   "text": [
+    "Text colour #000000"
+   ]
+  },
+  "fg-blue-100": {
+   "props": {
+    "fg": "#dbeafe"
+   },
+   "text": [
+    "Text colour #dbeafe"
+   ]
+  },
+  "fg-blue-200": {
+   "props": {
+    "fg": "#bfdbfe"
+   },
+   "text": [
+    "Text colour #bfdbfe"
+   ]
+  },
+  "fg-blue-300": {
+   "props": {
+    "fg": "#93c5fd"
+   },
+   "text": [
+    "Text colour #93c5fd"
+   ]
+  },
+  "fg-blue-400": {
+   "props": {
+    "fg": "#60a5fa"
+   },
+   "text": [
+    "Text colour #60a5fa"
+   ]
+  },
+  "fg-blue-50": {
+   "props": {
+    "fg": "#eff6ff"
+   },
+   "text": [
+    "Text colour #eff6ff"
+   ]
+  },
+  "fg-blue-500": {
+   "props": {
+    "fg": "#3b82f6"
+   },
+   "text": [
+    "Text colour #3b82f6"
+   ]
+  },
+  "fg-blue-600": {
+   "props": {
+    "fg": "#2563eb"
+   },
+   "text": [
+    "Text colour #2563eb"
+   ]
+  },
+  "fg-blue-700": {
+   "props": {
+    "fg": "#1d4ed8"
+   },
+   "text": [
+    "Text colour #1d4ed8"
+   ]
+  },
+  "fg-blue-800": {
+   "props": {
+    "fg": "#1e40af"
+   },
+   "text": [
+    "Text colour #1e40af"
+   ]
+  },
+  "fg-blue-900": {
+   "props": {
+    "fg": "#1e3a8a"
+   },
+   "text": [
+    "Text colour #1e3a8a"
+   ]
+  },
+  "fg-blue-950": {
+   "props": {
+    "fg": "#172554"
+   },
+   "text": [
+    "Text colour #172554"
+   ]
+  },
+  "fg-cyan-100": {
+   "props": {
+    "fg": "#cffafe"
+   },
+   "text": [
+    "Text colour #cffafe"
+   ]
+  },
+  "fg-cyan-200": {
+   "props": {
+    "fg": "#a5f3fc"
+   },
+   "text": [
+    "Text colour #a5f3fc"
+   ]
+  },
+  "fg-cyan-300": {
+   "props": {
+    "fg": "#67e8f9"
+   },
+   "text": [
+    "Text colour #67e8f9"
+   ]
+  },
+  "fg-cyan-400": {
+   "props": {
+    "fg": "#22d3ee"
+   },
+   "text": [
+    "Text colour #22d3ee"
+   ]
+  },
+  "fg-cyan-50": {
+   "props": {
+    "fg": "#ecfeff"
+   },
+   "text": [
+    "Text colour #ecfeff"
+   ]
+  },
+  "fg-cyan-500": {
+   "props": {
+    "fg": "#06b6d4"
+   },
+   "text": [
+    "Text colour #06b6d4"
+   ]
+  },
+  "fg-cyan-600": {
+   "props": {
+    "fg": "#0891b2"
+   },
+   "text": [
+    "Text colour #0891b2"
+   ]
+  },
+  "fg-cyan-700": {
+   "props": {
+    "fg": "#0e7490"
+   },
+   "text": [
+    "Text colour #0e7490"
+   ]
+  },
+  "fg-cyan-800": {
+   "props": {
+    "fg": "#155e75"
+   },
+   "text": [
+    "Text colour #155e75"
+   ]
+  },
+  "fg-cyan-900": {
+   "props": {
+    "fg": "#164e63"
+   },
+   "text": [
+    "Text colour #164e63"
+   ]
+  },
+  "fg-cyan-950": {
+   "props": {
+    "fg": "#083344"
+   },
+   "text": [
+    "Text colour #083344"
+   ]
+  },
+  "fg-emerald-100": {
+   "props": {
+    "fg": "#d1fae5"
+   },
+   "text": [
+    "Text colour #d1fae5"
+   ]
+  },
+  "fg-emerald-200": {
+   "props": {
+    "fg": "#a7f3d0"
+   },
+   "text": [
+    "Text colour #a7f3d0"
+   ]
+  },
+  "fg-emerald-300": {
+   "props": {
+    "fg": "#6ee7b7"
+   },
+   "text": [
+    "Text colour #6ee7b7"
+   ]
+  },
+  "fg-emerald-400": {
+   "props": {
+    "fg": "#34d399"
+   },
+   "text": [
+    "Text colour #34d399"
+   ]
+  },
+  "fg-emerald-50": {
+   "props": {
+    "fg": "#ecfdf5"
+   },
+   "text": [
+    "Text colour #ecfdf5"
+   ]
+  },
+  "fg-emerald-500": {
+   "props": {
+    "fg": "#10b981"
+   },
+   "text": [
+    "Text colour #10b981"
+   ]
+  },
+  "fg-emerald-600": {
+   "props": {
+    "fg": "#059669"
+   },
+   "text": [
+    "Text colour #059669"
+   ]
+  },
+  "fg-emerald-700": {
+   "props": {
+    "fg": "#047857"
+   },
+   "text": [
+    "Text colour #047857"
+   ]
+  },
+  "fg-emerald-800": {
+   "props": {
+    "fg": "#065f46"
+   },
+   "text": [
+    "Text colour #065f46"
+   ]
+  },
+  "fg-emerald-900": {
+   "props": {
+    "fg": "#064e3b"
+   },
+   "text": [
+    "Text colour #064e3b"
+   ]
+  },
+  "fg-emerald-950": {
+   "props": {
+    "fg": "#022c22"
+   },
+   "text": [
+    "Text colour #022c22"
+   ]
+  },
+  "fg-fuchsia-100": {
+   "props": {
+    "fg": "#fae8ff"
+   },
+   "text": [
+    "Text colour #fae8ff"
+   ]
+  },
+  "fg-fuchsia-200": {
+   "props": {
+    "fg": "#f5d0fe"
+   },
+   "text": [
+    "Text colour #f5d0fe"
+   ]
+  },
+  "fg-fuchsia-300": {
+   "props": {
+    "fg": "#f0abfc"
+   },
+   "text": [
+    "Text colour #f0abfc"
+   ]
+  },
+  "fg-fuchsia-400": {
+   "props": {
+    "fg": "#e879f9"
+   },
+   "text": [
+    "Text colour #e879f9"
+   ]
+  },
+  "fg-fuchsia-50": {
+   "props": {
+    "fg": "#fdf4ff"
+   },
+   "text": [
+    "Text colour #fdf4ff"
+   ]
+  },
+  "fg-fuchsia-500": {
+   "props": {
+    "fg": "#d946ef"
+   },
+   "text": [
+    "Text colour #d946ef"
+   ]
+  },
+  "fg-fuchsia-600": {
+   "props": {
+    "fg": "#c026d3"
+   },
+   "text": [
+    "Text colour #c026d3"
+   ]
+  },
+  "fg-fuchsia-700": {
+   "props": {
+    "fg": "#a21caf"
+   },
+   "text": [
+    "Text colour #a21caf"
+   ]
+  },
+  "fg-fuchsia-800": {
+   "props": {
+    "fg": "#86198f"
+   },
+   "text": [
+    "Text colour #86198f"
+   ]
+  },
+  "fg-fuchsia-900": {
+   "props": {
+    "fg": "#701a75"
+   },
+   "text": [
+    "Text colour #701a75"
+   ]
+  },
+  "fg-fuchsia-950": {
+   "props": {
+    "fg": "#4a044e"
+   },
+   "text": [
+    "Text colour #4a044e"
+   ]
+  },
+  "fg-gray-100": {
+   "props": {
+    "fg": "#f3f4f6"
+   },
+   "text": [
+    "Text colour #f3f4f6"
+   ]
+  },
+  "fg-gray-200": {
+   "props": {
+    "fg": "#e5e7eb"
+   },
+   "text": [
+    "Text colour #e5e7eb"
+   ]
+  },
+  "fg-gray-300": {
+   "props": {
+    "fg": "#d1d5db"
+   },
+   "text": [
+    "Text colour #d1d5db"
+   ]
+  },
+  "fg-gray-400": {
+   "props": {
+    "fg": "#9ca3af"
+   },
+   "text": [
+    "Text colour #9ca3af"
+   ]
+  },
+  "fg-gray-50": {
+   "props": {
+    "fg": "#f9fafb"
+   },
+   "text": [
+    "Text colour #f9fafb"
+   ]
+  },
+  "fg-gray-500": {
+   "props": {
+    "fg": "#6b7280"
+   },
+   "text": [
+    "Text colour #6b7280"
+   ]
+  },
+  "fg-gray-600": {
+   "props": {
+    "fg": "#4b5563"
+   },
+   "text": [
+    "Text colour #4b5563"
+   ]
+  },
+  "fg-gray-700": {
+   "props": {
+    "fg": "#374151"
+   },
+   "text": [
+    "Text colour #374151"
+   ]
+  },
+  "fg-gray-800": {
+   "props": {
+    "fg": "#1f2937"
+   },
+   "text": [
+    "Text colour #1f2937"
+   ]
+  },
+  "fg-gray-900": {
+   "props": {
+    "fg": "#111827"
+   },
+   "text": [
+    "Text colour #111827"
+   ]
+  },
+  "fg-gray-950": {
+   "props": {
+    "fg": "#030712"
+   },
+   "text": [
+    "Text colour #030712"
+   ]
+  },
+  "fg-green-100": {
+   "props": {
+    "fg": "#dcfce7"
+   },
+   "text": [
+    "Text colour #dcfce7"
+   ]
+  },
+  "fg-green-200": {
+   "props": {
+    "fg": "#bbf7d0"
+   },
+   "text": [
+    "Text colour #bbf7d0"
+   ]
+  },
+  "fg-green-300": {
+   "props": {
+    "fg": "#86efac"
+   },
+   "text": [
+    "Text colour #86efac"
+   ]
+  },
+  "fg-green-400": {
+   "props": {
+    "fg": "#4ade80"
+   },
+   "text": [
+    "Text colour #4ade80"
+   ]
+  },
+  "fg-green-50": {
+   "props": {
+    "fg": "#f0fdf4"
+   },
+   "text": [
+    "Text colour #f0fdf4"
+   ]
+  },
+  "fg-green-500": {
+   "props": {
+    "fg": "#22c55e"
+   },
+   "text": [
+    "Text colour #22c55e"
+   ]
+  },
+  "fg-green-600": {
+   "props": {
+    "fg": "#16a34a"
+   },
+   "text": [
+    "Text colour #16a34a"
+   ]
+  },
+  "fg-green-700": {
+   "props": {
+    "fg": "#15803d"
+   },
+   "text": [
+    "Text colour #15803d"
+   ]
+  },
+  "fg-green-800": {
+   "props": {
+    "fg": "#166534"
+   },
+   "text": [
+    "Text colour #166534"
+   ]
+  },
+  "fg-green-900": {
+   "props": {
+    "fg": "#14532d"
+   },
+   "text": [
+    "Text colour #14532d"
+   ]
+  },
+  "fg-green-950": {
+   "props": {
+    "fg": "#052e16"
+   },
+   "text": [
+    "Text colour #052e16"
+   ]
+  },
+  "fg-indigo-100": {
+   "props": {
+    "fg": "#e0e7ff"
+   },
+   "text": [
+    "Text colour #e0e7ff"
+   ]
+  },
+  "fg-indigo-200": {
+   "props": {
+    "fg": "#c7d2fe"
+   },
+   "text": [
+    "Text colour #c7d2fe"
+   ]
+  },
+  "fg-indigo-300": {
+   "props": {
+    "fg": "#a5b4fc"
+   },
+   "text": [
+    "Text colour #a5b4fc"
+   ]
+  },
+  "fg-indigo-400": {
+   "props": {
+    "fg": "#818cf8"
+   },
+   "text": [
+    "Text colour #818cf8"
+   ]
+  },
+  "fg-indigo-50": {
+   "props": {
+    "fg": "#eef2ff"
+   },
+   "text": [
+    "Text colour #eef2ff"
+   ]
+  },
+  "fg-indigo-500": {
+   "props": {
+    "fg": "#6366f1"
+   },
+   "text": [
+    "Text colour #6366f1"
+   ]
+  },
+  "fg-indigo-600": {
+   "props": {
+    "fg": "#4f46e5"
+   },
+   "text": [
+    "Text colour #4f46e5"
+   ]
+  },
+  "fg-indigo-700": {
+   "props": {
+    "fg": "#4338ca"
+   },
+   "text": [
+    "Text colour #4338ca"
+   ]
+  },
+  "fg-indigo-800": {
+   "props": {
+    "fg": "#3730a3"
+   },
+   "text": [
+    "Text colour #3730a3"
+   ]
+  },
+  "fg-indigo-900": {
+   "props": {
+    "fg": "#312e81"
+   },
+   "text": [
+    "Text colour #312e81"
+   ]
+  },
+  "fg-indigo-950": {
+   "props": {
+    "fg": "#1e1b4b"
+   },
+   "text": [
+    "Text colour #1e1b4b"
+   ]
+  },
+  "fg-lime-100": {
+   "props": {
+    "fg": "#ecfccb"
+   },
+   "text": [
+    "Text colour #ecfccb"
+   ]
+  },
+  "fg-lime-200": {
+   "props": {
+    "fg": "#d9f99d"
+   },
+   "text": [
+    "Text colour #d9f99d"
+   ]
+  },
+  "fg-lime-300": {
+   "props": {
+    "fg": "#bef264"
+   },
+   "text": [
+    "Text colour #bef264"
+   ]
+  },
+  "fg-lime-400": {
+   "props": {
+    "fg": "#a3e635"
+   },
+   "text": [
+    "Text colour #a3e635"
+   ]
+  },
+  "fg-lime-50": {
+   "props": {
+    "fg": "#f7fee7"
+   },
+   "text": [
+    "Text colour #f7fee7"
+   ]
+  },
+  "fg-lime-500": {
+   "props": {
+    "fg": "#84cc16"
+   },
+   "text": [
+    "Text colour #84cc16"
+   ]
+  },
+  "fg-lime-600": {
+   "props": {
+    "fg": "#65a30d"
+   },
+   "text": [
+    "Text colour #65a30d"
+   ]
+  },
+  "fg-lime-700": {
+   "props": {
+    "fg": "#4d7c0f"
+   },
+   "text": [
+    "Text colour #4d7c0f"
+   ]
+  },
+  "fg-lime-800": {
+   "props": {
+    "fg": "#3f6212"
+   },
+   "text": [
+    "Text colour #3f6212"
+   ]
+  },
+  "fg-lime-900": {
+   "props": {
+    "fg": "#365314"
+   },
+   "text": [
+    "Text colour #365314"
+   ]
+  },
+  "fg-lime-950": {
+   "props": {
+    "fg": "#1a2e05"
+   },
+   "text": [
+    "Text colour #1a2e05"
+   ]
+  },
+  "fg-neutral-100": {
+   "props": {
+    "fg": "#f5f5f5"
+   },
+   "text": [
+    "Text colour #f5f5f5"
+   ]
+  },
+  "fg-neutral-200": {
+   "props": {
+    "fg": "#e5e5e5"
+   },
+   "text": [
+    "Text colour #e5e5e5"
+   ]
+  },
+  "fg-neutral-300": {
+   "props": {
+    "fg": "#d4d4d4"
+   },
+   "text": [
+    "Text colour #d4d4d4"
+   ]
+  },
+  "fg-neutral-400": {
+   "props": {
+    "fg": "#a3a3a3"
+   },
+   "text": [
+    "Text colour #a3a3a3"
+   ]
+  },
+  "fg-neutral-50": {
+   "props": {
+    "fg": "#fafafa"
+   },
+   "text": [
+    "Text colour #fafafa"
+   ]
+  },
+  "fg-neutral-500": {
+   "props": {
+    "fg": "#737373"
+   },
+   "text": [
+    "Text colour #737373"
+   ]
+  },
+  "fg-neutral-600": {
+   "props": {
+    "fg": "#525252"
+   },
+   "text": [
+    "Text colour #525252"
+   ]
+  },
+  "fg-neutral-700": {
+   "props": {
+    "fg": "#404040"
+   },
+   "text": [
+    "Text colour #404040"
+   ]
+  },
+  "fg-neutral-800": {
+   "props": {
+    "fg": "#262626"
+   },
+   "text": [
+    "Text colour #262626"
+   ]
+  },
+  "fg-neutral-900": {
+   "props": {
+    "fg": "#171717"
+   },
+   "text": [
+    "Text colour #171717"
+   ]
+  },
+  "fg-neutral-950": {
+   "props": {
+    "fg": "#0a0a0a"
+   },
+   "text": [
+    "Text colour #0a0a0a"
+   ]
+  },
+  "fg-orange-100": {
+   "props": {
+    "fg": "#ffedd5"
+   },
+   "text": [
+    "Text colour #ffedd5"
+   ]
+  },
+  "fg-orange-200": {
+   "props": {
+    "fg": "#fed7aa"
+   },
+   "text": [
+    "Text colour #fed7aa"
+   ]
+  },
+  "fg-orange-300": {
+   "props": {
+    "fg": "#fdba74"
+   },
+   "text": [
+    "Text colour #fdba74"
+   ]
+  },
+  "fg-orange-400": {
+   "props": {
+    "fg": "#fb923c"
+   },
+   "text": [
+    "Text colour #fb923c"
+   ]
+  },
+  "fg-orange-50": {
+   "props": {
+    "fg": "#fff7ed"
+   },
+   "text": [
+    "Text colour #fff7ed"
+   ]
+  },
+  "fg-orange-500": {
+   "props": {
+    "fg": "#f97316"
+   },
+   "text": [
+    "Text colour #f97316"
+   ]
+  },
+  "fg-orange-600": {
+   "props": {
+    "fg": "#ea580c"
+   },
+   "text": [
+    "Text colour #ea580c"
+   ]
+  },
+  "fg-orange-700": {
+   "props": {
+    "fg": "#c2410c"
+   },
+   "text": [
+    "Text colour #c2410c"
+   ]
+  },
+  "fg-orange-800": {
+   "props": {
+    "fg": "#9a3412"
+   },
+   "text": [
+    "Text colour #9a3412"
+   ]
+  },
+  "fg-orange-900": {
+   "props": {
+    "fg": "#7c2d12"
+   },
+   "text": [
+    "Text colour #7c2d12"
+   ]
+  },
+  "fg-orange-950": {
+   "props": {
+    "fg": "#431407"
+   },
+   "text": [
+    "Text colour #431407"
+   ]
+  },
+  "fg-pink-100": {
+   "props": {
+    "fg": "#fce7f3"
+   },
+   "text": [
+    "Text colour #fce7f3"
+   ]
+  },
+  "fg-pink-200": {
+   "props": {
+    "fg": "#fbcfe8"
+   },
+   "text": [
+    "Text colour #fbcfe8"
+   ]
+  },
+  "fg-pink-300": {
+   "props": {
+    "fg": "#f9a8d4"
+   },
+   "text": [
+    "Text colour #f9a8d4"
+   ]
+  },
+  "fg-pink-400": {
+   "props": {
+    "fg": "#f472b6"
+   },
+   "text": [
+    "Text colour #f472b6"
+   ]
+  },
+  "fg-pink-50": {
+   "props": {
+    "fg": "#fdf2f8"
+   },
+   "text": [
+    "Text colour #fdf2f8"
+   ]
+  },
+  "fg-pink-500": {
+   "props": {
+    "fg": "#ec4899"
+   },
+   "text": [
+    "Text colour #ec4899"
+   ]
+  },
+  "fg-pink-600": {
+   "props": {
+    "fg": "#db2777"
+   },
+   "text": [
+    "Text colour #db2777"
+   ]
+  },
+  "fg-pink-700": {
+   "props": {
+    "fg": "#be185d"
+   },
+   "text": [
+    "Text colour #be185d"
+   ]
+  },
+  "fg-pink-800": {
+   "props": {
+    "fg": "#9d174d"
+   },
+   "text": [
+    "Text colour #9d174d"
+   ]
+  },
+  "fg-pink-900": {
+   "props": {
+    "fg": "#831843"
+   },
+   "text": [
+    "Text colour #831843"
+   ]
+  },
+  "fg-pink-950": {
+   "props": {
+    "fg": "#500724"
+   },
+   "text": [
+    "Text colour #500724"
+   ]
+  },
+  "fg-purple-100": {
+   "props": {
+    "fg": "#f3e8ff"
+   },
+   "text": [
+    "Text colour #f3e8ff"
+   ]
+  },
+  "fg-purple-200": {
+   "props": {
+    "fg": "#e9d5ff"
+   },
+   "text": [
+    "Text colour #e9d5ff"
+   ]
+  },
+  "fg-purple-300": {
+   "props": {
+    "fg": "#d8b4fe"
+   },
+   "text": [
+    "Text colour #d8b4fe"
+   ]
+  },
+  "fg-purple-400": {
+   "props": {
+    "fg": "#c084fc"
+   },
+   "text": [
+    "Text colour #c084fc"
+   ]
+  },
+  "fg-purple-50": {
+   "props": {
+    "fg": "#faf5ff"
+   },
+   "text": [
+    "Text colour #faf5ff"
+   ]
+  },
+  "fg-purple-500": {
+   "props": {
+    "fg": "#a855f7"
+   },
+   "text": [
+    "Text colour #a855f7"
+   ]
+  },
+  "fg-purple-600": {
+   "props": {
+    "fg": "#9333ea"
+   },
+   "text": [
+    "Text colour #9333ea"
+   ]
+  },
+  "fg-purple-700": {
+   "props": {
+    "fg": "#7e22ce"
+   },
+   "text": [
+    "Text colour #7e22ce"
+   ]
+  },
+  "fg-purple-800": {
+   "props": {
+    "fg": "#6b21a8"
+   },
+   "text": [
+    "Text colour #6b21a8"
+   ]
+  },
+  "fg-purple-900": {
+   "props": {
+    "fg": "#581c87"
+   },
+   "text": [
+    "Text colour #581c87"
+   ]
+  },
+  "fg-purple-950": {
+   "props": {
+    "fg": "#3b0764"
+   },
+   "text": [
+    "Text colour #3b0764"
+   ]
+  },
+  "fg-red-100": {
+   "props": {
+    "fg": "#fee2e2"
+   },
+   "text": [
+    "Text colour #fee2e2"
+   ]
+  },
+  "fg-red-200": {
+   "props": {
+    "fg": "#fecaca"
+   },
+   "text": [
+    "Text colour #fecaca"
+   ]
+  },
+  "fg-red-300": {
+   "props": {
+    "fg": "#fca5a5"
+   },
+   "text": [
+    "Text colour #fca5a5"
+   ]
+  },
+  "fg-red-400": {
+   "props": {
+    "fg": "#f87171"
+   },
+   "text": [
+    "Text colour #f87171"
+   ]
+  },
+  "fg-red-50": {
+   "props": {
+    "fg": "#fef2f2"
+   },
+   "text": [
+    "Text colour #fef2f2"
+   ]
+  },
+  "fg-red-500": {
+   "props": {
+    "fg": "#ef4444"
+   },
+   "text": [
+    "Text colour #ef4444"
+   ]
+  },
+  "fg-red-600": {
+   "props": {
+    "fg": "#dc2626"
+   },
+   "text": [
+    "Text colour #dc2626"
+   ]
+  },
+  "fg-red-700": {
+   "props": {
+    "fg": "#b91c1c"
+   },
+   "text": [
+    "Text colour #b91c1c"
+   ]
+  },
+  "fg-red-800": {
+   "props": {
+    "fg": "#991b1b"
+   },
+   "text": [
+    "Text colour #991b1b"
+   ]
+  },
+  "fg-red-900": {
+   "props": {
+    "fg": "#7f1d1d"
+   },
+   "text": [
+    "Text colour #7f1d1d"
+   ]
+  },
+  "fg-red-950": {
+   "props": {
+    "fg": "#450a0a"
+   },
+   "text": [
+    "Text colour #450a0a"
+   ]
+  },
+  "fg-rose-100": {
+   "props": {
+    "fg": "#ffe4e6"
+   },
+   "text": [
+    "Text colour #ffe4e6"
+   ]
+  },
+  "fg-rose-200": {
+   "props": {
+    "fg": "#fecdd3"
+   },
+   "text": [
+    "Text colour #fecdd3"
+   ]
+  },
+  "fg-rose-300": {
+   "props": {
+    "fg": "#fda4af"
+   },
+   "text": [
+    "Text colour #fda4af"
+   ]
+  },
+  "fg-rose-400": {
+   "props": {
+    "fg": "#fb7185"
+   },
+   "text": [
+    "Text colour #fb7185"
+   ]
+  },
+  "fg-rose-50": {
+   "props": {
+    "fg": "#fff1f2"
+   },
+   "text": [
+    "Text colour #fff1f2"
+   ]
+  },
+  "fg-rose-500": {
+   "props": {
+    "fg": "#f43f5e"
+   },
+   "text": [
+    "Text colour #f43f5e"
+   ]
+  },
+  "fg-rose-600": {
+   "props": {
+    "fg": "#e11d48"
+   },
+   "text": [
+    "Text colour #e11d48"
+   ]
+  },
+  "fg-rose-700": {
+   "props": {
+    "fg": "#be123c"
+   },
+   "text": [
+    "Text colour #be123c"
+   ]
+  },
+  "fg-rose-800": {
+   "props": {
+    "fg": "#9f1239"
+   },
+   "text": [
+    "Text colour #9f1239"
+   ]
+  },
+  "fg-rose-900": {
+   "props": {
+    "fg": "#881337"
+   },
+   "text": [
+    "Text colour #881337"
+   ]
+  },
+  "fg-rose-950": {
+   "props": {
+    "fg": "#4c0519"
+   },
+   "text": [
+    "Text colour #4c0519"
+   ]
+  },
+  "fg-sky-100": {
+   "props": {
+    "fg": "#e0f2fe"
+   },
+   "text": [
+    "Text colour #e0f2fe"
+   ]
+  },
+  "fg-sky-200": {
+   "props": {
+    "fg": "#bae6fd"
+   },
+   "text": [
+    "Text colour #bae6fd"
+   ]
+  },
+  "fg-sky-300": {
+   "props": {
+    "fg": "#7dd3fc"
+   },
+   "text": [
+    "Text colour #7dd3fc"
+   ]
+  },
+  "fg-sky-400": {
+   "props": {
+    "fg": "#38bdf8"
+   },
+   "text": [
+    "Text colour #38bdf8"
+   ]
+  },
+  "fg-sky-50": {
+   "props": {
+    "fg": "#f0f9ff"
+   },
+   "text": [
+    "Text colour #f0f9ff"
+   ]
+  },
+  "fg-sky-500": {
+   "props": {
+    "fg": "#0ea5e9"
+   },
+   "text": [
+    "Text colour #0ea5e9"
+   ]
+  },
+  "fg-sky-600": {
+   "props": {
+    "fg": "#0284c7"
+   },
+   "text": [
+    "Text colour #0284c7"
+   ]
+  },
+  "fg-sky-700": {
+   "props": {
+    "fg": "#0369a1"
+   },
+   "text": [
+    "Text colour #0369a1"
+   ]
+  },
+  "fg-sky-800": {
+   "props": {
+    "fg": "#075985"
+   },
+   "text": [
+    "Text colour #075985"
+   ]
+  },
+  "fg-sky-900": {
+   "props": {
+    "fg": "#0c4a6e"
+   },
+   "text": [
+    "Text colour #0c4a6e"
+   ]
+  },
+  "fg-sky-950": {
+   "props": {
+    "fg": "#082f49"
+   },
+   "text": [
+    "Text colour #082f49"
+   ]
+  },
+  "fg-slate-100": {
+   "props": {
+    "fg": "#f1f5f9"
+   },
+   "text": [
+    "Text colour #f1f5f9"
+   ]
+  },
+  "fg-slate-200": {
+   "props": {
+    "fg": "#e2e8f0"
+   },
+   "text": [
+    "Text colour #e2e8f0"
+   ]
+  },
+  "fg-slate-300": {
+   "props": {
+    "fg": "#cbd5e1"
+   },
+   "text": [
+    "Text colour #cbd5e1"
+   ]
+  },
+  "fg-slate-400": {
+   "props": {
+    "fg": "#94a3b8"
+   },
+   "text": [
+    "Text colour #94a3b8"
+   ]
+  },
+  "fg-slate-50": {
+   "props": {
+    "fg": "#f8fafc"
+   },
+   "text": [
+    "Text colour #f8fafc"
+   ]
+  },
+  "fg-slate-500": {
+   "props": {
+    "fg": "#64748b"
+   },
+   "text": [
+    "Text colour #64748b"
+   ]
+  },
+  "fg-slate-600": {
+   "props": {
+    "fg": "#475569"
+   },
+   "text": [
+    "Text colour #475569"
+   ]
+  },
+  "fg-slate-700": {
+   "props": {
+    "fg": "#334155"
+   },
+   "text": [
+    "Text colour #334155"
+   ]
+  },
+  "fg-slate-800": {
+   "props": {
+    "fg": "#1e293b"
+   },
+   "text": [
+    "Text colour #1e293b"
+   ]
+  },
+  "fg-slate-900": {
+   "props": {
+    "fg": "#0f172a"
+   },
+   "text": [
+    "Text colour #0f172a"
+   ]
+  },
+  "fg-slate-950": {
+   "props": {
+    "fg": "#020617"
+   },
+   "text": [
+    "Text colour #020617"
+   ]
+  },
+  "fg-stone-100": {
+   "props": {
+    "fg": "#f5f5f4"
+   },
+   "text": [
+    "Text colour #f5f5f4"
+   ]
+  },
+  "fg-stone-200": {
+   "props": {
+    "fg": "#e7e5e4"
+   },
+   "text": [
+    "Text colour #e7e5e4"
+   ]
+  },
+  "fg-stone-300": {
+   "props": {
+    "fg": "#d6d3d1"
+   },
+   "text": [
+    "Text colour #d6d3d1"
+   ]
+  },
+  "fg-stone-400": {
+   "props": {
+    "fg": "#a8a29e"
+   },
+   "text": [
+    "Text colour #a8a29e"
+   ]
+  },
+  "fg-stone-50": {
+   "props": {
+    "fg": "#fafaf9"
+   },
+   "text": [
+    "Text colour #fafaf9"
+   ]
+  },
+  "fg-stone-500": {
+   "props": {
+    "fg": "#78716c"
+   },
+   "text": [
+    "Text colour #78716c"
+   ]
+  },
+  "fg-stone-600": {
+   "props": {
+    "fg": "#57534e"
+   },
+   "text": [
+    "Text colour #57534e"
+   ]
+  },
+  "fg-stone-700": {
+   "props": {
+    "fg": "#44403c"
+   },
+   "text": [
+    "Text colour #44403c"
+   ]
+  },
+  "fg-stone-800": {
+   "props": {
+    "fg": "#292524"
+   },
+   "text": [
+    "Text colour #292524"
+   ]
+  },
+  "fg-stone-900": {
+   "props": {
+    "fg": "#1c1917"
+   },
+   "text": [
+    "Text colour #1c1917"
+   ]
+  },
+  "fg-stone-950": {
+   "props": {
+    "fg": "#0c0a09"
+   },
+   "text": [
+    "Text colour #0c0a09"
+   ]
+  },
+  "fg-teal-100": {
+   "props": {
+    "fg": "#ccfbf1"
+   },
+   "text": [
+    "Text colour #ccfbf1"
+   ]
+  },
+  "fg-teal-200": {
+   "props": {
+    "fg": "#99f6e4"
+   },
+   "text": [
+    "Text colour #99f6e4"
+   ]
+  },
+  "fg-teal-300": {
+   "props": {
+    "fg": "#5eead4"
+   },
+   "text": [
+    "Text colour #5eead4"
+   ]
+  },
+  "fg-teal-400": {
+   "props": {
+    "fg": "#2dd4bf"
+   },
+   "text": [
+    "Text colour #2dd4bf"
+   ]
+  },
+  "fg-teal-50": {
+   "props": {
+    "fg": "#f0fdfa"
+   },
+   "text": [
+    "Text colour #f0fdfa"
+   ]
+  },
+  "fg-teal-500": {
+   "props": {
+    "fg": "#14b8a6"
+   },
+   "text": [
+    "Text colour #14b8a6"
+   ]
+  },
+  "fg-teal-600": {
+   "props": {
+    "fg": "#0d9488"
+   },
+   "text": [
+    "Text colour #0d9488"
+   ]
+  },
+  "fg-teal-700": {
+   "props": {
+    "fg": "#0f766e"
+   },
+   "text": [
+    "Text colour #0f766e"
+   ]
+  },
+  "fg-teal-800": {
+   "props": {
+    "fg": "#115e59"
+   },
+   "text": [
+    "Text colour #115e59"
+   ]
+  },
+  "fg-teal-900": {
+   "props": {
+    "fg": "#134e4a"
+   },
+   "text": [
+    "Text colour #134e4a"
+   ]
+  },
+  "fg-teal-950": {
+   "props": {
+    "fg": "#042f2e"
+   },
+   "text": [
+    "Text colour #042f2e"
+   ]
+  },
+  "fg-transparent": {
+   "props": {
+    "fg": "transparent"
+   },
+   "text": [
+    "Text colour transparent (accepted, and the text keeps its own colour)"
+   ]
+  },
+  "fg-violet-100": {
+   "props": {
+    "fg": "#ede9fe"
+   },
+   "text": [
+    "Text colour #ede9fe"
+   ]
+  },
+  "fg-violet-200": {
+   "props": {
+    "fg": "#ddd6fe"
+   },
+   "text": [
+    "Text colour #ddd6fe"
+   ]
+  },
+  "fg-violet-300": {
+   "props": {
+    "fg": "#c4b5fd"
+   },
+   "text": [
+    "Text colour #c4b5fd"
+   ]
+  },
+  "fg-violet-400": {
+   "props": {
+    "fg": "#a78bfa"
+   },
+   "text": [
+    "Text colour #a78bfa"
+   ]
+  },
+  "fg-violet-50": {
+   "props": {
+    "fg": "#f5f3ff"
+   },
+   "text": [
+    "Text colour #f5f3ff"
+   ]
+  },
+  "fg-violet-500": {
+   "props": {
+    "fg": "#8b5cf6"
+   },
+   "text": [
+    "Text colour #8b5cf6"
+   ]
+  },
+  "fg-violet-600": {
+   "props": {
+    "fg": "#7c3aed"
+   },
+   "text": [
+    "Text colour #7c3aed"
+   ]
+  },
+  "fg-violet-700": {
+   "props": {
+    "fg": "#6d28d9"
+   },
+   "text": [
+    "Text colour #6d28d9"
+   ]
+  },
+  "fg-violet-800": {
+   "props": {
+    "fg": "#5b21b6"
+   },
+   "text": [
+    "Text colour #5b21b6"
+   ]
+  },
+  "fg-violet-900": {
+   "props": {
+    "fg": "#4c1d95"
+   },
+   "text": [
+    "Text colour #4c1d95"
+   ]
+  },
+  "fg-violet-950": {
+   "props": {
+    "fg": "#2e1065"
+   },
+   "text": [
+    "Text colour #2e1065"
+   ]
+  },
+  "fg-white": {
+   "props": {
+    "fg": "#ffffff"
+   },
+   "text": [
+    "Text colour #ffffff"
+   ]
+  },
+  "fg-yellow-100": {
+   "props": {
+    "fg": "#fef9c3"
+   },
+   "text": [
+    "Text colour #fef9c3"
+   ]
+  },
+  "fg-yellow-200": {
+   "props": {
+    "fg": "#fef08a"
+   },
+   "text": [
+    "Text colour #fef08a"
+   ]
+  },
+  "fg-yellow-300": {
+   "props": {
+    "fg": "#fde047"
+   },
+   "text": [
+    "Text colour #fde047"
+   ]
+  },
+  "fg-yellow-400": {
+   "props": {
+    "fg": "#facc15"
+   },
+   "text": [
+    "Text colour #facc15"
+   ]
+  },
+  "fg-yellow-50": {
+   "props": {
+    "fg": "#fefce8"
+   },
+   "text": [
+    "Text colour #fefce8"
+   ]
+  },
+  "fg-yellow-500": {
+   "props": {
+    "fg": "#eab308"
+   },
+   "text": [
+    "Text colour #eab308"
+   ]
+  },
+  "fg-yellow-600": {
+   "props": {
+    "fg": "#ca8a04"
+   },
+   "text": [
+    "Text colour #ca8a04"
+   ]
+  },
+  "fg-yellow-700": {
+   "props": {
+    "fg": "#a16207"
+   },
+   "text": [
+    "Text colour #a16207"
+   ]
+  },
+  "fg-yellow-800": {
+   "props": {
+    "fg": "#854d0e"
+   },
+   "text": [
+    "Text colour #854d0e"
+   ]
+  },
+  "fg-yellow-900": {
+   "props": {
+    "fg": "#713f12"
+   },
+   "text": [
+    "Text colour #713f12"
+   ]
+  },
+  "fg-yellow-950": {
+   "props": {
+    "fg": "#422006"
+   },
+   "text": [
+    "Text colour #422006"
+   ]
+  },
+  "fg-zinc-100": {
+   "props": {
+    "fg": "#f4f4f5"
+   },
+   "text": [
+    "Text colour #f4f4f5"
+   ]
+  },
+  "fg-zinc-200": {
+   "props": {
+    "fg": "#e4e4e7"
+   },
+   "text": [
+    "Text colour #e4e4e7"
+   ]
+  },
+  "fg-zinc-300": {
+   "props": {
+    "fg": "#d4d4d8"
+   },
+   "text": [
+    "Text colour #d4d4d8"
+   ]
+  },
+  "fg-zinc-400": {
+   "props": {
+    "fg": "#a1a1aa"
+   },
+   "text": [
+    "Text colour #a1a1aa"
+   ]
+  },
+  "fg-zinc-50": {
+   "props": {
+    "fg": "#fafafa"
+   },
+   "text": [
+    "Text colour #fafafa"
+   ]
+  },
+  "fg-zinc-500": {
+   "props": {
+    "fg": "#71717a"
+   },
+   "text": [
+    "Text colour #71717a"
+   ]
+  },
+  "fg-zinc-600": {
+   "props": {
+    "fg": "#52525b"
+   },
+   "text": [
+    "Text colour #52525b"
+   ]
+  },
+  "fg-zinc-700": {
+   "props": {
+    "fg": "#3f3f46"
+   },
+   "text": [
+    "Text colour #3f3f46"
+   ]
+  },
+  "fg-zinc-800": {
+   "props": {
+    "fg": "#27272a"
+   },
+   "text": [
+    "Text colour #27272a"
+   ]
+  },
+  "fg-zinc-900": {
+   "props": {
+    "fg": "#18181b"
+   },
+   "text": [
+    "Text colour #18181b"
+   ]
+  },
+  "fg-zinc-950": {
+   "props": {
+    "fg": "#09090b"
+   },
+   "text": [
+    "Text colour #09090b"
+   ]
+  },
+  "flex": {
+   "props": {
+    "flex": true
+   },
+   "text": [
+    "Makes this widget a flex container, so its children are laid out by tkwind"
+   ]
+  },
+  "flex-col": {
+   "props": {
+    "flex": true,
+    "flex_dir": "col"
+   },
+   "text": [
+    "Makes this widget a flex container, so its children are laid out by tkwind",
+    "Children stacked in a column"
+   ]
+  },
+  "flex-row": {
+   "props": {
+    "flex": true,
+    "flex_dir": "row"
+   },
+   "text": [
+    "Makes this widget a flex container, so its children are laid out by tkwind",
+    "Children stacked in a row"
+   ]
+  },
+  "flex-wrap": {
+   "props": {
+    "flex": true,
+    "wrap": true
+   },
+   "text": [
+    "Makes this widget a flex container, so its children are laid out by tkwind",
+    "Children wrap onto more than one line when they run out of room"
+   ]
+  },
+  "font-black": {
+   "props": {
+    "font_weight": "bold"
+   },
+   "text": [
+    "Bold text"
+   ]
+  },
+  "font-bold": {
+   "props": {
+    "font_weight": "bold"
+   },
+   "text": [
+    "Bold text"
+   ]
+  },
+  "font-extrabold": {
+   "props": {
+    "font_weight": "bold"
+   },
+   "text": [
+    "Bold text"
+   ]
+  },
+  "font-extralight": {
+   "props": {
+    "font_weight": "normal"
+   },
+   "text": [
+    "Normal weight text (Tk draws only normal and bold, so every weight below semibold looks the same)"
+   ]
+  },
+  "font-italic": {
+   "props": {
+    "font_slant": "italic"
+   },
+   "text": [
+    "Italic text"
+   ]
+  },
+  "font-light": {
+   "props": {
+    "font_weight": "normal"
+   },
+   "text": [
+    "Normal weight text (Tk draws only normal and bold, so every weight below semibold looks the same)"
+   ]
+  },
+  "font-medium": {
+   "props": {
+    "font_weight": "normal"
+   },
+   "text": [
+    "Normal weight text (Tk draws only normal and bold, so every weight below semibold looks the same)"
+   ]
+  },
+  "font-normal": {
+   "props": {
+    "font_weight": "normal"
+   },
+   "text": [
+    "Normal weight text (Tk draws only normal and bold, so every weight below semibold looks the same)"
+   ]
+  },
+  "font-not-italic": {
+   "props": {
+    "font_slant": "roman"
+   },
+   "text": [
+    "Upright text"
+   ]
+  },
+  "font-semibold": {
+   "props": {
+    "font_weight": "bold"
+   },
+   "text": [
+    "Bold text"
+   ]
+  },
+  "font-thin": {
+   "props": {
+    "font_weight": "normal"
+   },
+   "text": [
+    "Normal weight text (Tk draws only normal and bold, so every weight below semibold looks the same)"
+   ]
+  },
+  "gap-0": {
+   "props": {
+    "gap": 0
+   },
+   "text": [
+    "0px gap between the children"
+   ]
+  },
+  "gap-0.5": {
+   "props": {
+    "gap": 2
+   },
+   "text": [
+    "2px gap between the children"
+   ]
+  },
+  "gap-1": {
+   "props": {
+    "gap": 4
+   },
+   "text": [
+    "4px gap between the children"
+   ]
+  },
+  "gap-1.5": {
+   "props": {
+    "gap": 6
+   },
+   "text": [
+    "6px gap between the children"
+   ]
+  },
+  "gap-10": {
+   "props": {
+    "gap": 40
+   },
+   "text": [
+    "40px gap between the children"
+   ]
+  },
+  "gap-11": {
+   "props": {
+    "gap": 44
+   },
+   "text": [
+    "44px gap between the children"
+   ]
+  },
+  "gap-12": {
+   "props": {
+    "gap": 48
+   },
+   "text": [
+    "48px gap between the children"
+   ]
+  },
+  "gap-14": {
+   "props": {
+    "gap": 56
+   },
+   "text": [
+    "56px gap between the children"
+   ]
+  },
+  "gap-16": {
+   "props": {
+    "gap": 64
+   },
+   "text": [
+    "64px gap between the children"
+   ]
+  },
+  "gap-2": {
+   "props": {
+    "gap": 8
+   },
+   "text": [
+    "8px gap between the children"
+   ]
+  },
+  "gap-2.5": {
+   "props": {
+    "gap": 10
+   },
+   "text": [
+    "10px gap between the children"
+   ]
+  },
+  "gap-20": {
+   "props": {
+    "gap": 80
+   },
+   "text": [
+    "80px gap between the children"
+   ]
+  },
+  "gap-24": {
+   "props": {
+    "gap": 96
+   },
+   "text": [
+    "96px gap between the children"
+   ]
+  },
+  "gap-28": {
+   "props": {
+    "gap": 112
+   },
+   "text": [
+    "112px gap between the children"
+   ]
+  },
+  "gap-3": {
+   "props": {
+    "gap": 12
+   },
+   "text": [
+    "12px gap between the children"
+   ]
+  },
+  "gap-3.5": {
+   "props": {
+    "gap": 14
+   },
+   "text": [
+    "14px gap between the children"
+   ]
+  },
+  "gap-32": {
+   "props": {
+    "gap": 128
+   },
+   "text": [
+    "128px gap between the children"
+   ]
+  },
+  "gap-36": {
+   "props": {
+    "gap": 144
+   },
+   "text": [
+    "144px gap between the children"
+   ]
+  },
+  "gap-4": {
+   "props": {
+    "gap": 16
+   },
+   "text": [
+    "16px gap between the children"
+   ]
+  },
+  "gap-40": {
+   "props": {
+    "gap": 160
+   },
+   "text": [
+    "160px gap between the children"
+   ]
+  },
+  "gap-44": {
+   "props": {
+    "gap": 176
+   },
+   "text": [
+    "176px gap between the children"
+   ]
+  },
+  "gap-48": {
+   "props": {
+    "gap": 192
+   },
+   "text": [
+    "192px gap between the children"
+   ]
+  },
+  "gap-5": {
+   "props": {
+    "gap": 20
+   },
+   "text": [
+    "20px gap between the children"
+   ]
+  },
+  "gap-52": {
+   "props": {
+    "gap": 208
+   },
+   "text": [
+    "208px gap between the children"
+   ]
+  },
+  "gap-56": {
+   "props": {
+    "gap": 224
+   },
+   "text": [
+    "224px gap between the children"
+   ]
+  },
+  "gap-6": {
+   "props": {
+    "gap": 24
+   },
+   "text": [
+    "24px gap between the children"
+   ]
+  },
+  "gap-60": {
+   "props": {
+    "gap": 240
+   },
+   "text": [
+    "240px gap between the children"
+   ]
+  },
+  "gap-64": {
+   "props": {
+    "gap": 256
+   },
+   "text": [
+    "256px gap between the children"
+   ]
+  },
+  "gap-7": {
+   "props": {
+    "gap": 28
+   },
+   "text": [
+    "28px gap between the children"
+   ]
+  },
+  "gap-72": {
+   "props": {
+    "gap": 288
+   },
+   "text": [
+    "288px gap between the children"
+   ]
+  },
+  "gap-8": {
+   "props": {
+    "gap": 32
+   },
+   "text": [
+    "32px gap between the children"
+   ]
+  },
+  "gap-80": {
+   "props": {
+    "gap": 320
+   },
+   "text": [
+    "320px gap between the children"
+   ]
+  },
+  "gap-9": {
+   "props": {
+    "gap": 36
+   },
+   "text": [
+    "36px gap between the children"
+   ]
+  },
+  "gap-96": {
+   "props": {
+    "gap": 384
+   },
+   "text": [
+    "384px gap between the children"
+   ]
+  },
+  "gap-px": {
+   "props": {
+    "gap": 1
+   },
+   "text": [
+    "1px gap between the children"
+   ]
+  },
+  "h-0": {
+   "props": {
+    "height": 0
+   },
+   "text": [
+    "0px tall"
+   ]
+  },
+  "h-0.5": {
+   "props": {
+    "height": 2
+   },
+   "text": [
+    "2px tall"
+   ]
+  },
+  "h-1": {
+   "props": {
+    "height": 4
+   },
+   "text": [
+    "4px tall"
+   ]
+  },
+  "h-1.5": {
+   "props": {
+    "height": 6
+   },
+   "text": [
+    "6px tall"
+   ]
+  },
+  "h-10": {
+   "props": {
+    "height": 40
+   },
+   "text": [
+    "40px tall"
+   ]
+  },
+  "h-11": {
+   "props": {
+    "height": 44
+   },
+   "text": [
+    "44px tall"
+   ]
+  },
+  "h-12": {
+   "props": {
+    "height": 48
+   },
+   "text": [
+    "48px tall"
+   ]
+  },
+  "h-14": {
+   "props": {
+    "height": 56
+   },
+   "text": [
+    "56px tall"
+   ]
+  },
+  "h-16": {
+   "props": {
+    "height": 64
+   },
+   "text": [
+    "64px tall"
+   ]
+  },
+  "h-2": {
+   "props": {
+    "height": 8
+   },
+   "text": [
+    "8px tall"
+   ]
+  },
+  "h-2.5": {
+   "props": {
+    "height": 10
+   },
+   "text": [
+    "10px tall"
+   ]
+  },
+  "h-20": {
+   "props": {
+    "height": 80
+   },
+   "text": [
+    "80px tall"
+   ]
+  },
+  "h-24": {
+   "props": {
+    "height": 96
+   },
+   "text": [
+    "96px tall"
+   ]
+  },
+  "h-28": {
+   "props": {
+    "height": 112
+   },
+   "text": [
+    "112px tall"
+   ]
+  },
+  "h-3": {
+   "props": {
+    "height": 12
+   },
+   "text": [
+    "12px tall"
+   ]
+  },
+  "h-3.5": {
+   "props": {
+    "height": 14
+   },
+   "text": [
+    "14px tall"
+   ]
+  },
+  "h-32": {
+   "props": {
+    "height": 128
+   },
+   "text": [
+    "128px tall"
+   ]
+  },
+  "h-36": {
+   "props": {
+    "height": 144
+   },
+   "text": [
+    "144px tall"
+   ]
+  },
+  "h-4": {
+   "props": {
+    "height": 16
+   },
+   "text": [
+    "16px tall"
+   ]
+  },
+  "h-40": {
+   "props": {
+    "height": 160
+   },
+   "text": [
+    "160px tall"
+   ]
+  },
+  "h-44": {
+   "props": {
+    "height": 176
+   },
+   "text": [
+    "176px tall"
+   ]
+  },
+  "h-48": {
+   "props": {
+    "height": 192
+   },
+   "text": [
+    "192px tall"
+   ]
+  },
+  "h-5": {
+   "props": {
+    "height": 20
+   },
+   "text": [
+    "20px tall"
+   ]
+  },
+  "h-52": {
+   "props": {
+    "height": 208
+   },
+   "text": [
+    "208px tall"
+   ]
+  },
+  "h-56": {
+   "props": {
+    "height": 224
+   },
+   "text": [
+    "224px tall"
+   ]
+  },
+  "h-6": {
+   "props": {
+    "height": 24
+   },
+   "text": [
+    "24px tall"
+   ]
+  },
+  "h-60": {
+   "props": {
+    "height": 240
+   },
+   "text": [
+    "240px tall"
+   ]
+  },
+  "h-64": {
+   "props": {
+    "height": 256
+   },
+   "text": [
+    "256px tall"
+   ]
+  },
+  "h-7": {
+   "props": {
+    "height": 28
+   },
+   "text": [
+    "28px tall"
+   ]
+  },
+  "h-72": {
+   "props": {
+    "height": 288
+   },
+   "text": [
+    "288px tall"
+   ]
+  },
+  "h-8": {
+   "props": {
+    "height": 32
+   },
+   "text": [
+    "32px tall"
+   ]
+  },
+  "h-80": {
+   "props": {
+    "height": 320
+   },
+   "text": [
+    "320px tall"
+   ]
+  },
+  "h-9": {
+   "props": {
+    "height": 36
+   },
+   "text": [
+    "36px tall"
+   ]
+  },
+  "h-96": {
+   "props": {
+    "height": 384
+   },
+   "text": [
+    "384px tall"
+   ]
+  },
+  "h-full": {
+   "props": {
+    "h_full": true
+   },
+   "text": [
+    "Stretches to the full height of its parent"
+   ]
+  },
+  "h-px": {
+   "props": {
+    "height": 1
+   },
+   "text": [
+    "1px tall"
+   ]
+  },
+  "items-center": {
+   "props": {
+    "items": "center"
+   },
+   "text": [
+    "Children aligned to the centre"
+   ]
+  },
+  "items-end": {
+   "props": {
+    "items": "end"
+   },
+   "text": [
+    "Children aligned to the end (bottom or right)"
+   ]
+  },
+  "items-start": {
+   "props": {
+    "items": "start"
+   },
+   "text": [
+    "Children aligned to the start (top or left)"
+   ]
+  },
+  "items-stretch": {
+   "props": {
+    "items": "stretch"
+   },
+   "text": [
+    "Children aligned to the stretch to fill"
+   ]
+  },
+  "justify-between": {
+   "props": {
+    "justify": "between"
+   },
+   "text": [
+    "Children spread out with space between them"
+   ]
+  },
+  "justify-center": {
+   "props": {
+    "justify": "center"
+   },
+   "text": [
+    "Children packed in the centre"
+   ]
+  },
+  "justify-end": {
+   "props": {
+    "justify": "end"
+   },
+   "text": [
+    "Children packed at the end"
+   ]
+  },
+  "justify-start": {
+   "props": {
+    "justify": "start"
+   },
+   "text": [
+    "Children packed at the start"
+   ]
+  },
+  "leading-0": {
+   "props": {
+    "leading": 0
+   },
+   "text": [
+    "0px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-0.5": {
+   "props": {
+    "leading": 2
+   },
+   "text": [
+    "2px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-1": {
+   "props": {
+    "leading": 4
+   },
+   "text": [
+    "4px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-1.5": {
+   "props": {
+    "leading": 6
+   },
+   "text": [
+    "6px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-10": {
+   "props": {
+    "leading": 40
+   },
+   "text": [
+    "40px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-11": {
+   "props": {
+    "leading": 44
+   },
+   "text": [
+    "44px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-12": {
+   "props": {
+    "leading": 48
+   },
+   "text": [
+    "48px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-14": {
+   "props": {
+    "leading": 56
+   },
+   "text": [
+    "56px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-16": {
+   "props": {
+    "leading": 64
+   },
+   "text": [
+    "64px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-2": {
+   "props": {
+    "leading": 8
+   },
+   "text": [
+    "8px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-2.5": {
+   "props": {
+    "leading": 10
+   },
+   "text": [
+    "10px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-20": {
+   "props": {
+    "leading": 80
+   },
+   "text": [
+    "80px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-24": {
+   "props": {
+    "leading": 96
+   },
+   "text": [
+    "96px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-28": {
+   "props": {
+    "leading": 112
+   },
+   "text": [
+    "112px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-3": {
+   "props": {
+    "leading": 12
+   },
+   "text": [
+    "12px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-3.5": {
+   "props": {
+    "leading": 14
+   },
+   "text": [
+    "14px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-32": {
+   "props": {
+    "leading": 128
+   },
+   "text": [
+    "128px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-36": {
+   "props": {
+    "leading": 144
+   },
+   "text": [
+    "144px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-4": {
+   "props": {
+    "leading": 16
+   },
+   "text": [
+    "16px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-40": {
+   "props": {
+    "leading": 160
+   },
+   "text": [
+    "160px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-44": {
+   "props": {
+    "leading": 176
+   },
+   "text": [
+    "176px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-48": {
+   "props": {
+    "leading": 192
+   },
+   "text": [
+    "192px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-5": {
+   "props": {
+    "leading": 20
+   },
+   "text": [
+    "20px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-52": {
+   "props": {
+    "leading": 208
+   },
+   "text": [
+    "208px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-56": {
+   "props": {
+    "leading": 224
+   },
+   "text": [
+    "224px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-6": {
+   "props": {
+    "leading": 24
+   },
+   "text": [
+    "24px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-60": {
+   "props": {
+    "leading": 240
+   },
+   "text": [
+    "240px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-64": {
+   "props": {
+    "leading": 256
+   },
+   "text": [
+    "256px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-7": {
+   "props": {
+    "leading": 28
+   },
+   "text": [
+    "28px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-72": {
+   "props": {
+    "leading": 288
+   },
+   "text": [
+    "288px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-8": {
+   "props": {
+    "leading": 32
+   },
+   "text": [
+    "32px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-80": {
+   "props": {
+    "leading": 320
+   },
+   "text": [
+    "320px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-9": {
+   "props": {
+    "leading": 36
+   },
+   "text": [
+    "36px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-96": {
+   "props": {
+    "leading": 384
+   },
+   "text": [
+    "384px line spacing (tk.Text only)"
+   ]
+  },
+  "leading-px": {
+   "props": {
+    "leading": 1
+   },
+   "text": [
+    "1px line spacing (tk.Text only)"
+   ]
+  },
+  "line-through": {
+   "props": {
+    "overstrike": true
+   },
+   "text": [
+    "Struck-through text"
+   ]
+  },
+  "order-0": {
+   "props": {
+    "order": 0
+   },
+   "text": [
+    "Sorted into position 0 inside a flex container"
+   ]
+  },
+  "order-1": {
+   "props": {
+    "order": 1
+   },
+   "text": [
+    "Sorted into position 1 inside a flex container"
+   ]
+  },
+  "order-10": {
+   "props": {
+    "order": 10
+   },
+   "text": [
+    "Sorted into position 10 inside a flex container"
+   ]
+  },
+  "order-11": {
+   "props": {
+    "order": 11
+   },
+   "text": [
+    "Sorted into position 11 inside a flex container"
+   ]
+  },
+  "order-12": {
+   "props": {
+    "order": 12
+   },
+   "text": [
+    "Sorted into position 12 inside a flex container"
+   ]
+  },
+  "order-13": {
+   "props": {
+    "order": 13
+   },
+   "text": [
+    "Sorted into position 13 inside a flex container"
+   ]
+  },
+  "order-14": {
+   "props": {
+    "order": 14
+   },
+   "text": [
+    "Sorted into position 14 inside a flex container"
+   ]
+  },
+  "order-15": {
+   "props": {
+    "order": 15
+   },
+   "text": [
+    "Sorted into position 15 inside a flex container"
+   ]
+  },
+  "order-16": {
+   "props": {
+    "order": 16
+   },
+   "text": [
+    "Sorted into position 16 inside a flex container"
+   ]
+  },
+  "order-17": {
+   "props": {
+    "order": 17
+   },
+   "text": [
+    "Sorted into position 17 inside a flex container"
+   ]
+  },
+  "order-18": {
+   "props": {
+    "order": 18
+   },
+   "text": [
+    "Sorted into position 18 inside a flex container"
+   ]
+  },
+  "order-19": {
+   "props": {
+    "order": 19
+   },
+   "text": [
+    "Sorted into position 19 inside a flex container"
+   ]
+  },
+  "order-2": {
+   "props": {
+    "order": 2
+   },
+   "text": [
+    "Sorted into position 2 inside a flex container"
+   ]
+  },
+  "order-20": {
+   "props": {
+    "order": 20
+   },
+   "text": [
+    "Sorted into position 20 inside a flex container"
+   ]
+  },
+  "order-21": {
+   "props": {
+    "order": 21
+   },
+   "text": [
+    "Sorted into position 21 inside a flex container"
+   ]
+  },
+  "order-22": {
+   "props": {
+    "order": 22
+   },
+   "text": [
+    "Sorted into position 22 inside a flex container"
+   ]
+  },
+  "order-23": {
+   "props": {
+    "order": 23
+   },
+   "text": [
+    "Sorted into position 23 inside a flex container"
+   ]
+  },
+  "order-24": {
+   "props": {
+    "order": 24
+   },
+   "text": [
+    "Sorted into position 24 inside a flex container"
+   ]
+  },
+  "order-25": {
+   "props": {
+    "order": 25
+   },
+   "text": [
+    "Sorted into position 25 inside a flex container"
+   ]
+  },
+  "order-26": {
+   "props": {
+    "order": 26
+   },
+   "text": [
+    "Sorted into position 26 inside a flex container"
+   ]
+  },
+  "order-27": {
+   "props": {
+    "order": 27
+   },
+   "text": [
+    "Sorted into position 27 inside a flex container"
+   ]
+  },
+  "order-28": {
+   "props": {
+    "order": 28
+   },
+   "text": [
+    "Sorted into position 28 inside a flex container"
+   ]
+  },
+  "order-29": {
+   "props": {
+    "order": 29
+   },
+   "text": [
+    "Sorted into position 29 inside a flex container"
+   ]
+  },
+  "order-3": {
+   "props": {
+    "order": 3
+   },
+   "text": [
+    "Sorted into position 3 inside a flex container"
+   ]
+  },
+  "order-30": {
+   "props": {
+    "order": 30
+   },
+   "text": [
+    "Sorted into position 30 inside a flex container"
+   ]
+  },
+  "order-31": {
+   "props": {
+    "order": 31
+   },
+   "text": [
+    "Sorted into position 31 inside a flex container"
+   ]
+  },
+  "order-32": {
+   "props": {
+    "order": 32
+   },
+   "text": [
+    "Sorted into position 32 inside a flex container"
+   ]
+  },
+  "order-33": {
+   "props": {
+    "order": 33
+   },
+   "text": [
+    "Sorted into position 33 inside a flex container"
+   ]
+  },
+  "order-34": {
+   "props": {
+    "order": 34
+   },
+   "text": [
+    "Sorted into position 34 inside a flex container"
+   ]
+  },
+  "order-35": {
+   "props": {
+    "order": 35
+   },
+   "text": [
+    "Sorted into position 35 inside a flex container"
+   ]
+  },
+  "order-36": {
+   "props": {
+    "order": 36
+   },
+   "text": [
+    "Sorted into position 36 inside a flex container"
+   ]
+  },
+  "order-37": {
+   "props": {
+    "order": 37
+   },
+   "text": [
+    "Sorted into position 37 inside a flex container"
+   ]
+  },
+  "order-38": {
+   "props": {
+    "order": 38
+   },
+   "text": [
+    "Sorted into position 38 inside a flex container"
+   ]
+  },
+  "order-39": {
+   "props": {
+    "order": 39
+   },
+   "text": [
+    "Sorted into position 39 inside a flex container"
+   ]
+  },
+  "order-4": {
+   "props": {
+    "order": 4
+   },
+   "text": [
+    "Sorted into position 4 inside a flex container"
+   ]
+  },
+  "order-40": {
+   "props": {
+    "order": 40
+   },
+   "text": [
+    "Sorted into position 40 inside a flex container"
+   ]
+  },
+  "order-41": {
+   "props": {
+    "order": 41
+   },
+   "text": [
+    "Sorted into position 41 inside a flex container"
+   ]
+  },
+  "order-42": {
+   "props": {
+    "order": 42
+   },
+   "text": [
+    "Sorted into position 42 inside a flex container"
+   ]
+  },
+  "order-43": {
+   "props": {
+    "order": 43
+   },
+   "text": [
+    "Sorted into position 43 inside a flex container"
+   ]
+  },
+  "order-44": {
+   "props": {
+    "order": 44
+   },
+   "text": [
+    "Sorted into position 44 inside a flex container"
+   ]
+  },
+  "order-45": {
+   "props": {
+    "order": 45
+   },
+   "text": [
+    "Sorted into position 45 inside a flex container"
+   ]
+  },
+  "order-46": {
+   "props": {
+    "order": 46
+   },
+   "text": [
+    "Sorted into position 46 inside a flex container"
+   ]
+  },
+  "order-47": {
+   "props": {
+    "order": 47
+   },
+   "text": [
+    "Sorted into position 47 inside a flex container"
+   ]
+  },
+  "order-48": {
+   "props": {
+    "order": 48
+   },
+   "text": [
+    "Sorted into position 48 inside a flex container"
+   ]
+  },
+  "order-49": {
+   "props": {
+    "order": 49
+   },
+   "text": [
+    "Sorted into position 49 inside a flex container"
+   ]
+  },
+  "order-5": {
+   "props": {
+    "order": 5
+   },
+   "text": [
+    "Sorted into position 5 inside a flex container"
+   ]
+  },
+  "order-50": {
+   "props": {
+    "order": 50
+   },
+   "text": [
+    "Sorted into position 50 inside a flex container"
+   ]
+  },
+  "order-51": {
+   "props": {
+    "order": 51
+   },
+   "text": [
+    "Sorted into position 51 inside a flex container"
+   ]
+  },
+  "order-52": {
+   "props": {
+    "order": 52
+   },
+   "text": [
+    "Sorted into position 52 inside a flex container"
+   ]
+  },
+  "order-53": {
+   "props": {
+    "order": 53
+   },
+   "text": [
+    "Sorted into position 53 inside a flex container"
+   ]
+  },
+  "order-54": {
+   "props": {
+    "order": 54
+   },
+   "text": [
+    "Sorted into position 54 inside a flex container"
+   ]
+  },
+  "order-55": {
+   "props": {
+    "order": 55
+   },
+   "text": [
+    "Sorted into position 55 inside a flex container"
+   ]
+  },
+  "order-56": {
+   "props": {
+    "order": 56
+   },
+   "text": [
+    "Sorted into position 56 inside a flex container"
+   ]
+  },
+  "order-57": {
+   "props": {
+    "order": 57
+   },
+   "text": [
+    "Sorted into position 57 inside a flex container"
+   ]
+  },
+  "order-58": {
+   "props": {
+    "order": 58
+   },
+   "text": [
+    "Sorted into position 58 inside a flex container"
+   ]
+  },
+  "order-59": {
+   "props": {
+    "order": 59
+   },
+   "text": [
+    "Sorted into position 59 inside a flex container"
+   ]
+  },
+  "order-6": {
+   "props": {
+    "order": 6
+   },
+   "text": [
+    "Sorted into position 6 inside a flex container"
+   ]
+  },
+  "order-60": {
+   "props": {
+    "order": 60
+   },
+   "text": [
+    "Sorted into position 60 inside a flex container"
+   ]
+  },
+  "order-61": {
+   "props": {
+    "order": 61
+   },
+   "text": [
+    "Sorted into position 61 inside a flex container"
+   ]
+  },
+  "order-62": {
+   "props": {
+    "order": 62
+   },
+   "text": [
+    "Sorted into position 62 inside a flex container"
+   ]
+  },
+  "order-63": {
+   "props": {
+    "order": 63
+   },
+   "text": [
+    "Sorted into position 63 inside a flex container"
+   ]
+  },
+  "order-64": {
+   "props": {
+    "order": 64
+   },
+   "text": [
+    "Sorted into position 64 inside a flex container"
+   ]
+  },
+  "order-65": {
+   "props": {
+    "order": 65
+   },
+   "text": [
+    "Sorted into position 65 inside a flex container"
+   ]
+  },
+  "order-66": {
+   "props": {
+    "order": 66
+   },
+   "text": [
+    "Sorted into position 66 inside a flex container"
+   ]
+  },
+  "order-67": {
+   "props": {
+    "order": 67
+   },
+   "text": [
+    "Sorted into position 67 inside a flex container"
+   ]
+  },
+  "order-68": {
+   "props": {
+    "order": 68
+   },
+   "text": [
+    "Sorted into position 68 inside a flex container"
+   ]
+  },
+  "order-69": {
+   "props": {
+    "order": 69
+   },
+   "text": [
+    "Sorted into position 69 inside a flex container"
+   ]
+  },
+  "order-7": {
+   "props": {
+    "order": 7
+   },
+   "text": [
+    "Sorted into position 7 inside a flex container"
+   ]
+  },
+  "order-70": {
+   "props": {
+    "order": 70
+   },
+   "text": [
+    "Sorted into position 70 inside a flex container"
+   ]
+  },
+  "order-71": {
+   "props": {
+    "order": 71
+   },
+   "text": [
+    "Sorted into position 71 inside a flex container"
+   ]
+  },
+  "order-72": {
+   "props": {
+    "order": 72
+   },
+   "text": [
+    "Sorted into position 72 inside a flex container"
+   ]
+  },
+  "order-73": {
+   "props": {
+    "order": 73
+   },
+   "text": [
+    "Sorted into position 73 inside a flex container"
+   ]
+  },
+  "order-74": {
+   "props": {
+    "order": 74
+   },
+   "text": [
+    "Sorted into position 74 inside a flex container"
+   ]
+  },
+  "order-75": {
+   "props": {
+    "order": 75
+   },
+   "text": [
+    "Sorted into position 75 inside a flex container"
+   ]
+  },
+  "order-76": {
+   "props": {
+    "order": 76
+   },
+   "text": [
+    "Sorted into position 76 inside a flex container"
+   ]
+  },
+  "order-77": {
+   "props": {
+    "order": 77
+   },
+   "text": [
+    "Sorted into position 77 inside a flex container"
+   ]
+  },
+  "order-78": {
+   "props": {
+    "order": 78
+   },
+   "text": [
+    "Sorted into position 78 inside a flex container"
+   ]
+  },
+  "order-79": {
+   "props": {
+    "order": 79
+   },
+   "text": [
+    "Sorted into position 79 inside a flex container"
+   ]
+  },
+  "order-8": {
+   "props": {
+    "order": 8
+   },
+   "text": [
+    "Sorted into position 8 inside a flex container"
+   ]
+  },
+  "order-80": {
+   "props": {
+    "order": 80
+   },
+   "text": [
+    "Sorted into position 80 inside a flex container"
+   ]
+  },
+  "order-81": {
+   "props": {
+    "order": 81
+   },
+   "text": [
+    "Sorted into position 81 inside a flex container"
+   ]
+  },
+  "order-82": {
+   "props": {
+    "order": 82
+   },
+   "text": [
+    "Sorted into position 82 inside a flex container"
+   ]
+  },
+  "order-83": {
+   "props": {
+    "order": 83
+   },
+   "text": [
+    "Sorted into position 83 inside a flex container"
+   ]
+  },
+  "order-84": {
+   "props": {
+    "order": 84
+   },
+   "text": [
+    "Sorted into position 84 inside a flex container"
+   ]
+  },
+  "order-85": {
+   "props": {
+    "order": 85
+   },
+   "text": [
+    "Sorted into position 85 inside a flex container"
+   ]
+  },
+  "order-86": {
+   "props": {
+    "order": 86
+   },
+   "text": [
+    "Sorted into position 86 inside a flex container"
+   ]
+  },
+  "order-87": {
+   "props": {
+    "order": 87
+   },
+   "text": [
+    "Sorted into position 87 inside a flex container"
+   ]
+  },
+  "order-88": {
+   "props": {
+    "order": 88
+   },
+   "text": [
+    "Sorted into position 88 inside a flex container"
+   ]
+  },
+  "order-89": {
+   "props": {
+    "order": 89
+   },
+   "text": [
+    "Sorted into position 89 inside a flex container"
+   ]
+  },
+  "order-9": {
+   "props": {
+    "order": 9
+   },
+   "text": [
+    "Sorted into position 9 inside a flex container"
+   ]
+  },
+  "order-90": {
+   "props": {
+    "order": 90
+   },
+   "text": [
+    "Sorted into position 90 inside a flex container"
+   ]
+  },
+  "order-91": {
+   "props": {
+    "order": 91
+   },
+   "text": [
+    "Sorted into position 91 inside a flex container"
+   ]
+  },
+  "order-92": {
+   "props": {
+    "order": 92
+   },
+   "text": [
+    "Sorted into position 92 inside a flex container"
+   ]
+  },
+  "order-93": {
+   "props": {
+    "order": 93
+   },
+   "text": [
+    "Sorted into position 93 inside a flex container"
+   ]
+  },
+  "order-94": {
+   "props": {
+    "order": 94
+   },
+   "text": [
+    "Sorted into position 94 inside a flex container"
+   ]
+  },
+  "order-95": {
+   "props": {
+    "order": 95
+   },
+   "text": [
+    "Sorted into position 95 inside a flex container"
+   ]
+  },
+  "order-96": {
+   "props": {
+    "order": 96
+   },
+   "text": [
+    "Sorted into position 96 inside a flex container"
+   ]
+  },
+  "order-first": {
+   "props": {
+    "order": -9999
+   },
+   "text": [
+    "Sorted to the front inside a flex container"
+   ]
+  },
+  "order-last": {
+   "props": {
+    "order": 9999
+   },
+   "text": [
+    "Sorted to the back inside a flex container"
+   ]
+  },
+  "order-none": {
+   "props": {
+    "order": 0
+   },
+   "text": [
+    "Sorted into position 0 inside a flex container"
+   ]
+  },
+  "p-0": {
+   "props": {
+    "padx": 0,
+    "pady": 0
+   },
+   "text": [
+    "0px padding on all four sides"
+   ]
+  },
+  "p-0.5": {
+   "props": {
+    "padx": 2,
+    "pady": 2
+   },
+   "text": [
+    "2px padding on all four sides"
+   ]
+  },
+  "p-1": {
+   "props": {
+    "padx": 4,
+    "pady": 4
+   },
+   "text": [
+    "4px padding on all four sides"
+   ]
+  },
+  "p-1.5": {
+   "props": {
+    "padx": 6,
+    "pady": 6
+   },
+   "text": [
+    "6px padding on all four sides"
+   ]
+  },
+  "p-10": {
+   "props": {
+    "padx": 40,
+    "pady": 40
+   },
+   "text": [
+    "40px padding on all four sides"
+   ]
+  },
+  "p-11": {
+   "props": {
+    "padx": 44,
+    "pady": 44
+   },
+   "text": [
+    "44px padding on all four sides"
+   ]
+  },
+  "p-12": {
+   "props": {
+    "padx": 48,
+    "pady": 48
+   },
+   "text": [
+    "48px padding on all four sides"
+   ]
+  },
+  "p-14": {
+   "props": {
+    "padx": 56,
+    "pady": 56
+   },
+   "text": [
+    "56px padding on all four sides"
+   ]
+  },
+  "p-16": {
+   "props": {
+    "padx": 64,
+    "pady": 64
+   },
+   "text": [
+    "64px padding on all four sides"
+   ]
+  },
+  "p-2": {
+   "props": {
+    "padx": 8,
+    "pady": 8
+   },
+   "text": [
+    "8px padding on all four sides"
+   ]
+  },
+  "p-2.5": {
+   "props": {
+    "padx": 10,
+    "pady": 10
+   },
+   "text": [
+    "10px padding on all four sides"
+   ]
+  },
+  "p-20": {
+   "props": {
+    "padx": 80,
+    "pady": 80
+   },
+   "text": [
+    "80px padding on all four sides"
+   ]
+  },
+  "p-24": {
+   "props": {
+    "padx": 96,
+    "pady": 96
+   },
+   "text": [
+    "96px padding on all four sides"
+   ]
+  },
+  "p-28": {
+   "props": {
+    "padx": 112,
+    "pady": 112
+   },
+   "text": [
+    "112px padding on all four sides"
+   ]
+  },
+  "p-3": {
+   "props": {
+    "padx": 12,
+    "pady": 12
+   },
+   "text": [
+    "12px padding on all four sides"
+   ]
+  },
+  "p-3.5": {
+   "props": {
+    "padx": 14,
+    "pady": 14
+   },
+   "text": [
+    "14px padding on all four sides"
+   ]
+  },
+  "p-32": {
+   "props": {
+    "padx": 128,
+    "pady": 128
+   },
+   "text": [
+    "128px padding on all four sides"
+   ]
+  },
+  "p-36": {
+   "props": {
+    "padx": 144,
+    "pady": 144
+   },
+   "text": [
+    "144px padding on all four sides"
+   ]
+  },
+  "p-4": {
+   "props": {
+    "padx": 16,
+    "pady": 16
+   },
+   "text": [
+    "16px padding on all four sides"
+   ]
+  },
+  "p-40": {
+   "props": {
+    "padx": 160,
+    "pady": 160
+   },
+   "text": [
+    "160px padding on all four sides"
+   ]
+  },
+  "p-44": {
+   "props": {
+    "padx": 176,
+    "pady": 176
+   },
+   "text": [
+    "176px padding on all four sides"
+   ]
+  },
+  "p-48": {
+   "props": {
+    "padx": 192,
+    "pady": 192
+   },
+   "text": [
+    "192px padding on all four sides"
+   ]
+  },
+  "p-5": {
+   "props": {
+    "padx": 20,
+    "pady": 20
+   },
+   "text": [
+    "20px padding on all four sides"
+   ]
+  },
+  "p-52": {
+   "props": {
+    "padx": 208,
+    "pady": 208
+   },
+   "text": [
+    "208px padding on all four sides"
+   ]
+  },
+  "p-56": {
+   "props": {
+    "padx": 224,
+    "pady": 224
+   },
+   "text": [
+    "224px padding on all four sides"
+   ]
+  },
+  "p-6": {
+   "props": {
+    "padx": 24,
+    "pady": 24
+   },
+   "text": [
+    "24px padding on all four sides"
+   ]
+  },
+  "p-60": {
+   "props": {
+    "padx": 240,
+    "pady": 240
+   },
+   "text": [
+    "240px padding on all four sides"
+   ]
+  },
+  "p-64": {
+   "props": {
+    "padx": 256,
+    "pady": 256
+   },
+   "text": [
+    "256px padding on all four sides"
+   ]
+  },
+  "p-7": {
+   "props": {
+    "padx": 28,
+    "pady": 28
+   },
+   "text": [
+    "28px padding on all four sides"
+   ]
+  },
+  "p-72": {
+   "props": {
+    "padx": 288,
+    "pady": 288
+   },
+   "text": [
+    "288px padding on all four sides"
+   ]
+  },
+  "p-8": {
+   "props": {
+    "padx": 32,
+    "pady": 32
+   },
+   "text": [
+    "32px padding on all four sides"
+   ]
+  },
+  "p-80": {
+   "props": {
+    "padx": 320,
+    "pady": 320
+   },
+   "text": [
+    "320px padding on all four sides"
+   ]
+  },
+  "p-9": {
+   "props": {
+    "padx": 36,
+    "pady": 36
+   },
+   "text": [
+    "36px padding on all four sides"
+   ]
+  },
+  "p-96": {
+   "props": {
+    "padx": 384,
+    "pady": 384
+   },
+   "text": [
+    "384px padding on all four sides"
+   ]
+  },
+  "p-px": {
+   "props": {
+    "padx": 1,
+    "pady": 1
+   },
+   "text": [
+    "1px padding on all four sides"
+   ]
+  },
+  "pb-0": {
+   "props": {
+    "pady": 0
+   },
+   "text": [
+    "0px padding on the top and bottom"
+   ]
+  },
+  "pb-0.5": {
+   "props": {
+    "pady": 2
+   },
+   "text": [
+    "2px padding on the top and bottom"
+   ]
+  },
+  "pb-1": {
+   "props": {
+    "pady": 4
+   },
+   "text": [
+    "4px padding on the top and bottom"
+   ]
+  },
+  "pb-1.5": {
+   "props": {
+    "pady": 6
+   },
+   "text": [
+    "6px padding on the top and bottom"
+   ]
+  },
+  "pb-10": {
+   "props": {
+    "pady": 40
+   },
+   "text": [
+    "40px padding on the top and bottom"
+   ]
+  },
+  "pb-11": {
+   "props": {
+    "pady": 44
+   },
+   "text": [
+    "44px padding on the top and bottom"
+   ]
+  },
+  "pb-12": {
+   "props": {
+    "pady": 48
+   },
+   "text": [
+    "48px padding on the top and bottom"
+   ]
+  },
+  "pb-14": {
+   "props": {
+    "pady": 56
+   },
+   "text": [
+    "56px padding on the top and bottom"
+   ]
+  },
+  "pb-16": {
+   "props": {
+    "pady": 64
+   },
+   "text": [
+    "64px padding on the top and bottom"
+   ]
+  },
+  "pb-2": {
+   "props": {
+    "pady": 8
+   },
+   "text": [
+    "8px padding on the top and bottom"
+   ]
+  },
+  "pb-2.5": {
+   "props": {
+    "pady": 10
+   },
+   "text": [
+    "10px padding on the top and bottom"
+   ]
+  },
+  "pb-20": {
+   "props": {
+    "pady": 80
+   },
+   "text": [
+    "80px padding on the top and bottom"
+   ]
+  },
+  "pb-24": {
+   "props": {
+    "pady": 96
+   },
+   "text": [
+    "96px padding on the top and bottom"
+   ]
+  },
+  "pb-28": {
+   "props": {
+    "pady": 112
+   },
+   "text": [
+    "112px padding on the top and bottom"
+   ]
+  },
+  "pb-3": {
+   "props": {
+    "pady": 12
+   },
+   "text": [
+    "12px padding on the top and bottom"
+   ]
+  },
+  "pb-3.5": {
+   "props": {
+    "pady": 14
+   },
+   "text": [
+    "14px padding on the top and bottom"
+   ]
+  },
+  "pb-32": {
+   "props": {
+    "pady": 128
+   },
+   "text": [
+    "128px padding on the top and bottom"
+   ]
+  },
+  "pb-36": {
+   "props": {
+    "pady": 144
+   },
+   "text": [
+    "144px padding on the top and bottom"
+   ]
+  },
+  "pb-4": {
+   "props": {
+    "pady": 16
+   },
+   "text": [
+    "16px padding on the top and bottom"
+   ]
+  },
+  "pb-40": {
+   "props": {
+    "pady": 160
+   },
+   "text": [
+    "160px padding on the top and bottom"
+   ]
+  },
+  "pb-44": {
+   "props": {
+    "pady": 176
+   },
+   "text": [
+    "176px padding on the top and bottom"
+   ]
+  },
+  "pb-48": {
+   "props": {
+    "pady": 192
+   },
+   "text": [
+    "192px padding on the top and bottom"
+   ]
+  },
+  "pb-5": {
+   "props": {
+    "pady": 20
+   },
+   "text": [
+    "20px padding on the top and bottom"
+   ]
+  },
+  "pb-52": {
+   "props": {
+    "pady": 208
+   },
+   "text": [
+    "208px padding on the top and bottom"
+   ]
+  },
+  "pb-56": {
+   "props": {
+    "pady": 224
+   },
+   "text": [
+    "224px padding on the top and bottom"
+   ]
+  },
+  "pb-6": {
+   "props": {
+    "pady": 24
+   },
+   "text": [
+    "24px padding on the top and bottom"
+   ]
+  },
+  "pb-60": {
+   "props": {
+    "pady": 240
+   },
+   "text": [
+    "240px padding on the top and bottom"
+   ]
+  },
+  "pb-64": {
+   "props": {
+    "pady": 256
+   },
+   "text": [
+    "256px padding on the top and bottom"
+   ]
+  },
+  "pb-7": {
+   "props": {
+    "pady": 28
+   },
+   "text": [
+    "28px padding on the top and bottom"
+   ]
+  },
+  "pb-72": {
+   "props": {
+    "pady": 288
+   },
+   "text": [
+    "288px padding on the top and bottom"
+   ]
+  },
+  "pb-8": {
+   "props": {
+    "pady": 32
+   },
+   "text": [
+    "32px padding on the top and bottom"
+   ]
+  },
+  "pb-80": {
+   "props": {
+    "pady": 320
+   },
+   "text": [
+    "320px padding on the top and bottom"
+   ]
+  },
+  "pb-9": {
+   "props": {
+    "pady": 36
+   },
+   "text": [
+    "36px padding on the top and bottom"
+   ]
+  },
+  "pb-96": {
+   "props": {
+    "pady": 384
+   },
+   "text": [
+    "384px padding on the top and bottom"
+   ]
+  },
+  "pb-px": {
+   "props": {
+    "pady": 1
+   },
+   "text": [
+    "1px padding on the top and bottom"
+   ]
+  },
+  "pl-0": {
+   "props": {
+    "padx": 0
+   },
+   "text": [
+    "0px padding on the left and right"
+   ]
+  },
+  "pl-0.5": {
+   "props": {
+    "padx": 2
+   },
+   "text": [
+    "2px padding on the left and right"
+   ]
+  },
+  "pl-1": {
+   "props": {
+    "padx": 4
+   },
+   "text": [
+    "4px padding on the left and right"
+   ]
+  },
+  "pl-1.5": {
+   "props": {
+    "padx": 6
+   },
+   "text": [
+    "6px padding on the left and right"
+   ]
+  },
+  "pl-10": {
+   "props": {
+    "padx": 40
+   },
+   "text": [
+    "40px padding on the left and right"
+   ]
+  },
+  "pl-11": {
+   "props": {
+    "padx": 44
+   },
+   "text": [
+    "44px padding on the left and right"
+   ]
+  },
+  "pl-12": {
+   "props": {
+    "padx": 48
+   },
+   "text": [
+    "48px padding on the left and right"
+   ]
+  },
+  "pl-14": {
+   "props": {
+    "padx": 56
+   },
+   "text": [
+    "56px padding on the left and right"
+   ]
+  },
+  "pl-16": {
+   "props": {
+    "padx": 64
+   },
+   "text": [
+    "64px padding on the left and right"
+   ]
+  },
+  "pl-2": {
+   "props": {
+    "padx": 8
+   },
+   "text": [
+    "8px padding on the left and right"
+   ]
+  },
+  "pl-2.5": {
+   "props": {
+    "padx": 10
+   },
+   "text": [
+    "10px padding on the left and right"
+   ]
+  },
+  "pl-20": {
+   "props": {
+    "padx": 80
+   },
+   "text": [
+    "80px padding on the left and right"
+   ]
+  },
+  "pl-24": {
+   "props": {
+    "padx": 96
+   },
+   "text": [
+    "96px padding on the left and right"
+   ]
+  },
+  "pl-28": {
+   "props": {
+    "padx": 112
+   },
+   "text": [
+    "112px padding on the left and right"
+   ]
+  },
+  "pl-3": {
+   "props": {
+    "padx": 12
+   },
+   "text": [
+    "12px padding on the left and right"
+   ]
+  },
+  "pl-3.5": {
+   "props": {
+    "padx": 14
+   },
+   "text": [
+    "14px padding on the left and right"
+   ]
+  },
+  "pl-32": {
+   "props": {
+    "padx": 128
+   },
+   "text": [
+    "128px padding on the left and right"
+   ]
+  },
+  "pl-36": {
+   "props": {
+    "padx": 144
+   },
+   "text": [
+    "144px padding on the left and right"
+   ]
+  },
+  "pl-4": {
+   "props": {
+    "padx": 16
+   },
+   "text": [
+    "16px padding on the left and right"
+   ]
+  },
+  "pl-40": {
+   "props": {
+    "padx": 160
+   },
+   "text": [
+    "160px padding on the left and right"
+   ]
+  },
+  "pl-44": {
+   "props": {
+    "padx": 176
+   },
+   "text": [
+    "176px padding on the left and right"
+   ]
+  },
+  "pl-48": {
+   "props": {
+    "padx": 192
+   },
+   "text": [
+    "192px padding on the left and right"
+   ]
+  },
+  "pl-5": {
+   "props": {
+    "padx": 20
+   },
+   "text": [
+    "20px padding on the left and right"
+   ]
+  },
+  "pl-52": {
+   "props": {
+    "padx": 208
+   },
+   "text": [
+    "208px padding on the left and right"
+   ]
+  },
+  "pl-56": {
+   "props": {
+    "padx": 224
+   },
+   "text": [
+    "224px padding on the left and right"
+   ]
+  },
+  "pl-6": {
+   "props": {
+    "padx": 24
+   },
+   "text": [
+    "24px padding on the left and right"
+   ]
+  },
+  "pl-60": {
+   "props": {
+    "padx": 240
+   },
+   "text": [
+    "240px padding on the left and right"
+   ]
+  },
+  "pl-64": {
+   "props": {
+    "padx": 256
+   },
+   "text": [
+    "256px padding on the left and right"
+   ]
+  },
+  "pl-7": {
+   "props": {
+    "padx": 28
+   },
+   "text": [
+    "28px padding on the left and right"
+   ]
+  },
+  "pl-72": {
+   "props": {
+    "padx": 288
+   },
+   "text": [
+    "288px padding on the left and right"
+   ]
+  },
+  "pl-8": {
+   "props": {
+    "padx": 32
+   },
+   "text": [
+    "32px padding on the left and right"
+   ]
+  },
+  "pl-80": {
+   "props": {
+    "padx": 320
+   },
+   "text": [
+    "320px padding on the left and right"
+   ]
+  },
+  "pl-9": {
+   "props": {
+    "padx": 36
+   },
+   "text": [
+    "36px padding on the left and right"
+   ]
+  },
+  "pl-96": {
+   "props": {
+    "padx": 384
+   },
+   "text": [
+    "384px padding on the left and right"
+   ]
+  },
+  "pl-px": {
+   "props": {
+    "padx": 1
+   },
+   "text": [
+    "1px padding on the left and right"
+   ]
+  },
+  "pr-0": {
+   "props": {
+    "padx": 0
+   },
+   "text": [
+    "0px padding on the left and right"
+   ]
+  },
+  "pr-0.5": {
+   "props": {
+    "padx": 2
+   },
+   "text": [
+    "2px padding on the left and right"
+   ]
+  },
+  "pr-1": {
+   "props": {
+    "padx": 4
+   },
+   "text": [
+    "4px padding on the left and right"
+   ]
+  },
+  "pr-1.5": {
+   "props": {
+    "padx": 6
+   },
+   "text": [
+    "6px padding on the left and right"
+   ]
+  },
+  "pr-10": {
+   "props": {
+    "padx": 40
+   },
+   "text": [
+    "40px padding on the left and right"
+   ]
+  },
+  "pr-11": {
+   "props": {
+    "padx": 44
+   },
+   "text": [
+    "44px padding on the left and right"
+   ]
+  },
+  "pr-12": {
+   "props": {
+    "padx": 48
+   },
+   "text": [
+    "48px padding on the left and right"
+   ]
+  },
+  "pr-14": {
+   "props": {
+    "padx": 56
+   },
+   "text": [
+    "56px padding on the left and right"
+   ]
+  },
+  "pr-16": {
+   "props": {
+    "padx": 64
+   },
+   "text": [
+    "64px padding on the left and right"
+   ]
+  },
+  "pr-2": {
+   "props": {
+    "padx": 8
+   },
+   "text": [
+    "8px padding on the left and right"
+   ]
+  },
+  "pr-2.5": {
+   "props": {
+    "padx": 10
+   },
+   "text": [
+    "10px padding on the left and right"
+   ]
+  },
+  "pr-20": {
+   "props": {
+    "padx": 80
+   },
+   "text": [
+    "80px padding on the left and right"
+   ]
+  },
+  "pr-24": {
+   "props": {
+    "padx": 96
+   },
+   "text": [
+    "96px padding on the left and right"
+   ]
+  },
+  "pr-28": {
+   "props": {
+    "padx": 112
+   },
+   "text": [
+    "112px padding on the left and right"
+   ]
+  },
+  "pr-3": {
+   "props": {
+    "padx": 12
+   },
+   "text": [
+    "12px padding on the left and right"
+   ]
+  },
+  "pr-3.5": {
+   "props": {
+    "padx": 14
+   },
+   "text": [
+    "14px padding on the left and right"
+   ]
+  },
+  "pr-32": {
+   "props": {
+    "padx": 128
+   },
+   "text": [
+    "128px padding on the left and right"
+   ]
+  },
+  "pr-36": {
+   "props": {
+    "padx": 144
+   },
+   "text": [
+    "144px padding on the left and right"
+   ]
+  },
+  "pr-4": {
+   "props": {
+    "padx": 16
+   },
+   "text": [
+    "16px padding on the left and right"
+   ]
+  },
+  "pr-40": {
+   "props": {
+    "padx": 160
+   },
+   "text": [
+    "160px padding on the left and right"
+   ]
+  },
+  "pr-44": {
+   "props": {
+    "padx": 176
+   },
+   "text": [
+    "176px padding on the left and right"
+   ]
+  },
+  "pr-48": {
+   "props": {
+    "padx": 192
+   },
+   "text": [
+    "192px padding on the left and right"
+   ]
+  },
+  "pr-5": {
+   "props": {
+    "padx": 20
+   },
+   "text": [
+    "20px padding on the left and right"
+   ]
+  },
+  "pr-52": {
+   "props": {
+    "padx": 208
+   },
+   "text": [
+    "208px padding on the left and right"
+   ]
+  },
+  "pr-56": {
+   "props": {
+    "padx": 224
+   },
+   "text": [
+    "224px padding on the left and right"
+   ]
+  },
+  "pr-6": {
+   "props": {
+    "padx": 24
+   },
+   "text": [
+    "24px padding on the left and right"
+   ]
+  },
+  "pr-60": {
+   "props": {
+    "padx": 240
+   },
+   "text": [
+    "240px padding on the left and right"
+   ]
+  },
+  "pr-64": {
+   "props": {
+    "padx": 256
+   },
+   "text": [
+    "256px padding on the left and right"
+   ]
+  },
+  "pr-7": {
+   "props": {
+    "padx": 28
+   },
+   "text": [
+    "28px padding on the left and right"
+   ]
+  },
+  "pr-72": {
+   "props": {
+    "padx": 288
+   },
+   "text": [
+    "288px padding on the left and right"
+   ]
+  },
+  "pr-8": {
+   "props": {
+    "padx": 32
+   },
+   "text": [
+    "32px padding on the left and right"
+   ]
+  },
+  "pr-80": {
+   "props": {
+    "padx": 320
+   },
+   "text": [
+    "320px padding on the left and right"
+   ]
+  },
+  "pr-9": {
+   "props": {
+    "padx": 36
+   },
+   "text": [
+    "36px padding on the left and right"
+   ]
+  },
+  "pr-96": {
+   "props": {
+    "padx": 384
+   },
+   "text": [
+    "384px padding on the left and right"
+   ]
+  },
+  "pr-px": {
+   "props": {
+    "padx": 1
+   },
+   "text": [
+    "1px padding on the left and right"
+   ]
+  },
+  "pt-0": {
+   "props": {
+    "pady": 0
+   },
+   "text": [
+    "0px padding on the top and bottom"
+   ]
+  },
+  "pt-0.5": {
+   "props": {
+    "pady": 2
+   },
+   "text": [
+    "2px padding on the top and bottom"
+   ]
+  },
+  "pt-1": {
+   "props": {
+    "pady": 4
+   },
+   "text": [
+    "4px padding on the top and bottom"
+   ]
+  },
+  "pt-1.5": {
+   "props": {
+    "pady": 6
+   },
+   "text": [
+    "6px padding on the top and bottom"
+   ]
+  },
+  "pt-10": {
+   "props": {
+    "pady": 40
+   },
+   "text": [
+    "40px padding on the top and bottom"
+   ]
+  },
+  "pt-11": {
+   "props": {
+    "pady": 44
+   },
+   "text": [
+    "44px padding on the top and bottom"
+   ]
+  },
+  "pt-12": {
+   "props": {
+    "pady": 48
+   },
+   "text": [
+    "48px padding on the top and bottom"
+   ]
+  },
+  "pt-14": {
+   "props": {
+    "pady": 56
+   },
+   "text": [
+    "56px padding on the top and bottom"
+   ]
+  },
+  "pt-16": {
+   "props": {
+    "pady": 64
+   },
+   "text": [
+    "64px padding on the top and bottom"
+   ]
+  },
+  "pt-2": {
+   "props": {
+    "pady": 8
+   },
+   "text": [
+    "8px padding on the top and bottom"
+   ]
+  },
+  "pt-2.5": {
+   "props": {
+    "pady": 10
+   },
+   "text": [
+    "10px padding on the top and bottom"
+   ]
+  },
+  "pt-20": {
+   "props": {
+    "pady": 80
+   },
+   "text": [
+    "80px padding on the top and bottom"
+   ]
+  },
+  "pt-24": {
+   "props": {
+    "pady": 96
+   },
+   "text": [
+    "96px padding on the top and bottom"
+   ]
+  },
+  "pt-28": {
+   "props": {
+    "pady": 112
+   },
+   "text": [
+    "112px padding on the top and bottom"
+   ]
+  },
+  "pt-3": {
+   "props": {
+    "pady": 12
+   },
+   "text": [
+    "12px padding on the top and bottom"
+   ]
+  },
+  "pt-3.5": {
+   "props": {
+    "pady": 14
+   },
+   "text": [
+    "14px padding on the top and bottom"
+   ]
+  },
+  "pt-32": {
+   "props": {
+    "pady": 128
+   },
+   "text": [
+    "128px padding on the top and bottom"
+   ]
+  },
+  "pt-36": {
+   "props": {
+    "pady": 144
+   },
+   "text": [
+    "144px padding on the top and bottom"
+   ]
+  },
+  "pt-4": {
+   "props": {
+    "pady": 16
+   },
+   "text": [
+    "16px padding on the top and bottom"
+   ]
+  },
+  "pt-40": {
+   "props": {
+    "pady": 160
+   },
+   "text": [
+    "160px padding on the top and bottom"
+   ]
+  },
+  "pt-44": {
+   "props": {
+    "pady": 176
+   },
+   "text": [
+    "176px padding on the top and bottom"
+   ]
+  },
+  "pt-48": {
+   "props": {
+    "pady": 192
+   },
+   "text": [
+    "192px padding on the top and bottom"
+   ]
+  },
+  "pt-5": {
+   "props": {
+    "pady": 20
+   },
+   "text": [
+    "20px padding on the top and bottom"
+   ]
+  },
+  "pt-52": {
+   "props": {
+    "pady": 208
+   },
+   "text": [
+    "208px padding on the top and bottom"
+   ]
+  },
+  "pt-56": {
+   "props": {
+    "pady": 224
+   },
+   "text": [
+    "224px padding on the top and bottom"
+   ]
+  },
+  "pt-6": {
+   "props": {
+    "pady": 24
+   },
+   "text": [
+    "24px padding on the top and bottom"
+   ]
+  },
+  "pt-60": {
+   "props": {
+    "pady": 240
+   },
+   "text": [
+    "240px padding on the top and bottom"
+   ]
+  },
+  "pt-64": {
+   "props": {
+    "pady": 256
+   },
+   "text": [
+    "256px padding on the top and bottom"
+   ]
+  },
+  "pt-7": {
+   "props": {
+    "pady": 28
+   },
+   "text": [
+    "28px padding on the top and bottom"
+   ]
+  },
+  "pt-72": {
+   "props": {
+    "pady": 288
+   },
+   "text": [
+    "288px padding on the top and bottom"
+   ]
+  },
+  "pt-8": {
+   "props": {
+    "pady": 32
+   },
+   "text": [
+    "32px padding on the top and bottom"
+   ]
+  },
+  "pt-80": {
+   "props": {
+    "pady": 320
+   },
+   "text": [
+    "320px padding on the top and bottom"
+   ]
+  },
+  "pt-9": {
+   "props": {
+    "pady": 36
+   },
+   "text": [
+    "36px padding on the top and bottom"
+   ]
+  },
+  "pt-96": {
+   "props": {
+    "pady": 384
+   },
+   "text": [
+    "384px padding on the top and bottom"
+   ]
+  },
+  "pt-px": {
+   "props": {
+    "pady": 1
+   },
+   "text": [
+    "1px padding on the top and bottom"
+   ]
+  },
+  "px-0": {
+   "props": {
+    "padx": 0
+   },
+   "text": [
+    "0px padding on the left and right"
+   ]
+  },
+  "px-0.5": {
+   "props": {
+    "padx": 2
+   },
+   "text": [
+    "2px padding on the left and right"
+   ]
+  },
+  "px-1": {
+   "props": {
+    "padx": 4
+   },
+   "text": [
+    "4px padding on the left and right"
+   ]
+  },
+  "px-1.5": {
+   "props": {
+    "padx": 6
+   },
+   "text": [
+    "6px padding on the left and right"
+   ]
+  },
+  "px-10": {
+   "props": {
+    "padx": 40
+   },
+   "text": [
+    "40px padding on the left and right"
+   ]
+  },
+  "px-11": {
+   "props": {
+    "padx": 44
+   },
+   "text": [
+    "44px padding on the left and right"
+   ]
+  },
+  "px-12": {
+   "props": {
+    "padx": 48
+   },
+   "text": [
+    "48px padding on the left and right"
+   ]
+  },
+  "px-14": {
+   "props": {
+    "padx": 56
+   },
+   "text": [
+    "56px padding on the left and right"
+   ]
+  },
+  "px-16": {
+   "props": {
+    "padx": 64
+   },
+   "text": [
+    "64px padding on the left and right"
+   ]
+  },
+  "px-2": {
+   "props": {
+    "padx": 8
+   },
+   "text": [
+    "8px padding on the left and right"
+   ]
+  },
+  "px-2.5": {
+   "props": {
+    "padx": 10
+   },
+   "text": [
+    "10px padding on the left and right"
+   ]
+  },
+  "px-20": {
+   "props": {
+    "padx": 80
+   },
+   "text": [
+    "80px padding on the left and right"
+   ]
+  },
+  "px-24": {
+   "props": {
+    "padx": 96
+   },
+   "text": [
+    "96px padding on the left and right"
+   ]
+  },
+  "px-28": {
+   "props": {
+    "padx": 112
+   },
+   "text": [
+    "112px padding on the left and right"
+   ]
+  },
+  "px-3": {
+   "props": {
+    "padx": 12
+   },
+   "text": [
+    "12px padding on the left and right"
+   ]
+  },
+  "px-3.5": {
+   "props": {
+    "padx": 14
+   },
+   "text": [
+    "14px padding on the left and right"
+   ]
+  },
+  "px-32": {
+   "props": {
+    "padx": 128
+   },
+   "text": [
+    "128px padding on the left and right"
+   ]
+  },
+  "px-36": {
+   "props": {
+    "padx": 144
+   },
+   "text": [
+    "144px padding on the left and right"
+   ]
+  },
+  "px-4": {
+   "props": {
+    "padx": 16
+   },
+   "text": [
+    "16px padding on the left and right"
+   ]
+  },
+  "px-40": {
+   "props": {
+    "padx": 160
+   },
+   "text": [
+    "160px padding on the left and right"
+   ]
+  },
+  "px-44": {
+   "props": {
+    "padx": 176
+   },
+   "text": [
+    "176px padding on the left and right"
+   ]
+  },
+  "px-48": {
+   "props": {
+    "padx": 192
+   },
+   "text": [
+    "192px padding on the left and right"
+   ]
+  },
+  "px-5": {
+   "props": {
+    "padx": 20
+   },
+   "text": [
+    "20px padding on the left and right"
+   ]
+  },
+  "px-52": {
+   "props": {
+    "padx": 208
+   },
+   "text": [
+    "208px padding on the left and right"
+   ]
+  },
+  "px-56": {
+   "props": {
+    "padx": 224
+   },
+   "text": [
+    "224px padding on the left and right"
+   ]
+  },
+  "px-6": {
+   "props": {
+    "padx": 24
+   },
+   "text": [
+    "24px padding on the left and right"
+   ]
+  },
+  "px-60": {
+   "props": {
+    "padx": 240
+   },
+   "text": [
+    "240px padding on the left and right"
+   ]
+  },
+  "px-64": {
+   "props": {
+    "padx": 256
+   },
+   "text": [
+    "256px padding on the left and right"
+   ]
+  },
+  "px-7": {
+   "props": {
+    "padx": 28
+   },
+   "text": [
+    "28px padding on the left and right"
+   ]
+  },
+  "px-72": {
+   "props": {
+    "padx": 288
+   },
+   "text": [
+    "288px padding on the left and right"
+   ]
+  },
+  "px-8": {
+   "props": {
+    "padx": 32
+   },
+   "text": [
+    "32px padding on the left and right"
+   ]
+  },
+  "px-80": {
+   "props": {
+    "padx": 320
+   },
+   "text": [
+    "320px padding on the left and right"
+   ]
+  },
+  "px-9": {
+   "props": {
+    "padx": 36
+   },
+   "text": [
+    "36px padding on the left and right"
+   ]
+  },
+  "px-96": {
+   "props": {
+    "padx": 384
+   },
+   "text": [
+    "384px padding on the left and right"
+   ]
+  },
+  "px-px": {
+   "props": {
+    "padx": 1
+   },
+   "text": [
+    "1px padding on the left and right"
+   ]
+  },
+  "py-0": {
+   "props": {
+    "pady": 0
+   },
+   "text": [
+    "0px padding on the top and bottom"
+   ]
+  },
+  "py-0.5": {
+   "props": {
+    "pady": 2
+   },
+   "text": [
+    "2px padding on the top and bottom"
+   ]
+  },
+  "py-1": {
+   "props": {
+    "pady": 4
+   },
+   "text": [
+    "4px padding on the top and bottom"
+   ]
+  },
+  "py-1.5": {
+   "props": {
+    "pady": 6
+   },
+   "text": [
+    "6px padding on the top and bottom"
+   ]
+  },
+  "py-10": {
+   "props": {
+    "pady": 40
+   },
+   "text": [
+    "40px padding on the top and bottom"
+   ]
+  },
+  "py-11": {
+   "props": {
+    "pady": 44
+   },
+   "text": [
+    "44px padding on the top and bottom"
+   ]
+  },
+  "py-12": {
+   "props": {
+    "pady": 48
+   },
+   "text": [
+    "48px padding on the top and bottom"
+   ]
+  },
+  "py-14": {
+   "props": {
+    "pady": 56
+   },
+   "text": [
+    "56px padding on the top and bottom"
+   ]
+  },
+  "py-16": {
+   "props": {
+    "pady": 64
+   },
+   "text": [
+    "64px padding on the top and bottom"
+   ]
+  },
+  "py-2": {
+   "props": {
+    "pady": 8
+   },
+   "text": [
+    "8px padding on the top and bottom"
+   ]
+  },
+  "py-2.5": {
+   "props": {
+    "pady": 10
+   },
+   "text": [
+    "10px padding on the top and bottom"
+   ]
+  },
+  "py-20": {
+   "props": {
+    "pady": 80
+   },
+   "text": [
+    "80px padding on the top and bottom"
+   ]
+  },
+  "py-24": {
+   "props": {
+    "pady": 96
+   },
+   "text": [
+    "96px padding on the top and bottom"
+   ]
+  },
+  "py-28": {
+   "props": {
+    "pady": 112
+   },
+   "text": [
+    "112px padding on the top and bottom"
+   ]
+  },
+  "py-3": {
+   "props": {
+    "pady": 12
+   },
+   "text": [
+    "12px padding on the top and bottom"
+   ]
+  },
+  "py-3.5": {
+   "props": {
+    "pady": 14
+   },
+   "text": [
+    "14px padding on the top and bottom"
+   ]
+  },
+  "py-32": {
+   "props": {
+    "pady": 128
+   },
+   "text": [
+    "128px padding on the top and bottom"
+   ]
+  },
+  "py-36": {
+   "props": {
+    "pady": 144
+   },
+   "text": [
+    "144px padding on the top and bottom"
+   ]
+  },
+  "py-4": {
+   "props": {
+    "pady": 16
+   },
+   "text": [
+    "16px padding on the top and bottom"
+   ]
+  },
+  "py-40": {
+   "props": {
+    "pady": 160
+   },
+   "text": [
+    "160px padding on the top and bottom"
+   ]
+  },
+  "py-44": {
+   "props": {
+    "pady": 176
+   },
+   "text": [
+    "176px padding on the top and bottom"
+   ]
+  },
+  "py-48": {
+   "props": {
+    "pady": 192
+   },
+   "text": [
+    "192px padding on the top and bottom"
+   ]
+  },
+  "py-5": {
+   "props": {
+    "pady": 20
+   },
+   "text": [
+    "20px padding on the top and bottom"
+   ]
+  },
+  "py-52": {
+   "props": {
+    "pady": 208
+   },
+   "text": [
+    "208px padding on the top and bottom"
+   ]
+  },
+  "py-56": {
+   "props": {
+    "pady": 224
+   },
+   "text": [
+    "224px padding on the top and bottom"
+   ]
+  },
+  "py-6": {
+   "props": {
+    "pady": 24
+   },
+   "text": [
+    "24px padding on the top and bottom"
+   ]
+  },
+  "py-60": {
+   "props": {
+    "pady": 240
+   },
+   "text": [
+    "240px padding on the top and bottom"
+   ]
+  },
+  "py-64": {
+   "props": {
+    "pady": 256
+   },
+   "text": [
+    "256px padding on the top and bottom"
+   ]
+  },
+  "py-7": {
+   "props": {
+    "pady": 28
+   },
+   "text": [
+    "28px padding on the top and bottom"
+   ]
+  },
+  "py-72": {
+   "props": {
+    "pady": 288
+   },
+   "text": [
+    "288px padding on the top and bottom"
+   ]
+  },
+  "py-8": {
+   "props": {
+    "pady": 32
+   },
+   "text": [
+    "32px padding on the top and bottom"
+   ]
+  },
+  "py-80": {
+   "props": {
+    "pady": 320
+   },
+   "text": [
+    "320px padding on the top and bottom"
+   ]
+  },
+  "py-9": {
+   "props": {
+    "pady": 36
+   },
+   "text": [
+    "36px padding on the top and bottom"
+   ]
+  },
+  "py-96": {
+   "props": {
+    "pady": 384
+   },
+   "text": [
+    "384px padding on the top and bottom"
+   ]
+  },
+  "py-px": {
+   "props": {
+    "pady": 1
+   },
+   "text": [
+    "1px padding on the top and bottom"
+   ]
+  },
+  "ring": {
+   "props": {
+    "ring_width": 3
+   },
+   "text": [
+    "A 3px focus ring"
+   ]
+  },
+  "ring-": {
+   "props": {
+    "ring_width": 3
+   },
+   "text": [
+    "A 3px focus ring"
+   ]
+  },
+  "ring-0": {
+   "props": {
+    "ring_width": 0
+   },
+   "text": [
+    "No focus ring"
+   ]
+  },
+  "ring-1": {
+   "props": {
+    "ring_width": 1
+   },
+   "text": [
+    "A 1px focus ring"
+   ]
+  },
+  "ring-2": {
+   "props": {
+    "ring_width": 2
+   },
+   "text": [
+    "A 2px focus ring"
+   ]
+  },
+  "ring-4": {
+   "props": {
+    "ring_width": 4
+   },
+   "text": [
+    "A 4px focus ring"
+   ]
+  },
+  "ring-8": {
+   "props": {
+    "ring_width": 8
+   },
+   "text": [
+    "A 8px focus ring"
+   ]
+  },
+  "ring-amber-100": {
+   "props": {
+    "ring_color": "#fef3c7"
+   },
+   "text": [
+    "Focus ring colour #fef3c7"
+   ]
+  },
+  "ring-amber-200": {
+   "props": {
+    "ring_color": "#fde68a"
+   },
+   "text": [
+    "Focus ring colour #fde68a"
+   ]
+  },
+  "ring-amber-300": {
+   "props": {
+    "ring_color": "#fcd34d"
+   },
+   "text": [
+    "Focus ring colour #fcd34d"
+   ]
+  },
+  "ring-amber-400": {
+   "props": {
+    "ring_color": "#fbbf24"
+   },
+   "text": [
+    "Focus ring colour #fbbf24"
+   ]
+  },
+  "ring-amber-50": {
+   "props": {
+    "ring_color": "#fffbeb"
+   },
+   "text": [
+    "Focus ring colour #fffbeb"
+   ]
+  },
+  "ring-amber-500": {
+   "props": {
+    "ring_color": "#f59e0b"
+   },
+   "text": [
+    "Focus ring colour #f59e0b"
+   ]
+  },
+  "ring-amber-600": {
+   "props": {
+    "ring_color": "#d97706"
+   },
+   "text": [
+    "Focus ring colour #d97706"
+   ]
+  },
+  "ring-amber-700": {
+   "props": {
+    "ring_color": "#b45309"
+   },
+   "text": [
+    "Focus ring colour #b45309"
+   ]
+  },
+  "ring-amber-800": {
+   "props": {
+    "ring_color": "#92400e"
+   },
+   "text": [
+    "Focus ring colour #92400e"
+   ]
+  },
+  "ring-amber-900": {
+   "props": {
+    "ring_color": "#78350f"
+   },
+   "text": [
+    "Focus ring colour #78350f"
+   ]
+  },
+  "ring-amber-950": {
+   "props": {
+    "ring_color": "#451a03"
+   },
+   "text": [
+    "Focus ring colour #451a03"
+   ]
+  },
+  "ring-black": {
+   "props": {
+    "ring_color": "#000000"
+   },
+   "text": [
+    "Focus ring colour #000000"
+   ]
+  },
+  "ring-blue-100": {
+   "props": {
+    "ring_color": "#dbeafe"
+   },
+   "text": [
+    "Focus ring colour #dbeafe"
+   ]
+  },
+  "ring-blue-200": {
+   "props": {
+    "ring_color": "#bfdbfe"
+   },
+   "text": [
+    "Focus ring colour #bfdbfe"
+   ]
+  },
+  "ring-blue-300": {
+   "props": {
+    "ring_color": "#93c5fd"
+   },
+   "text": [
+    "Focus ring colour #93c5fd"
+   ]
+  },
+  "ring-blue-400": {
+   "props": {
+    "ring_color": "#60a5fa"
+   },
+   "text": [
+    "Focus ring colour #60a5fa"
+   ]
+  },
+  "ring-blue-50": {
+   "props": {
+    "ring_color": "#eff6ff"
+   },
+   "text": [
+    "Focus ring colour #eff6ff"
+   ]
+  },
+  "ring-blue-500": {
+   "props": {
+    "ring_color": "#3b82f6"
+   },
+   "text": [
+    "Focus ring colour #3b82f6"
+   ]
+  },
+  "ring-blue-600": {
+   "props": {
+    "ring_color": "#2563eb"
+   },
+   "text": [
+    "Focus ring colour #2563eb"
+   ]
+  },
+  "ring-blue-700": {
+   "props": {
+    "ring_color": "#1d4ed8"
+   },
+   "text": [
+    "Focus ring colour #1d4ed8"
+   ]
+  },
+  "ring-blue-800": {
+   "props": {
+    "ring_color": "#1e40af"
+   },
+   "text": [
+    "Focus ring colour #1e40af"
+   ]
+  },
+  "ring-blue-900": {
+   "props": {
+    "ring_color": "#1e3a8a"
+   },
+   "text": [
+    "Focus ring colour #1e3a8a"
+   ]
+  },
+  "ring-blue-950": {
+   "props": {
+    "ring_color": "#172554"
+   },
+   "text": [
+    "Focus ring colour #172554"
+   ]
+  },
+  "ring-cyan-100": {
+   "props": {
+    "ring_color": "#cffafe"
+   },
+   "text": [
+    "Focus ring colour #cffafe"
+   ]
+  },
+  "ring-cyan-200": {
+   "props": {
+    "ring_color": "#a5f3fc"
+   },
+   "text": [
+    "Focus ring colour #a5f3fc"
+   ]
+  },
+  "ring-cyan-300": {
+   "props": {
+    "ring_color": "#67e8f9"
+   },
+   "text": [
+    "Focus ring colour #67e8f9"
+   ]
+  },
+  "ring-cyan-400": {
+   "props": {
+    "ring_color": "#22d3ee"
+   },
+   "text": [
+    "Focus ring colour #22d3ee"
+   ]
+  },
+  "ring-cyan-50": {
+   "props": {
+    "ring_color": "#ecfeff"
+   },
+   "text": [
+    "Focus ring colour #ecfeff"
+   ]
+  },
+  "ring-cyan-500": {
+   "props": {
+    "ring_color": "#06b6d4"
+   },
+   "text": [
+    "Focus ring colour #06b6d4"
+   ]
+  },
+  "ring-cyan-600": {
+   "props": {
+    "ring_color": "#0891b2"
+   },
+   "text": [
+    "Focus ring colour #0891b2"
+   ]
+  },
+  "ring-cyan-700": {
+   "props": {
+    "ring_color": "#0e7490"
+   },
+   "text": [
+    "Focus ring colour #0e7490"
+   ]
+  },
+  "ring-cyan-800": {
+   "props": {
+    "ring_color": "#155e75"
+   },
+   "text": [
+    "Focus ring colour #155e75"
+   ]
+  },
+  "ring-cyan-900": {
+   "props": {
+    "ring_color": "#164e63"
+   },
+   "text": [
+    "Focus ring colour #164e63"
+   ]
+  },
+  "ring-cyan-950": {
+   "props": {
+    "ring_color": "#083344"
+   },
+   "text": [
+    "Focus ring colour #083344"
+   ]
+  },
+  "ring-emerald-100": {
+   "props": {
+    "ring_color": "#d1fae5"
+   },
+   "text": [
+    "Focus ring colour #d1fae5"
+   ]
+  },
+  "ring-emerald-200": {
+   "props": {
+    "ring_color": "#a7f3d0"
+   },
+   "text": [
+    "Focus ring colour #a7f3d0"
+   ]
+  },
+  "ring-emerald-300": {
+   "props": {
+    "ring_color": "#6ee7b7"
+   },
+   "text": [
+    "Focus ring colour #6ee7b7"
+   ]
+  },
+  "ring-emerald-400": {
+   "props": {
+    "ring_color": "#34d399"
+   },
+   "text": [
+    "Focus ring colour #34d399"
+   ]
+  },
+  "ring-emerald-50": {
+   "props": {
+    "ring_color": "#ecfdf5"
+   },
+   "text": [
+    "Focus ring colour #ecfdf5"
+   ]
+  },
+  "ring-emerald-500": {
+   "props": {
+    "ring_color": "#10b981"
+   },
+   "text": [
+    "Focus ring colour #10b981"
+   ]
+  },
+  "ring-emerald-600": {
+   "props": {
+    "ring_color": "#059669"
+   },
+   "text": [
+    "Focus ring colour #059669"
+   ]
+  },
+  "ring-emerald-700": {
+   "props": {
+    "ring_color": "#047857"
+   },
+   "text": [
+    "Focus ring colour #047857"
+   ]
+  },
+  "ring-emerald-800": {
+   "props": {
+    "ring_color": "#065f46"
+   },
+   "text": [
+    "Focus ring colour #065f46"
+   ]
+  },
+  "ring-emerald-900": {
+   "props": {
+    "ring_color": "#064e3b"
+   },
+   "text": [
+    "Focus ring colour #064e3b"
+   ]
+  },
+  "ring-emerald-950": {
+   "props": {
+    "ring_color": "#022c22"
+   },
+   "text": [
+    "Focus ring colour #022c22"
+   ]
+  },
+  "ring-fuchsia-100": {
+   "props": {
+    "ring_color": "#fae8ff"
+   },
+   "text": [
+    "Focus ring colour #fae8ff"
+   ]
+  },
+  "ring-fuchsia-200": {
+   "props": {
+    "ring_color": "#f5d0fe"
+   },
+   "text": [
+    "Focus ring colour #f5d0fe"
+   ]
+  },
+  "ring-fuchsia-300": {
+   "props": {
+    "ring_color": "#f0abfc"
+   },
+   "text": [
+    "Focus ring colour #f0abfc"
+   ]
+  },
+  "ring-fuchsia-400": {
+   "props": {
+    "ring_color": "#e879f9"
+   },
+   "text": [
+    "Focus ring colour #e879f9"
+   ]
+  },
+  "ring-fuchsia-50": {
+   "props": {
+    "ring_color": "#fdf4ff"
+   },
+   "text": [
+    "Focus ring colour #fdf4ff"
+   ]
+  },
+  "ring-fuchsia-500": {
+   "props": {
+    "ring_color": "#d946ef"
+   },
+   "text": [
+    "Focus ring colour #d946ef"
+   ]
+  },
+  "ring-fuchsia-600": {
+   "props": {
+    "ring_color": "#c026d3"
+   },
+   "text": [
+    "Focus ring colour #c026d3"
+   ]
+  },
+  "ring-fuchsia-700": {
+   "props": {
+    "ring_color": "#a21caf"
+   },
+   "text": [
+    "Focus ring colour #a21caf"
+   ]
+  },
+  "ring-fuchsia-800": {
+   "props": {
+    "ring_color": "#86198f"
+   },
+   "text": [
+    "Focus ring colour #86198f"
+   ]
+  },
+  "ring-fuchsia-900": {
+   "props": {
+    "ring_color": "#701a75"
+   },
+   "text": [
+    "Focus ring colour #701a75"
+   ]
+  },
+  "ring-fuchsia-950": {
+   "props": {
+    "ring_color": "#4a044e"
+   },
+   "text": [
+    "Focus ring colour #4a044e"
+   ]
+  },
+  "ring-gray-100": {
+   "props": {
+    "ring_color": "#f3f4f6"
+   },
+   "text": [
+    "Focus ring colour #f3f4f6"
+   ]
+  },
+  "ring-gray-200": {
+   "props": {
+    "ring_color": "#e5e7eb"
+   },
+   "text": [
+    "Focus ring colour #e5e7eb"
+   ]
+  },
+  "ring-gray-300": {
+   "props": {
+    "ring_color": "#d1d5db"
+   },
+   "text": [
+    "Focus ring colour #d1d5db"
+   ]
+  },
+  "ring-gray-400": {
+   "props": {
+    "ring_color": "#9ca3af"
+   },
+   "text": [
+    "Focus ring colour #9ca3af"
+   ]
+  },
+  "ring-gray-50": {
+   "props": {
+    "ring_color": "#f9fafb"
+   },
+   "text": [
+    "Focus ring colour #f9fafb"
+   ]
+  },
+  "ring-gray-500": {
+   "props": {
+    "ring_color": "#6b7280"
+   },
+   "text": [
+    "Focus ring colour #6b7280"
+   ]
+  },
+  "ring-gray-600": {
+   "props": {
+    "ring_color": "#4b5563"
+   },
+   "text": [
+    "Focus ring colour #4b5563"
+   ]
+  },
+  "ring-gray-700": {
+   "props": {
+    "ring_color": "#374151"
+   },
+   "text": [
+    "Focus ring colour #374151"
+   ]
+  },
+  "ring-gray-800": {
+   "props": {
+    "ring_color": "#1f2937"
+   },
+   "text": [
+    "Focus ring colour #1f2937"
+   ]
+  },
+  "ring-gray-900": {
+   "props": {
+    "ring_color": "#111827"
+   },
+   "text": [
+    "Focus ring colour #111827"
+   ]
+  },
+  "ring-gray-950": {
+   "props": {
+    "ring_color": "#030712"
+   },
+   "text": [
+    "Focus ring colour #030712"
+   ]
+  },
+  "ring-green-100": {
+   "props": {
+    "ring_color": "#dcfce7"
+   },
+   "text": [
+    "Focus ring colour #dcfce7"
+   ]
+  },
+  "ring-green-200": {
+   "props": {
+    "ring_color": "#bbf7d0"
+   },
+   "text": [
+    "Focus ring colour #bbf7d0"
+   ]
+  },
+  "ring-green-300": {
+   "props": {
+    "ring_color": "#86efac"
+   },
+   "text": [
+    "Focus ring colour #86efac"
+   ]
+  },
+  "ring-green-400": {
+   "props": {
+    "ring_color": "#4ade80"
+   },
+   "text": [
+    "Focus ring colour #4ade80"
+   ]
+  },
+  "ring-green-50": {
+   "props": {
+    "ring_color": "#f0fdf4"
+   },
+   "text": [
+    "Focus ring colour #f0fdf4"
+   ]
+  },
+  "ring-green-500": {
+   "props": {
+    "ring_color": "#22c55e"
+   },
+   "text": [
+    "Focus ring colour #22c55e"
+   ]
+  },
+  "ring-green-600": {
+   "props": {
+    "ring_color": "#16a34a"
+   },
+   "text": [
+    "Focus ring colour #16a34a"
+   ]
+  },
+  "ring-green-700": {
+   "props": {
+    "ring_color": "#15803d"
+   },
+   "text": [
+    "Focus ring colour #15803d"
+   ]
+  },
+  "ring-green-800": {
+   "props": {
+    "ring_color": "#166534"
+   },
+   "text": [
+    "Focus ring colour #166534"
+   ]
+  },
+  "ring-green-900": {
+   "props": {
+    "ring_color": "#14532d"
+   },
+   "text": [
+    "Focus ring colour #14532d"
+   ]
+  },
+  "ring-green-950": {
+   "props": {
+    "ring_color": "#052e16"
+   },
+   "text": [
+    "Focus ring colour #052e16"
+   ]
+  },
+  "ring-indigo-100": {
+   "props": {
+    "ring_color": "#e0e7ff"
+   },
+   "text": [
+    "Focus ring colour #e0e7ff"
+   ]
+  },
+  "ring-indigo-200": {
+   "props": {
+    "ring_color": "#c7d2fe"
+   },
+   "text": [
+    "Focus ring colour #c7d2fe"
+   ]
+  },
+  "ring-indigo-300": {
+   "props": {
+    "ring_color": "#a5b4fc"
+   },
+   "text": [
+    "Focus ring colour #a5b4fc"
+   ]
+  },
+  "ring-indigo-400": {
+   "props": {
+    "ring_color": "#818cf8"
+   },
+   "text": [
+    "Focus ring colour #818cf8"
+   ]
+  },
+  "ring-indigo-50": {
+   "props": {
+    "ring_color": "#eef2ff"
+   },
+   "text": [
+    "Focus ring colour #eef2ff"
+   ]
+  },
+  "ring-indigo-500": {
+   "props": {
+    "ring_color": "#6366f1"
+   },
+   "text": [
+    "Focus ring colour #6366f1"
+   ]
+  },
+  "ring-indigo-600": {
+   "props": {
+    "ring_color": "#4f46e5"
+   },
+   "text": [
+    "Focus ring colour #4f46e5"
+   ]
+  },
+  "ring-indigo-700": {
+   "props": {
+    "ring_color": "#4338ca"
+   },
+   "text": [
+    "Focus ring colour #4338ca"
+   ]
+  },
+  "ring-indigo-800": {
+   "props": {
+    "ring_color": "#3730a3"
+   },
+   "text": [
+    "Focus ring colour #3730a3"
+   ]
+  },
+  "ring-indigo-900": {
+   "props": {
+    "ring_color": "#312e81"
+   },
+   "text": [
+    "Focus ring colour #312e81"
+   ]
+  },
+  "ring-indigo-950": {
+   "props": {
+    "ring_color": "#1e1b4b"
+   },
+   "text": [
+    "Focus ring colour #1e1b4b"
+   ]
+  },
+  "ring-lime-100": {
+   "props": {
+    "ring_color": "#ecfccb"
+   },
+   "text": [
+    "Focus ring colour #ecfccb"
+   ]
+  },
+  "ring-lime-200": {
+   "props": {
+    "ring_color": "#d9f99d"
+   },
+   "text": [
+    "Focus ring colour #d9f99d"
+   ]
+  },
+  "ring-lime-300": {
+   "props": {
+    "ring_color": "#bef264"
+   },
+   "text": [
+    "Focus ring colour #bef264"
+   ]
+  },
+  "ring-lime-400": {
+   "props": {
+    "ring_color": "#a3e635"
+   },
+   "text": [
+    "Focus ring colour #a3e635"
+   ]
+  },
+  "ring-lime-50": {
+   "props": {
+    "ring_color": "#f7fee7"
+   },
+   "text": [
+    "Focus ring colour #f7fee7"
+   ]
+  },
+  "ring-lime-500": {
+   "props": {
+    "ring_color": "#84cc16"
+   },
+   "text": [
+    "Focus ring colour #84cc16"
+   ]
+  },
+  "ring-lime-600": {
+   "props": {
+    "ring_color": "#65a30d"
+   },
+   "text": [
+    "Focus ring colour #65a30d"
+   ]
+  },
+  "ring-lime-700": {
+   "props": {
+    "ring_color": "#4d7c0f"
+   },
+   "text": [
+    "Focus ring colour #4d7c0f"
+   ]
+  },
+  "ring-lime-800": {
+   "props": {
+    "ring_color": "#3f6212"
+   },
+   "text": [
+    "Focus ring colour #3f6212"
+   ]
+  },
+  "ring-lime-900": {
+   "props": {
+    "ring_color": "#365314"
+   },
+   "text": [
+    "Focus ring colour #365314"
+   ]
+  },
+  "ring-lime-950": {
+   "props": {
+    "ring_color": "#1a2e05"
+   },
+   "text": [
+    "Focus ring colour #1a2e05"
+   ]
+  },
+  "ring-neutral-100": {
+   "props": {
+    "ring_color": "#f5f5f5"
+   },
+   "text": [
+    "Focus ring colour #f5f5f5"
+   ]
+  },
+  "ring-neutral-200": {
+   "props": {
+    "ring_color": "#e5e5e5"
+   },
+   "text": [
+    "Focus ring colour #e5e5e5"
+   ]
+  },
+  "ring-neutral-300": {
+   "props": {
+    "ring_color": "#d4d4d4"
+   },
+   "text": [
+    "Focus ring colour #d4d4d4"
+   ]
+  },
+  "ring-neutral-400": {
+   "props": {
+    "ring_color": "#a3a3a3"
+   },
+   "text": [
+    "Focus ring colour #a3a3a3"
+   ]
+  },
+  "ring-neutral-50": {
+   "props": {
+    "ring_color": "#fafafa"
+   },
+   "text": [
+    "Focus ring colour #fafafa"
+   ]
+  },
+  "ring-neutral-500": {
+   "props": {
+    "ring_color": "#737373"
+   },
+   "text": [
+    "Focus ring colour #737373"
+   ]
+  },
+  "ring-neutral-600": {
+   "props": {
+    "ring_color": "#525252"
+   },
+   "text": [
+    "Focus ring colour #525252"
+   ]
+  },
+  "ring-neutral-700": {
+   "props": {
+    "ring_color": "#404040"
+   },
+   "text": [
+    "Focus ring colour #404040"
+   ]
+  },
+  "ring-neutral-800": {
+   "props": {
+    "ring_color": "#262626"
+   },
+   "text": [
+    "Focus ring colour #262626"
+   ]
+  },
+  "ring-neutral-900": {
+   "props": {
+    "ring_color": "#171717"
+   },
+   "text": [
+    "Focus ring colour #171717"
+   ]
+  },
+  "ring-neutral-950": {
+   "props": {
+    "ring_color": "#0a0a0a"
+   },
+   "text": [
+    "Focus ring colour #0a0a0a"
+   ]
+  },
+  "ring-orange-100": {
+   "props": {
+    "ring_color": "#ffedd5"
+   },
+   "text": [
+    "Focus ring colour #ffedd5"
+   ]
+  },
+  "ring-orange-200": {
+   "props": {
+    "ring_color": "#fed7aa"
+   },
+   "text": [
+    "Focus ring colour #fed7aa"
+   ]
+  },
+  "ring-orange-300": {
+   "props": {
+    "ring_color": "#fdba74"
+   },
+   "text": [
+    "Focus ring colour #fdba74"
+   ]
+  },
+  "ring-orange-400": {
+   "props": {
+    "ring_color": "#fb923c"
+   },
+   "text": [
+    "Focus ring colour #fb923c"
+   ]
+  },
+  "ring-orange-50": {
+   "props": {
+    "ring_color": "#fff7ed"
+   },
+   "text": [
+    "Focus ring colour #fff7ed"
+   ]
+  },
+  "ring-orange-500": {
+   "props": {
+    "ring_color": "#f97316"
+   },
+   "text": [
+    "Focus ring colour #f97316"
+   ]
+  },
+  "ring-orange-600": {
+   "props": {
+    "ring_color": "#ea580c"
+   },
+   "text": [
+    "Focus ring colour #ea580c"
+   ]
+  },
+  "ring-orange-700": {
+   "props": {
+    "ring_color": "#c2410c"
+   },
+   "text": [
+    "Focus ring colour #c2410c"
+   ]
+  },
+  "ring-orange-800": {
+   "props": {
+    "ring_color": "#9a3412"
+   },
+   "text": [
+    "Focus ring colour #9a3412"
+   ]
+  },
+  "ring-orange-900": {
+   "props": {
+    "ring_color": "#7c2d12"
+   },
+   "text": [
+    "Focus ring colour #7c2d12"
+   ]
+  },
+  "ring-orange-950": {
+   "props": {
+    "ring_color": "#431407"
+   },
+   "text": [
+    "Focus ring colour #431407"
+   ]
+  },
+  "ring-pink-100": {
+   "props": {
+    "ring_color": "#fce7f3"
+   },
+   "text": [
+    "Focus ring colour #fce7f3"
+   ]
+  },
+  "ring-pink-200": {
+   "props": {
+    "ring_color": "#fbcfe8"
+   },
+   "text": [
+    "Focus ring colour #fbcfe8"
+   ]
+  },
+  "ring-pink-300": {
+   "props": {
+    "ring_color": "#f9a8d4"
+   },
+   "text": [
+    "Focus ring colour #f9a8d4"
+   ]
+  },
+  "ring-pink-400": {
+   "props": {
+    "ring_color": "#f472b6"
+   },
+   "text": [
+    "Focus ring colour #f472b6"
+   ]
+  },
+  "ring-pink-50": {
+   "props": {
+    "ring_color": "#fdf2f8"
+   },
+   "text": [
+    "Focus ring colour #fdf2f8"
+   ]
+  },
+  "ring-pink-500": {
+   "props": {
+    "ring_color": "#ec4899"
+   },
+   "text": [
+    "Focus ring colour #ec4899"
+   ]
+  },
+  "ring-pink-600": {
+   "props": {
+    "ring_color": "#db2777"
+   },
+   "text": [
+    "Focus ring colour #db2777"
+   ]
+  },
+  "ring-pink-700": {
+   "props": {
+    "ring_color": "#be185d"
+   },
+   "text": [
+    "Focus ring colour #be185d"
+   ]
+  },
+  "ring-pink-800": {
+   "props": {
+    "ring_color": "#9d174d"
+   },
+   "text": [
+    "Focus ring colour #9d174d"
+   ]
+  },
+  "ring-pink-900": {
+   "props": {
+    "ring_color": "#831843"
+   },
+   "text": [
+    "Focus ring colour #831843"
+   ]
+  },
+  "ring-pink-950": {
+   "props": {
+    "ring_color": "#500724"
+   },
+   "text": [
+    "Focus ring colour #500724"
+   ]
+  },
+  "ring-purple-100": {
+   "props": {
+    "ring_color": "#f3e8ff"
+   },
+   "text": [
+    "Focus ring colour #f3e8ff"
+   ]
+  },
+  "ring-purple-200": {
+   "props": {
+    "ring_color": "#e9d5ff"
+   },
+   "text": [
+    "Focus ring colour #e9d5ff"
+   ]
+  },
+  "ring-purple-300": {
+   "props": {
+    "ring_color": "#d8b4fe"
+   },
+   "text": [
+    "Focus ring colour #d8b4fe"
+   ]
+  },
+  "ring-purple-400": {
+   "props": {
+    "ring_color": "#c084fc"
+   },
+   "text": [
+    "Focus ring colour #c084fc"
+   ]
+  },
+  "ring-purple-50": {
+   "props": {
+    "ring_color": "#faf5ff"
+   },
+   "text": [
+    "Focus ring colour #faf5ff"
+   ]
+  },
+  "ring-purple-500": {
+   "props": {
+    "ring_color": "#a855f7"
+   },
+   "text": [
+    "Focus ring colour #a855f7"
+   ]
+  },
+  "ring-purple-600": {
+   "props": {
+    "ring_color": "#9333ea"
+   },
+   "text": [
+    "Focus ring colour #9333ea"
+   ]
+  },
+  "ring-purple-700": {
+   "props": {
+    "ring_color": "#7e22ce"
+   },
+   "text": [
+    "Focus ring colour #7e22ce"
+   ]
+  },
+  "ring-purple-800": {
+   "props": {
+    "ring_color": "#6b21a8"
+   },
+   "text": [
+    "Focus ring colour #6b21a8"
+   ]
+  },
+  "ring-purple-900": {
+   "props": {
+    "ring_color": "#581c87"
+   },
+   "text": [
+    "Focus ring colour #581c87"
+   ]
+  },
+  "ring-purple-950": {
+   "props": {
+    "ring_color": "#3b0764"
+   },
+   "text": [
+    "Focus ring colour #3b0764"
+   ]
+  },
+  "ring-red-100": {
+   "props": {
+    "ring_color": "#fee2e2"
+   },
+   "text": [
+    "Focus ring colour #fee2e2"
+   ]
+  },
+  "ring-red-200": {
+   "props": {
+    "ring_color": "#fecaca"
+   },
+   "text": [
+    "Focus ring colour #fecaca"
+   ]
+  },
+  "ring-red-300": {
+   "props": {
+    "ring_color": "#fca5a5"
+   },
+   "text": [
+    "Focus ring colour #fca5a5"
+   ]
+  },
+  "ring-red-400": {
+   "props": {
+    "ring_color": "#f87171"
+   },
+   "text": [
+    "Focus ring colour #f87171"
+   ]
+  },
+  "ring-red-50": {
+   "props": {
+    "ring_color": "#fef2f2"
+   },
+   "text": [
+    "Focus ring colour #fef2f2"
+   ]
+  },
+  "ring-red-500": {
+   "props": {
+    "ring_color": "#ef4444"
+   },
+   "text": [
+    "Focus ring colour #ef4444"
+   ]
+  },
+  "ring-red-600": {
+   "props": {
+    "ring_color": "#dc2626"
+   },
+   "text": [
+    "Focus ring colour #dc2626"
+   ]
+  },
+  "ring-red-700": {
+   "props": {
+    "ring_color": "#b91c1c"
+   },
+   "text": [
+    "Focus ring colour #b91c1c"
+   ]
+  },
+  "ring-red-800": {
+   "props": {
+    "ring_color": "#991b1b"
+   },
+   "text": [
+    "Focus ring colour #991b1b"
+   ]
+  },
+  "ring-red-900": {
+   "props": {
+    "ring_color": "#7f1d1d"
+   },
+   "text": [
+    "Focus ring colour #7f1d1d"
+   ]
+  },
+  "ring-red-950": {
+   "props": {
+    "ring_color": "#450a0a"
+   },
+   "text": [
+    "Focus ring colour #450a0a"
+   ]
+  },
+  "ring-rose-100": {
+   "props": {
+    "ring_color": "#ffe4e6"
+   },
+   "text": [
+    "Focus ring colour #ffe4e6"
+   ]
+  },
+  "ring-rose-200": {
+   "props": {
+    "ring_color": "#fecdd3"
+   },
+   "text": [
+    "Focus ring colour #fecdd3"
+   ]
+  },
+  "ring-rose-300": {
+   "props": {
+    "ring_color": "#fda4af"
+   },
+   "text": [
+    "Focus ring colour #fda4af"
+   ]
+  },
+  "ring-rose-400": {
+   "props": {
+    "ring_color": "#fb7185"
+   },
+   "text": [
+    "Focus ring colour #fb7185"
+   ]
+  },
+  "ring-rose-50": {
+   "props": {
+    "ring_color": "#fff1f2"
+   },
+   "text": [
+    "Focus ring colour #fff1f2"
+   ]
+  },
+  "ring-rose-500": {
+   "props": {
+    "ring_color": "#f43f5e"
+   },
+   "text": [
+    "Focus ring colour #f43f5e"
+   ]
+  },
+  "ring-rose-600": {
+   "props": {
+    "ring_color": "#e11d48"
+   },
+   "text": [
+    "Focus ring colour #e11d48"
+   ]
+  },
+  "ring-rose-700": {
+   "props": {
+    "ring_color": "#be123c"
+   },
+   "text": [
+    "Focus ring colour #be123c"
+   ]
+  },
+  "ring-rose-800": {
+   "props": {
+    "ring_color": "#9f1239"
+   },
+   "text": [
+    "Focus ring colour #9f1239"
+   ]
+  },
+  "ring-rose-900": {
+   "props": {
+    "ring_color": "#881337"
+   },
+   "text": [
+    "Focus ring colour #881337"
+   ]
+  },
+  "ring-rose-950": {
+   "props": {
+    "ring_color": "#4c0519"
+   },
+   "text": [
+    "Focus ring colour #4c0519"
+   ]
+  },
+  "ring-sky-100": {
+   "props": {
+    "ring_color": "#e0f2fe"
+   },
+   "text": [
+    "Focus ring colour #e0f2fe"
+   ]
+  },
+  "ring-sky-200": {
+   "props": {
+    "ring_color": "#bae6fd"
+   },
+   "text": [
+    "Focus ring colour #bae6fd"
+   ]
+  },
+  "ring-sky-300": {
+   "props": {
+    "ring_color": "#7dd3fc"
+   },
+   "text": [
+    "Focus ring colour #7dd3fc"
+   ]
+  },
+  "ring-sky-400": {
+   "props": {
+    "ring_color": "#38bdf8"
+   },
+   "text": [
+    "Focus ring colour #38bdf8"
+   ]
+  },
+  "ring-sky-50": {
+   "props": {
+    "ring_color": "#f0f9ff"
+   },
+   "text": [
+    "Focus ring colour #f0f9ff"
+   ]
+  },
+  "ring-sky-500": {
+   "props": {
+    "ring_color": "#0ea5e9"
+   },
+   "text": [
+    "Focus ring colour #0ea5e9"
+   ]
+  },
+  "ring-sky-600": {
+   "props": {
+    "ring_color": "#0284c7"
+   },
+   "text": [
+    "Focus ring colour #0284c7"
+   ]
+  },
+  "ring-sky-700": {
+   "props": {
+    "ring_color": "#0369a1"
+   },
+   "text": [
+    "Focus ring colour #0369a1"
+   ]
+  },
+  "ring-sky-800": {
+   "props": {
+    "ring_color": "#075985"
+   },
+   "text": [
+    "Focus ring colour #075985"
+   ]
+  },
+  "ring-sky-900": {
+   "props": {
+    "ring_color": "#0c4a6e"
+   },
+   "text": [
+    "Focus ring colour #0c4a6e"
+   ]
+  },
+  "ring-sky-950": {
+   "props": {
+    "ring_color": "#082f49"
+   },
+   "text": [
+    "Focus ring colour #082f49"
+   ]
+  },
+  "ring-slate-100": {
+   "props": {
+    "ring_color": "#f1f5f9"
+   },
+   "text": [
+    "Focus ring colour #f1f5f9"
+   ]
+  },
+  "ring-slate-200": {
+   "props": {
+    "ring_color": "#e2e8f0"
+   },
+   "text": [
+    "Focus ring colour #e2e8f0"
+   ]
+  },
+  "ring-slate-300": {
+   "props": {
+    "ring_color": "#cbd5e1"
+   },
+   "text": [
+    "Focus ring colour #cbd5e1"
+   ]
+  },
+  "ring-slate-400": {
+   "props": {
+    "ring_color": "#94a3b8"
+   },
+   "text": [
+    "Focus ring colour #94a3b8"
+   ]
+  },
+  "ring-slate-50": {
+   "props": {
+    "ring_color": "#f8fafc"
+   },
+   "text": [
+    "Focus ring colour #f8fafc"
+   ]
+  },
+  "ring-slate-500": {
+   "props": {
+    "ring_color": "#64748b"
+   },
+   "text": [
+    "Focus ring colour #64748b"
+   ]
+  },
+  "ring-slate-600": {
+   "props": {
+    "ring_color": "#475569"
+   },
+   "text": [
+    "Focus ring colour #475569"
+   ]
+  },
+  "ring-slate-700": {
+   "props": {
+    "ring_color": "#334155"
+   },
+   "text": [
+    "Focus ring colour #334155"
+   ]
+  },
+  "ring-slate-800": {
+   "props": {
+    "ring_color": "#1e293b"
+   },
+   "text": [
+    "Focus ring colour #1e293b"
+   ]
+  },
+  "ring-slate-900": {
+   "props": {
+    "ring_color": "#0f172a"
+   },
+   "text": [
+    "Focus ring colour #0f172a"
+   ]
+  },
+  "ring-slate-950": {
+   "props": {
+    "ring_color": "#020617"
+   },
+   "text": [
+    "Focus ring colour #020617"
+   ]
+  },
+  "ring-stone-100": {
+   "props": {
+    "ring_color": "#f5f5f4"
+   },
+   "text": [
+    "Focus ring colour #f5f5f4"
+   ]
+  },
+  "ring-stone-200": {
+   "props": {
+    "ring_color": "#e7e5e4"
+   },
+   "text": [
+    "Focus ring colour #e7e5e4"
+   ]
+  },
+  "ring-stone-300": {
+   "props": {
+    "ring_color": "#d6d3d1"
+   },
+   "text": [
+    "Focus ring colour #d6d3d1"
+   ]
+  },
+  "ring-stone-400": {
+   "props": {
+    "ring_color": "#a8a29e"
+   },
+   "text": [
+    "Focus ring colour #a8a29e"
+   ]
+  },
+  "ring-stone-50": {
+   "props": {
+    "ring_color": "#fafaf9"
+   },
+   "text": [
+    "Focus ring colour #fafaf9"
+   ]
+  },
+  "ring-stone-500": {
+   "props": {
+    "ring_color": "#78716c"
+   },
+   "text": [
+    "Focus ring colour #78716c"
+   ]
+  },
+  "ring-stone-600": {
+   "props": {
+    "ring_color": "#57534e"
+   },
+   "text": [
+    "Focus ring colour #57534e"
+   ]
+  },
+  "ring-stone-700": {
+   "props": {
+    "ring_color": "#44403c"
+   },
+   "text": [
+    "Focus ring colour #44403c"
+   ]
+  },
+  "ring-stone-800": {
+   "props": {
+    "ring_color": "#292524"
+   },
+   "text": [
+    "Focus ring colour #292524"
+   ]
+  },
+  "ring-stone-900": {
+   "props": {
+    "ring_color": "#1c1917"
+   },
+   "text": [
+    "Focus ring colour #1c1917"
+   ]
+  },
+  "ring-stone-950": {
+   "props": {
+    "ring_color": "#0c0a09"
+   },
+   "text": [
+    "Focus ring colour #0c0a09"
+   ]
+  },
+  "ring-teal-100": {
+   "props": {
+    "ring_color": "#ccfbf1"
+   },
+   "text": [
+    "Focus ring colour #ccfbf1"
+   ]
+  },
+  "ring-teal-200": {
+   "props": {
+    "ring_color": "#99f6e4"
+   },
+   "text": [
+    "Focus ring colour #99f6e4"
+   ]
+  },
+  "ring-teal-300": {
+   "props": {
+    "ring_color": "#5eead4"
+   },
+   "text": [
+    "Focus ring colour #5eead4"
+   ]
+  },
+  "ring-teal-400": {
+   "props": {
+    "ring_color": "#2dd4bf"
+   },
+   "text": [
+    "Focus ring colour #2dd4bf"
+   ]
+  },
+  "ring-teal-50": {
+   "props": {
+    "ring_color": "#f0fdfa"
+   },
+   "text": [
+    "Focus ring colour #f0fdfa"
+   ]
+  },
+  "ring-teal-500": {
+   "props": {
+    "ring_color": "#14b8a6"
+   },
+   "text": [
+    "Focus ring colour #14b8a6"
+   ]
+  },
+  "ring-teal-600": {
+   "props": {
+    "ring_color": "#0d9488"
+   },
+   "text": [
+    "Focus ring colour #0d9488"
+   ]
+  },
+  "ring-teal-700": {
+   "props": {
+    "ring_color": "#0f766e"
+   },
+   "text": [
+    "Focus ring colour #0f766e"
+   ]
+  },
+  "ring-teal-800": {
+   "props": {
+    "ring_color": "#115e59"
+   },
+   "text": [
+    "Focus ring colour #115e59"
+   ]
+  },
+  "ring-teal-900": {
+   "props": {
+    "ring_color": "#134e4a"
+   },
+   "text": [
+    "Focus ring colour #134e4a"
+   ]
+  },
+  "ring-teal-950": {
+   "props": {
+    "ring_color": "#042f2e"
+   },
+   "text": [
+    "Focus ring colour #042f2e"
+   ]
+  },
+  "ring-transparent": {
+   "props": {
+    "ring_color": "transparent"
+   },
+   "text": [
+    "Focus ring colour transparent"
+   ]
+  },
+  "ring-violet-100": {
+   "props": {
+    "ring_color": "#ede9fe"
+   },
+   "text": [
+    "Focus ring colour #ede9fe"
+   ]
+  },
+  "ring-violet-200": {
+   "props": {
+    "ring_color": "#ddd6fe"
+   },
+   "text": [
+    "Focus ring colour #ddd6fe"
+   ]
+  },
+  "ring-violet-300": {
+   "props": {
+    "ring_color": "#c4b5fd"
+   },
+   "text": [
+    "Focus ring colour #c4b5fd"
+   ]
+  },
+  "ring-violet-400": {
+   "props": {
+    "ring_color": "#a78bfa"
+   },
+   "text": [
+    "Focus ring colour #a78bfa"
+   ]
+  },
+  "ring-violet-50": {
+   "props": {
+    "ring_color": "#f5f3ff"
+   },
+   "text": [
+    "Focus ring colour #f5f3ff"
+   ]
+  },
+  "ring-violet-500": {
+   "props": {
+    "ring_color": "#8b5cf6"
+   },
+   "text": [
+    "Focus ring colour #8b5cf6"
+   ]
+  },
+  "ring-violet-600": {
+   "props": {
+    "ring_color": "#7c3aed"
+   },
+   "text": [
+    "Focus ring colour #7c3aed"
+   ]
+  },
+  "ring-violet-700": {
+   "props": {
+    "ring_color": "#6d28d9"
+   },
+   "text": [
+    "Focus ring colour #6d28d9"
+   ]
+  },
+  "ring-violet-800": {
+   "props": {
+    "ring_color": "#5b21b6"
+   },
+   "text": [
+    "Focus ring colour #5b21b6"
+   ]
+  },
+  "ring-violet-900": {
+   "props": {
+    "ring_color": "#4c1d95"
+   },
+   "text": [
+    "Focus ring colour #4c1d95"
+   ]
+  },
+  "ring-violet-950": {
+   "props": {
+    "ring_color": "#2e1065"
+   },
+   "text": [
+    "Focus ring colour #2e1065"
+   ]
+  },
+  "ring-white": {
+   "props": {
+    "ring_color": "#ffffff"
+   },
+   "text": [
+    "Focus ring colour #ffffff"
+   ]
+  },
+  "ring-yellow-100": {
+   "props": {
+    "ring_color": "#fef9c3"
+   },
+   "text": [
+    "Focus ring colour #fef9c3"
+   ]
+  },
+  "ring-yellow-200": {
+   "props": {
+    "ring_color": "#fef08a"
+   },
+   "text": [
+    "Focus ring colour #fef08a"
+   ]
+  },
+  "ring-yellow-300": {
+   "props": {
+    "ring_color": "#fde047"
+   },
+   "text": [
+    "Focus ring colour #fde047"
+   ]
+  },
+  "ring-yellow-400": {
+   "props": {
+    "ring_color": "#facc15"
+   },
+   "text": [
+    "Focus ring colour #facc15"
+   ]
+  },
+  "ring-yellow-50": {
+   "props": {
+    "ring_color": "#fefce8"
+   },
+   "text": [
+    "Focus ring colour #fefce8"
+   ]
+  },
+  "ring-yellow-500": {
+   "props": {
+    "ring_color": "#eab308"
+   },
+   "text": [
+    "Focus ring colour #eab308"
+   ]
+  },
+  "ring-yellow-600": {
+   "props": {
+    "ring_color": "#ca8a04"
+   },
+   "text": [
+    "Focus ring colour #ca8a04"
+   ]
+  },
+  "ring-yellow-700": {
+   "props": {
+    "ring_color": "#a16207"
+   },
+   "text": [
+    "Focus ring colour #a16207"
+   ]
+  },
+  "ring-yellow-800": {
+   "props": {
+    "ring_color": "#854d0e"
+   },
+   "text": [
+    "Focus ring colour #854d0e"
+   ]
+  },
+  "ring-yellow-900": {
+   "props": {
+    "ring_color": "#713f12"
+   },
+   "text": [
+    "Focus ring colour #713f12"
+   ]
+  },
+  "ring-yellow-950": {
+   "props": {
+    "ring_color": "#422006"
+   },
+   "text": [
+    "Focus ring colour #422006"
+   ]
+  },
+  "ring-zinc-100": {
+   "props": {
+    "ring_color": "#f4f4f5"
+   },
+   "text": [
+    "Focus ring colour #f4f4f5"
+   ]
+  },
+  "ring-zinc-200": {
+   "props": {
+    "ring_color": "#e4e4e7"
+   },
+   "text": [
+    "Focus ring colour #e4e4e7"
+   ]
+  },
+  "ring-zinc-300": {
+   "props": {
+    "ring_color": "#d4d4d8"
+   },
+   "text": [
+    "Focus ring colour #d4d4d8"
+   ]
+  },
+  "ring-zinc-400": {
+   "props": {
+    "ring_color": "#a1a1aa"
+   },
+   "text": [
+    "Focus ring colour #a1a1aa"
+   ]
+  },
+  "ring-zinc-50": {
+   "props": {
+    "ring_color": "#fafafa"
+   },
+   "text": [
+    "Focus ring colour #fafafa"
+   ]
+  },
+  "ring-zinc-500": {
+   "props": {
+    "ring_color": "#71717a"
+   },
+   "text": [
+    "Focus ring colour #71717a"
+   ]
+  },
+  "ring-zinc-600": {
+   "props": {
+    "ring_color": "#52525b"
+   },
+   "text": [
+    "Focus ring colour #52525b"
+   ]
+  },
+  "ring-zinc-700": {
+   "props": {
+    "ring_color": "#3f3f46"
+   },
+   "text": [
+    "Focus ring colour #3f3f46"
+   ]
+  },
+  "ring-zinc-800": {
+   "props": {
+    "ring_color": "#27272a"
+   },
+   "text": [
+    "Focus ring colour #27272a"
+   ]
+  },
+  "ring-zinc-900": {
+   "props": {
+    "ring_color": "#18181b"
+   },
+   "text": [
+    "Focus ring colour #18181b"
+   ]
+  },
+  "ring-zinc-950": {
+   "props": {
+    "ring_color": "#09090b"
+   },
+   "text": [
+    "Focus ring colour #09090b"
+   ]
+  },
+  "rounded": {
+   "props": {
+    "rounded": 4
+   },
+   "text": [
+    "4px corner radius, painted by tkwind"
+   ]
+  },
+  "rounded-": {
+   "props": {
+    "rounded": 4
+   },
+   "text": [
+    "4px corner radius, painted by tkwind"
+   ]
+  },
+  "rounded-2xl": {
+   "props": {
+    "rounded": 16
+   },
+   "text": [
+    "16px corner radius, painted by tkwind"
+   ]
+  },
+  "rounded-3xl": {
+   "props": {
+    "rounded": 24
+   },
+   "text": [
+    "24px corner radius, painted by tkwind"
+   ]
+  },
+  "rounded-full": {
+   "props": {
+    "rounded": 9999
+   },
+   "text": [
+    "Fully rounded corners, a pill shape, painted by tkwind"
+   ]
+  },
+  "rounded-lg": {
+   "props": {
+    "rounded": 8
+   },
+   "text": [
+    "8px corner radius, painted by tkwind"
+   ]
+  },
+  "rounded-md": {
+   "props": {
+    "rounded": 6
+   },
+   "text": [
+    "6px corner radius, painted by tkwind"
+   ]
+  },
+  "rounded-none": {
+   "props": {
+    "rounded": 0
+   },
+   "text": [
+    "Square corners: no rounding"
+   ]
+  },
+  "rounded-sm": {
+   "props": {
+    "rounded": 2
+   },
+   "text": [
+    "2px corner radius, painted by tkwind"
+   ]
+  },
+  "rounded-xl": {
+   "props": {
+    "rounded": 12
+   },
+   "text": [
+    "12px corner radius, painted by tkwind"
+   ]
+  },
+  "shadow": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 2,
+    "relief": "raised"
+   },
+   "text": [
+    "A 2px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "shadow-": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 2,
+    "relief": "raised"
+   },
+   "text": [
+    "A 2px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "shadow-2xl": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 5,
+    "relief": "raised"
+   },
+   "text": [
+    "A 5px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "shadow-lg": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 3,
+    "relief": "raised"
+   },
+   "text": [
+    "A 3px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "shadow-md": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 2,
+    "relief": "raised"
+   },
+   "text": [
+    "A 2px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "shadow-sm": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 1,
+    "relief": "raised"
+   },
+   "text": [
+    "A 1px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "shadow-xl": {
+   "props": {
+    "border_color": "#e5e7eb",
+    "border_width": 4,
+    "relief": "raised"
+   },
+   "text": [
+    "A 4px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "text-2xl": {
+   "props": {
+    "font_size": 24
+   },
+   "text": [
+    "Font size 24px"
+   ]
+  },
+  "text-3xl": {
+   "props": {
+    "font_size": 30
+   },
+   "text": [
+    "Font size 30px"
+   ]
+  },
+  "text-4xl": {
+   "props": {
+    "font_size": 36
+   },
+   "text": [
+    "Font size 36px"
+   ]
+  },
+  "text-5xl": {
+   "props": {
+    "font_size": 48
+   },
+   "text": [
+    "Font size 48px"
+   ]
+  },
+  "text-6xl": {
+   "props": {
+    "font_size": 60
+   },
+   "text": [
+    "Font size 60px"
+   ]
+  },
+  "text-7xl": {
+   "props": {
+    "font_size": 72
+   },
+   "text": [
+    "Font size 72px"
+   ]
+  },
+  "text-8xl": {
+   "props": {
+    "font_size": 96
+   },
+   "text": [
+    "Font size 96px"
+   ]
+  },
+  "text-9xl": {
+   "props": {
+    "font_size": 128
+   },
+   "text": [
+    "Font size 128px"
+   ]
+  },
+  "text-base": {
+   "props": {
+    "font_size": 16
+   },
+   "text": [
+    "Font size 16px"
+   ]
+  },
+  "text-center": {
+   "props": {
+    "align_x": "center"
+   },
+   "text": [
+    "Content aligned to the centre"
+   ]
+  },
+  "text-left": {
+   "props": {
+    "align_x": "w"
+   },
+   "text": [
+    "Content aligned to the left"
+   ]
+  },
+  "text-lg": {
+   "props": {
+    "font_size": 18
+   },
+   "text": [
+    "Font size 18px"
+   ]
+  },
+  "text-right": {
+   "props": {
+    "align_x": "e"
+   },
+   "text": [
+    "Content aligned to the right"
+   ]
+  },
+  "text-sm": {
+   "props": {
+    "font_size": 14
+   },
+   "text": [
+    "Font size 14px"
+   ]
+  },
+  "text-xl": {
+   "props": {
+    "font_size": 20
+   },
+   "text": [
+    "Font size 20px"
+   ]
+  },
+  "text-xs": {
+   "props": {
+    "font_size": 12
+   },
+   "text": [
+    "Font size 12px"
+   ]
+  },
+  "truncate": {
+   "props": {
+    "truncate": true
+   },
+   "text": [
+    "Long text is cut off instead of wrapping"
+   ]
+  },
+  "underline": {
+   "props": {
+    "underline": true
+   },
+   "text": [
+    "Underlined text"
+   ]
+  },
+  "w-0": {
+   "props": {
+    "width": 0
+   },
+   "text": [
+    "0px wide"
+   ]
+  },
+  "w-0.5": {
+   "props": {
+    "width": 2
+   },
+   "text": [
+    "2px wide"
+   ]
+  },
+  "w-1": {
+   "props": {
+    "width": 4
+   },
+   "text": [
+    "4px wide"
+   ]
+  },
+  "w-1.5": {
+   "props": {
+    "width": 6
+   },
+   "text": [
+    "6px wide"
+   ]
+  },
+  "w-10": {
+   "props": {
+    "width": 40
+   },
+   "text": [
+    "40px wide"
+   ]
+  },
+  "w-11": {
+   "props": {
+    "width": 44
+   },
+   "text": [
+    "44px wide"
+   ]
+  },
+  "w-12": {
+   "props": {
+    "width": 48
+   },
+   "text": [
+    "48px wide"
+   ]
+  },
+  "w-14": {
+   "props": {
+    "width": 56
+   },
+   "text": [
+    "56px wide"
+   ]
+  },
+  "w-16": {
+   "props": {
+    "width": 64
+   },
+   "text": [
+    "64px wide"
+   ]
+  },
+  "w-2": {
+   "props": {
+    "width": 8
+   },
+   "text": [
+    "8px wide"
+   ]
+  },
+  "w-2.5": {
+   "props": {
+    "width": 10
+   },
+   "text": [
+    "10px wide"
+   ]
+  },
+  "w-20": {
+   "props": {
+    "width": 80
+   },
+   "text": [
+    "80px wide"
+   ]
+  },
+  "w-24": {
+   "props": {
+    "width": 96
+   },
+   "text": [
+    "96px wide"
+   ]
+  },
+  "w-28": {
+   "props": {
+    "width": 112
+   },
+   "text": [
+    "112px wide"
+   ]
+  },
+  "w-3": {
+   "props": {
+    "width": 12
+   },
+   "text": [
+    "12px wide"
+   ]
+  },
+  "w-3.5": {
+   "props": {
+    "width": 14
+   },
+   "text": [
+    "14px wide"
+   ]
+  },
+  "w-32": {
+   "props": {
+    "width": 128
+   },
+   "text": [
+    "128px wide"
+   ]
+  },
+  "w-36": {
+   "props": {
+    "width": 144
+   },
+   "text": [
+    "144px wide"
+   ]
+  },
+  "w-4": {
+   "props": {
+    "width": 16
+   },
+   "text": [
+    "16px wide"
+   ]
+  },
+  "w-40": {
+   "props": {
+    "width": 160
+   },
+   "text": [
+    "160px wide"
+   ]
+  },
+  "w-44": {
+   "props": {
+    "width": 176
+   },
+   "text": [
+    "176px wide"
+   ]
+  },
+  "w-48": {
+   "props": {
+    "width": 192
+   },
+   "text": [
+    "192px wide"
+   ]
+  },
+  "w-5": {
+   "props": {
+    "width": 20
+   },
+   "text": [
+    "20px wide"
+   ]
+  },
+  "w-52": {
+   "props": {
+    "width": 208
+   },
+   "text": [
+    "208px wide"
+   ]
+  },
+  "w-56": {
+   "props": {
+    "width": 224
+   },
+   "text": [
+    "224px wide"
+   ]
+  },
+  "w-6": {
+   "props": {
+    "width": 24
+   },
+   "text": [
+    "24px wide"
+   ]
+  },
+  "w-60": {
+   "props": {
+    "width": 240
+   },
+   "text": [
+    "240px wide"
+   ]
+  },
+  "w-64": {
+   "props": {
+    "width": 256
+   },
+   "text": [
+    "256px wide"
+   ]
+  },
+  "w-7": {
+   "props": {
+    "width": 28
+   },
+   "text": [
+    "28px wide"
+   ]
+  },
+  "w-72": {
+   "props": {
+    "width": 288
+   },
+   "text": [
+    "288px wide"
+   ]
+  },
+  "w-8": {
+   "props": {
+    "width": 32
+   },
+   "text": [
+    "32px wide"
+   ]
+  },
+  "w-80": {
+   "props": {
+    "width": 320
+   },
+   "text": [
+    "320px wide"
+   ]
+  },
+  "w-9": {
+   "props": {
+    "width": 36
+   },
+   "text": [
+    "36px wide"
+   ]
+  },
+  "w-96": {
+   "props": {
+    "width": 384
+   },
+   "text": [
+    "384px wide"
+   ]
+  },
+  "w-full": {
+   "props": {
+    "w_full": true
+   },
+   "text": [
+    "Stretches to the full width of its parent"
+   ]
+  },
+  "w-px": {
+   "props": {
+    "width": 1
+   },
+   "text": [
+    "1px wide"
+   ]
+  }
+ },
+ "counts": {
+  "candidates_rejected": 8949,
+  "classes": 1551
+ },
+ "generated_at": "2026-12-24T21:50:18+00:00",
+ "generated_from": {
+  "file": "tkwind-rounded-8ad5bdc1.py",
+  "sha256": "52303a3714a347a8e79a5c114d0cd1754f40a7848df3ebc32baca8282128344f"
+ },
+ "generator": "tools/generate_classes.py",
+ "source_features": {
+  "auto_padding": false,
+  "rounded_paints": true
+ },
+ "source_version_in_file": "0.1.0",
+ "tkwind_version": "0.1.1",
+ "variants": {
+  "breakpoints": [
+   [
+    "md",
+    768
+   ],
+   [
+    "lg",
+    1024
+   ],
+   [
+    "xl",
+    1280
+   ],
+   [
+    "2xl",
+    1536
+   ]
+  ],
+  "states": [
+   "hover",
+   "disabled"
+  ]
+ }
+}

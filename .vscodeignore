@@ -1,0 +1,11 @@
+# Source control and build inputs, not runtime files
+.vscode/**
+node_modules/**
+.vscode-test/**
+test/**
+tools/build.py
+package-lock.json
+*.vsix
+*.zip
+**/__pycache__/**
+**/*.pyc

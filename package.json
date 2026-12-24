@@ -1,0 +1,65 @@
+{
+  "name": "tkwind",
+  "displayName": "tkwind",
+  "description": "Autocomplete, hover docs and typo warnings for tkwind class strings in Python.",
+  "version": "0.1.1",
+  "publisher": "devstorm",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Linters"
+  ],
+  "keywords": [
+    "tkwind",
+    "tkinter",
+    "tailwind",
+    "python",
+    "tk"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onLanguage:python"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "tkwind.showInfo",
+        "title": "tkwind: Show class list info"
+      },
+      {
+        "command": "tkwind.rebuildClasses",
+        "title": "tkwind: Rebuild class list from the installed tkwind"
+      }
+    ],
+    "configuration": {
+      "title": "tkwind",
+      "properties": {
+        "tkwind.diagnostics.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Underline class names inside tkwind.apply(...) and tkwind.parse(...) that tkwind does not recognise."
+        },
+        "tkwind.pythonPath": {
+          "type": "string",
+          "default": "python3",
+          "description": "Python interpreter used by the 'Rebuild class list' command. It must be the one that has tkwind installed."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node test/unit.js",
+    "integration": "node test/run-integration.js"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1",
+    "@vscode/test-electron": "^3.1.0"
+  }
+}
