@@ -1,5 +1,6 @@
 # Source control and build inputs, not runtime files
 .github/**
+.gitignore
 .vscode/**
 node_modules/**
 .vscode-test/**
