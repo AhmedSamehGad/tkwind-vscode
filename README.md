@@ -24,7 +24,7 @@ Nothing is typed out by hand. `classes.json` is generated from the library itsel
 python3 tools/generate_classes.py --out classes.json
 ```
 
-The script imports tkwind, collects candidate tokens from its own data (`THEME` colours, spacing, font sizes, weights, border widths, radii, plus the literals inside its parser, read out of the source with `ast`), and then puts every candidate through `tkwind.parse()`. Whatever parses is a known class; whatever raises `UnknownUtility` is dropped. The plain-English hover text is derived from the style dict that same call returns, so the descriptions cannot drift from the code.
+The script imports tkwind, collects candidate tokens from its own data (`THEME` colours, spacing, font sizes, weights, border widths, radii, its `_PADDING`, `_MARGIN` and `_SPACE` tables, plus the literals inside its parser, read out of the source with `ast`), and then puts every candidate through `tkwind.parse()`. Whatever parses is a known class; whatever raises `UnknownUtility` is dropped. The plain-English hover text is derived from the style dict that same call returns, so the descriptions cannot drift from the code.
 
 **After a new tkwind release**, regenerate and repackage:
 

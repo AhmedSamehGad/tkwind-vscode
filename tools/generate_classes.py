@@ -2,8 +2,9 @@
 """Build classes.json for the tkwind VS Code extension out of tkwind itself.
 
 Nothing about the class list is written by hand here. The candidates come from
-the library's own data (tkwind.THEME, its _PADDING / _STATES / BREAKPOINTS /
-_CURSORS / _EXACT tables) and from the string literals inside its parser, which
+the library's own data (tkwind.THEME, its _PADDING / _MARGIN / _SPACE / _STATES /
+BREAKPOINTS / _CURSORS / _EXACT tables) and from the string literals inside its
+parser, which
 this script reads out of the source with ast. Every candidate is then put
 through tkwind.parse(): whatever parses becomes a known class, whatever raises
 UnknownUtility is dropped. So the extension can never offer a class the library
@@ -174,9 +175,10 @@ def candidate_tokens(module, source):
     digits = [str(n) for n in range(0, 97)]
 
     # Tables the module keeps at module level rather than inside a function.
-    for name, key in (("_PADDING", 0), ("_STATES", None), ("BREAKPOINTS", None), ("_CURSORS", None)):
+    for name, key in (("_PADDING", 0), ("_MARGIN", 0), ("_SPACE", 0),
+                      ("_STATES", None), ("BREAKPOINTS", None), ("_CURSORS", None)):
         table = getattr(module, name, ())
-        if name == "_PADDING":
+        if name in ("_PADDING", "_MARGIN", "_SPACE"):
             prefixes.update(entry[key] for entry in table)
         elif name == "_CURSORS":
             literals.update(table.keys())
@@ -193,6 +195,9 @@ def candidate_tokens(module, source):
     values.update(borders)
     values.update(radii)
     values.update(digits)
+    # Margins take one keyword value that is not a spacing step
+    if getattr(module, "_MARGIN", ()):
+        values.add("auto")
     # Bare literals the parser compares against, so order-first and the cursor
     # names resolve; anything that does not parse is dropped below.
     values.update(lit for lit in literals if lit and " " not in lit)
@@ -341,6 +346,31 @@ def describe(props, theme, features=None):
 
     if "gap" in props:
         out.append(f"{props['gap']}px gap between the children")
+
+    sides = {"mt": "top", "mr": "right", "mb": "bottom", "ml": "left"}
+    margins = [(sides[key], props[key]) for key in ("mt", "mr", "mb", "ml") if key in props]
+    if margins:
+        if len(margins) == 4 and len({value for _, value in margins}) == 1:
+            value = margins[0][1]
+            if value == "auto":
+                out.append("Centred in the space around it, on all four sides")
+            else:
+                out.append(f"{value}px margin on all four sides")
+        else:
+            names = {side for side, _ in margins}
+            if {value for _, value in margins} == {"auto"} and names == {"left", "right"}:
+                out.append("Centred horizontally, by an automatic left and right margin")
+            elif {value for _, value in margins} == {"auto"} and names == {"top", "bottom"}:
+                out.append("Centred vertically, by an automatic top and bottom margin")
+            else:
+                parts = []
+                for side, value in margins:
+                    parts.append(f"{side} {'centred' if value == 'auto' else str(value) + 'px'}")
+                out.append("Margin: " + ", ".join(parts))
+
+    for key, where in (("space_x", "side by side"), ("space_y", "stacked")):
+        if key in props:
+            out.append(f"{props[key]}px between children {where}")
 
     if props.get("flex"):
         out.append("Makes this widget a flex container, so its children are laid out by tkwind")

@@ -7085,6 +7085,2202 @@
     "Struck-through text"
    ]
   },
+  "m-0": {
+   "props": {
+    "mb": 0,
+    "ml": 0,
+    "mr": 0,
+    "mt": 0
+   },
+   "text": [
+    "0px margin on all four sides"
+   ]
+  },
+  "m-0.5": {
+   "props": {
+    "mb": 2,
+    "ml": 2,
+    "mr": 2,
+    "mt": 2
+   },
+   "text": [
+    "2px margin on all four sides"
+   ]
+  },
+  "m-1": {
+   "props": {
+    "mb": 4,
+    "ml": 4,
+    "mr": 4,
+    "mt": 4
+   },
+   "text": [
+    "4px margin on all four sides"
+   ]
+  },
+  "m-1.5": {
+   "props": {
+    "mb": 6,
+    "ml": 6,
+    "mr": 6,
+    "mt": 6
+   },
+   "text": [
+    "6px margin on all four sides"
+   ]
+  },
+  "m-10": {
+   "props": {
+    "mb": 40,
+    "ml": 40,
+    "mr": 40,
+    "mt": 40
+   },
+   "text": [
+    "40px margin on all four sides"
+   ]
+  },
+  "m-11": {
+   "props": {
+    "mb": 44,
+    "ml": 44,
+    "mr": 44,
+    "mt": 44
+   },
+   "text": [
+    "44px margin on all four sides"
+   ]
+  },
+  "m-12": {
+   "props": {
+    "mb": 48,
+    "ml": 48,
+    "mr": 48,
+    "mt": 48
+   },
+   "text": [
+    "48px margin on all four sides"
+   ]
+  },
+  "m-14": {
+   "props": {
+    "mb": 56,
+    "ml": 56,
+    "mr": 56,
+    "mt": 56
+   },
+   "text": [
+    "56px margin on all four sides"
+   ]
+  },
+  "m-16": {
+   "props": {
+    "mb": 64,
+    "ml": 64,
+    "mr": 64,
+    "mt": 64
+   },
+   "text": [
+    "64px margin on all four sides"
+   ]
+  },
+  "m-2": {
+   "props": {
+    "mb": 8,
+    "ml": 8,
+    "mr": 8,
+    "mt": 8
+   },
+   "text": [
+    "8px margin on all four sides"
+   ]
+  },
+  "m-2.5": {
+   "props": {
+    "mb": 10,
+    "ml": 10,
+    "mr": 10,
+    "mt": 10
+   },
+   "text": [
+    "10px margin on all four sides"
+   ]
+  },
+  "m-20": {
+   "props": {
+    "mb": 80,
+    "ml": 80,
+    "mr": 80,
+    "mt": 80
+   },
+   "text": [
+    "80px margin on all four sides"
+   ]
+  },
+  "m-24": {
+   "props": {
+    "mb": 96,
+    "ml": 96,
+    "mr": 96,
+    "mt": 96
+   },
+   "text": [
+    "96px margin on all four sides"
+   ]
+  },
+  "m-28": {
+   "props": {
+    "mb": 112,
+    "ml": 112,
+    "mr": 112,
+    "mt": 112
+   },
+   "text": [
+    "112px margin on all four sides"
+   ]
+  },
+  "m-3": {
+   "props": {
+    "mb": 12,
+    "ml": 12,
+    "mr": 12,
+    "mt": 12
+   },
+   "text": [
+    "12px margin on all four sides"
+   ]
+  },
+  "m-3.5": {
+   "props": {
+    "mb": 14,
+    "ml": 14,
+    "mr": 14,
+    "mt": 14
+   },
+   "text": [
+    "14px margin on all four sides"
+   ]
+  },
+  "m-32": {
+   "props": {
+    "mb": 128,
+    "ml": 128,
+    "mr": 128,
+    "mt": 128
+   },
+   "text": [
+    "128px margin on all four sides"
+   ]
+  },
+  "m-36": {
+   "props": {
+    "mb": 144,
+    "ml": 144,
+    "mr": 144,
+    "mt": 144
+   },
+   "text": [
+    "144px margin on all four sides"
+   ]
+  },
+  "m-4": {
+   "props": {
+    "mb": 16,
+    "ml": 16,
+    "mr": 16,
+    "mt": 16
+   },
+   "text": [
+    "16px margin on all four sides"
+   ]
+  },
+  "m-40": {
+   "props": {
+    "mb": 160,
+    "ml": 160,
+    "mr": 160,
+    "mt": 160
+   },
+   "text": [
+    "160px margin on all four sides"
+   ]
+  },
+  "m-44": {
+   "props": {
+    "mb": 176,
+    "ml": 176,
+    "mr": 176,
+    "mt": 176
+   },
+   "text": [
+    "176px margin on all four sides"
+   ]
+  },
+  "m-48": {
+   "props": {
+    "mb": 192,
+    "ml": 192,
+    "mr": 192,
+    "mt": 192
+   },
+   "text": [
+    "192px margin on all four sides"
+   ]
+  },
+  "m-5": {
+   "props": {
+    "mb": 20,
+    "ml": 20,
+    "mr": 20,
+    "mt": 20
+   },
+   "text": [
+    "20px margin on all four sides"
+   ]
+  },
+  "m-52": {
+   "props": {
+    "mb": 208,
+    "ml": 208,
+    "mr": 208,
+    "mt": 208
+   },
+   "text": [
+    "208px margin on all four sides"
+   ]
+  },
+  "m-56": {
+   "props": {
+    "mb": 224,
+    "ml": 224,
+    "mr": 224,
+    "mt": 224
+   },
+   "text": [
+    "224px margin on all four sides"
+   ]
+  },
+  "m-6": {
+   "props": {
+    "mb": 24,
+    "ml": 24,
+    "mr": 24,
+    "mt": 24
+   },
+   "text": [
+    "24px margin on all four sides"
+   ]
+  },
+  "m-60": {
+   "props": {
+    "mb": 240,
+    "ml": 240,
+    "mr": 240,
+    "mt": 240
+   },
+   "text": [
+    "240px margin on all four sides"
+   ]
+  },
+  "m-64": {
+   "props": {
+    "mb": 256,
+    "ml": 256,
+    "mr": 256,
+    "mt": 256
+   },
+   "text": [
+    "256px margin on all four sides"
+   ]
+  },
+  "m-7": {
+   "props": {
+    "mb": 28,
+    "ml": 28,
+    "mr": 28,
+    "mt": 28
+   },
+   "text": [
+    "28px margin on all four sides"
+   ]
+  },
+  "m-72": {
+   "props": {
+    "mb": 288,
+    "ml": 288,
+    "mr": 288,
+    "mt": 288
+   },
+   "text": [
+    "288px margin on all four sides"
+   ]
+  },
+  "m-8": {
+   "props": {
+    "mb": 32,
+    "ml": 32,
+    "mr": 32,
+    "mt": 32
+   },
+   "text": [
+    "32px margin on all four sides"
+   ]
+  },
+  "m-80": {
+   "props": {
+    "mb": 320,
+    "ml": 320,
+    "mr": 320,
+    "mt": 320
+   },
+   "text": [
+    "320px margin on all four sides"
+   ]
+  },
+  "m-9": {
+   "props": {
+    "mb": 36,
+    "ml": 36,
+    "mr": 36,
+    "mt": 36
+   },
+   "text": [
+    "36px margin on all four sides"
+   ]
+  },
+  "m-96": {
+   "props": {
+    "mb": 384,
+    "ml": 384,
+    "mr": 384,
+    "mt": 384
+   },
+   "text": [
+    "384px margin on all four sides"
+   ]
+  },
+  "m-auto": {
+   "props": {
+    "mb": "auto",
+    "ml": "auto",
+    "mr": "auto",
+    "mt": "auto"
+   },
+   "text": [
+    "Centred in the space around it, on all four sides"
+   ]
+  },
+  "m-px": {
+   "props": {
+    "mb": 1,
+    "ml": 1,
+    "mr": 1,
+    "mt": 1
+   },
+   "text": [
+    "1px margin on all four sides"
+   ]
+  },
+  "mb-0": {
+   "props": {
+    "mb": 0
+   },
+   "text": [
+    "Margin: bottom 0px"
+   ]
+  },
+  "mb-0.5": {
+   "props": {
+    "mb": 2
+   },
+   "text": [
+    "Margin: bottom 2px"
+   ]
+  },
+  "mb-1": {
+   "props": {
+    "mb": 4
+   },
+   "text": [
+    "Margin: bottom 4px"
+   ]
+  },
+  "mb-1.5": {
+   "props": {
+    "mb": 6
+   },
+   "text": [
+    "Margin: bottom 6px"
+   ]
+  },
+  "mb-10": {
+   "props": {
+    "mb": 40
+   },
+   "text": [
+    "Margin: bottom 40px"
+   ]
+  },
+  "mb-11": {
+   "props": {
+    "mb": 44
+   },
+   "text": [
+    "Margin: bottom 44px"
+   ]
+  },
+  "mb-12": {
+   "props": {
+    "mb": 48
+   },
+   "text": [
+    "Margin: bottom 48px"
+   ]
+  },
+  "mb-14": {
+   "props": {
+    "mb": 56
+   },
+   "text": [
+    "Margin: bottom 56px"
+   ]
+  },
+  "mb-16": {
+   "props": {
+    "mb": 64
+   },
+   "text": [
+    "Margin: bottom 64px"
+   ]
+  },
+  "mb-2": {
+   "props": {
+    "mb": 8
+   },
+   "text": [
+    "Margin: bottom 8px"
+   ]
+  },
+  "mb-2.5": {
+   "props": {
+    "mb": 10
+   },
+   "text": [
+    "Margin: bottom 10px"
+   ]
+  },
+  "mb-20": {
+   "props": {
+    "mb": 80
+   },
+   "text": [
+    "Margin: bottom 80px"
+   ]
+  },
+  "mb-24": {
+   "props": {
+    "mb": 96
+   },
+   "text": [
+    "Margin: bottom 96px"
+   ]
+  },
+  "mb-28": {
+   "props": {
+    "mb": 112
+   },
+   "text": [
+    "Margin: bottom 112px"
+   ]
+  },
+  "mb-3": {
+   "props": {
+    "mb": 12
+   },
+   "text": [
+    "Margin: bottom 12px"
+   ]
+  },
+  "mb-3.5": {
+   "props": {
+    "mb": 14
+   },
+   "text": [
+    "Margin: bottom 14px"
+   ]
+  },
+  "mb-32": {
+   "props": {
+    "mb": 128
+   },
+   "text": [
+    "Margin: bottom 128px"
+   ]
+  },
+  "mb-36": {
+   "props": {
+    "mb": 144
+   },
+   "text": [
+    "Margin: bottom 144px"
+   ]
+  },
+  "mb-4": {
+   "props": {
+    "mb": 16
+   },
+   "text": [
+    "Margin: bottom 16px"
+   ]
+  },
+  "mb-40": {
+   "props": {
+    "mb": 160
+   },
+   "text": [
+    "Margin: bottom 160px"
+   ]
+  },
+  "mb-44": {
+   "props": {
+    "mb": 176
+   },
+   "text": [
+    "Margin: bottom 176px"
+   ]
+  },
+  "mb-48": {
+   "props": {
+    "mb": 192
+   },
+   "text": [
+    "Margin: bottom 192px"
+   ]
+  },
+  "mb-5": {
+   "props": {
+    "mb": 20
+   },
+   "text": [
+    "Margin: bottom 20px"
+   ]
+  },
+  "mb-52": {
+   "props": {
+    "mb": 208
+   },
+   "text": [
+    "Margin: bottom 208px"
+   ]
+  },
+  "mb-56": {
+   "props": {
+    "mb": 224
+   },
+   "text": [
+    "Margin: bottom 224px"
+   ]
+  },
+  "mb-6": {
+   "props": {
+    "mb": 24
+   },
+   "text": [
+    "Margin: bottom 24px"
+   ]
+  },
+  "mb-60": {
+   "props": {
+    "mb": 240
+   },
+   "text": [
+    "Margin: bottom 240px"
+   ]
+  },
+  "mb-64": {
+   "props": {
+    "mb": 256
+   },
+   "text": [
+    "Margin: bottom 256px"
+   ]
+  },
+  "mb-7": {
+   "props": {
+    "mb": 28
+   },
+   "text": [
+    "Margin: bottom 28px"
+   ]
+  },
+  "mb-72": {
+   "props": {
+    "mb": 288
+   },
+   "text": [
+    "Margin: bottom 288px"
+   ]
+  },
+  "mb-8": {
+   "props": {
+    "mb": 32
+   },
+   "text": [
+    "Margin: bottom 32px"
+   ]
+  },
+  "mb-80": {
+   "props": {
+    "mb": 320
+   },
+   "text": [
+    "Margin: bottom 320px"
+   ]
+  },
+  "mb-9": {
+   "props": {
+    "mb": 36
+   },
+   "text": [
+    "Margin: bottom 36px"
+   ]
+  },
+  "mb-96": {
+   "props": {
+    "mb": 384
+   },
+   "text": [
+    "Margin: bottom 384px"
+   ]
+  },
+  "mb-auto": {
+   "props": {
+    "mb": "auto"
+   },
+   "text": [
+    "Margin: bottom centred"
+   ]
+  },
+  "mb-px": {
+   "props": {
+    "mb": 1
+   },
+   "text": [
+    "Margin: bottom 1px"
+   ]
+  },
+  "ml-0": {
+   "props": {
+    "ml": 0
+   },
+   "text": [
+    "Margin: left 0px"
+   ]
+  },
+  "ml-0.5": {
+   "props": {
+    "ml": 2
+   },
+   "text": [
+    "Margin: left 2px"
+   ]
+  },
+  "ml-1": {
+   "props": {
+    "ml": 4
+   },
+   "text": [
+    "Margin: left 4px"
+   ]
+  },
+  "ml-1.5": {
+   "props": {
+    "ml": 6
+   },
+   "text": [
+    "Margin: left 6px"
+   ]
+  },
+  "ml-10": {
+   "props": {
+    "ml": 40
+   },
+   "text": [
+    "Margin: left 40px"
+   ]
+  },
+  "ml-11": {
+   "props": {
+    "ml": 44
+   },
+   "text": [
+    "Margin: left 44px"
+   ]
+  },
+  "ml-12": {
+   "props": {
+    "ml": 48
+   },
+   "text": [
+    "Margin: left 48px"
+   ]
+  },
+  "ml-14": {
+   "props": {
+    "ml": 56
+   },
+   "text": [
+    "Margin: left 56px"
+   ]
+  },
+  "ml-16": {
+   "props": {
+    "ml": 64
+   },
+   "text": [
+    "Margin: left 64px"
+   ]
+  },
+  "ml-2": {
+   "props": {
+    "ml": 8
+   },
+   "text": [
+    "Margin: left 8px"
+   ]
+  },
+  "ml-2.5": {
+   "props": {
+    "ml": 10
+   },
+   "text": [
+    "Margin: left 10px"
+   ]
+  },
+  "ml-20": {
+   "props": {
+    "ml": 80
+   },
+   "text": [
+    "Margin: left 80px"
+   ]
+  },
+  "ml-24": {
+   "props": {
+    "ml": 96
+   },
+   "text": [
+    "Margin: left 96px"
+   ]
+  },
+  "ml-28": {
+   "props": {
+    "ml": 112
+   },
+   "text": [
+    "Margin: left 112px"
+   ]
+  },
+  "ml-3": {
+   "props": {
+    "ml": 12
+   },
+   "text": [
+    "Margin: left 12px"
+   ]
+  },
+  "ml-3.5": {
+   "props": {
+    "ml": 14
+   },
+   "text": [
+    "Margin: left 14px"
+   ]
+  },
+  "ml-32": {
+   "props": {
+    "ml": 128
+   },
+   "text": [
+    "Margin: left 128px"
+   ]
+  },
+  "ml-36": {
+   "props": {
+    "ml": 144
+   },
+   "text": [
+    "Margin: left 144px"
+   ]
+  },
+  "ml-4": {
+   "props": {
+    "ml": 16
+   },
+   "text": [
+    "Margin: left 16px"
+   ]
+  },
+  "ml-40": {
+   "props": {
+    "ml": 160
+   },
+   "text": [
+    "Margin: left 160px"
+   ]
+  },
+  "ml-44": {
+   "props": {
+    "ml": 176
+   },
+   "text": [
+    "Margin: left 176px"
+   ]
+  },
+  "ml-48": {
+   "props": {
+    "ml": 192
+   },
+   "text": [
+    "Margin: left 192px"
+   ]
+  },
+  "ml-5": {
+   "props": {
+    "ml": 20
+   },
+   "text": [
+    "Margin: left 20px"
+   ]
+  },
+  "ml-52": {
+   "props": {
+    "ml": 208
+   },
+   "text": [
+    "Margin: left 208px"
+   ]
+  },
+  "ml-56": {
+   "props": {
+    "ml": 224
+   },
+   "text": [
+    "Margin: left 224px"
+   ]
+  },
+  "ml-6": {
+   "props": {
+    "ml": 24
+   },
+   "text": [
+    "Margin: left 24px"
+   ]
+  },
+  "ml-60": {
+   "props": {
+    "ml": 240
+   },
+   "text": [
+    "Margin: left 240px"
+   ]
+  },
+  "ml-64": {
+   "props": {
+    "ml": 256
+   },
+   "text": [
+    "Margin: left 256px"
+   ]
+  },
+  "ml-7": {
+   "props": {
+    "ml": 28
+   },
+   "text": [
+    "Margin: left 28px"
+   ]
+  },
+  "ml-72": {
+   "props": {
+    "ml": 288
+   },
+   "text": [
+    "Margin: left 288px"
+   ]
+  },
+  "ml-8": {
+   "props": {
+    "ml": 32
+   },
+   "text": [
+    "Margin: left 32px"
+   ]
+  },
+  "ml-80": {
+   "props": {
+    "ml": 320
+   },
+   "text": [
+    "Margin: left 320px"
+   ]
+  },
+  "ml-9": {
+   "props": {
+    "ml": 36
+   },
+   "text": [
+    "Margin: left 36px"
+   ]
+  },
+  "ml-96": {
+   "props": {
+    "ml": 384
+   },
+   "text": [
+    "Margin: left 384px"
+   ]
+  },
+  "ml-auto": {
+   "props": {
+    "ml": "auto"
+   },
+   "text": [
+    "Margin: left centred"
+   ]
+  },
+  "ml-px": {
+   "props": {
+    "ml": 1
+   },
+   "text": [
+    "Margin: left 1px"
+   ]
+  },
+  "mr-0": {
+   "props": {
+    "mr": 0
+   },
+   "text": [
+    "Margin: right 0px"
+   ]
+  },
+  "mr-0.5": {
+   "props": {
+    "mr": 2
+   },
+   "text": [
+    "Margin: right 2px"
+   ]
+  },
+  "mr-1": {
+   "props": {
+    "mr": 4
+   },
+   "text": [
+    "Margin: right 4px"
+   ]
+  },
+  "mr-1.5": {
+   "props": {
+    "mr": 6
+   },
+   "text": [
+    "Margin: right 6px"
+   ]
+  },
+  "mr-10": {
+   "props": {
+    "mr": 40
+   },
+   "text": [
+    "Margin: right 40px"
+   ]
+  },
+  "mr-11": {
+   "props": {
+    "mr": 44
+   },
+   "text": [
+    "Margin: right 44px"
+   ]
+  },
+  "mr-12": {
+   "props": {
+    "mr": 48
+   },
+   "text": [
+    "Margin: right 48px"
+   ]
+  },
+  "mr-14": {
+   "props": {
+    "mr": 56
+   },
+   "text": [
+    "Margin: right 56px"
+   ]
+  },
+  "mr-16": {
+   "props": {
+    "mr": 64
+   },
+   "text": [
+    "Margin: right 64px"
+   ]
+  },
+  "mr-2": {
+   "props": {
+    "mr": 8
+   },
+   "text": [
+    "Margin: right 8px"
+   ]
+  },
+  "mr-2.5": {
+   "props": {
+    "mr": 10
+   },
+   "text": [
+    "Margin: right 10px"
+   ]
+  },
+  "mr-20": {
+   "props": {
+    "mr": 80
+   },
+   "text": [
+    "Margin: right 80px"
+   ]
+  },
+  "mr-24": {
+   "props": {
+    "mr": 96
+   },
+   "text": [
+    "Margin: right 96px"
+   ]
+  },
+  "mr-28": {
+   "props": {
+    "mr": 112
+   },
+   "text": [
+    "Margin: right 112px"
+   ]
+  },
+  "mr-3": {
+   "props": {
+    "mr": 12
+   },
+   "text": [
+    "Margin: right 12px"
+   ]
+  },
+  "mr-3.5": {
+   "props": {
+    "mr": 14
+   },
+   "text": [
+    "Margin: right 14px"
+   ]
+  },
+  "mr-32": {
+   "props": {
+    "mr": 128
+   },
+   "text": [
+    "Margin: right 128px"
+   ]
+  },
+  "mr-36": {
+   "props": {
+    "mr": 144
+   },
+   "text": [
+    "Margin: right 144px"
+   ]
+  },
+  "mr-4": {
+   "props": {
+    "mr": 16
+   },
+   "text": [
+    "Margin: right 16px"
+   ]
+  },
+  "mr-40": {
+   "props": {
+    "mr": 160
+   },
+   "text": [
+    "Margin: right 160px"
+   ]
+  },
+  "mr-44": {
+   "props": {
+    "mr": 176
+   },
+   "text": [
+    "Margin: right 176px"
+   ]
+  },
+  "mr-48": {
+   "props": {
+    "mr": 192
+   },
+   "text": [
+    "Margin: right 192px"
+   ]
+  },
+  "mr-5": {
+   "props": {
+    "mr": 20
+   },
+   "text": [
+    "Margin: right 20px"
+   ]
+  },
+  "mr-52": {
+   "props": {
+    "mr": 208
+   },
+   "text": [
+    "Margin: right 208px"
+   ]
+  },
+  "mr-56": {
+   "props": {
+    "mr": 224
+   },
+   "text": [
+    "Margin: right 224px"
+   ]
+  },
+  "mr-6": {
+   "props": {
+    "mr": 24
+   },
+   "text": [
+    "Margin: right 24px"
+   ]
+  },
+  "mr-60": {
+   "props": {
+    "mr": 240
+   },
+   "text": [
+    "Margin: right 240px"
+   ]
+  },
+  "mr-64": {
+   "props": {
+    "mr": 256
+   },
+   "text": [
+    "Margin: right 256px"
+   ]
+  },
+  "mr-7": {
+   "props": {
+    "mr": 28
+   },
+   "text": [
+    "Margin: right 28px"
+   ]
+  },
+  "mr-72": {
+   "props": {
+    "mr": 288
+   },
+   "text": [
+    "Margin: right 288px"
+   ]
+  },
+  "mr-8": {
+   "props": {
+    "mr": 32
+   },
+   "text": [
+    "Margin: right 32px"
+   ]
+  },
+  "mr-80": {
+   "props": {
+    "mr": 320
+   },
+   "text": [
+    "Margin: right 320px"
+   ]
+  },
+  "mr-9": {
+   "props": {
+    "mr": 36
+   },
+   "text": [
+    "Margin: right 36px"
+   ]
+  },
+  "mr-96": {
+   "props": {
+    "mr": 384
+   },
+   "text": [
+    "Margin: right 384px"
+   ]
+  },
+  "mr-auto": {
+   "props": {
+    "mr": "auto"
+   },
+   "text": [
+    "Margin: right centred"
+   ]
+  },
+  "mr-px": {
+   "props": {
+    "mr": 1
+   },
+   "text": [
+    "Margin: right 1px"
+   ]
+  },
+  "mt-0": {
+   "props": {
+    "mt": 0
+   },
+   "text": [
+    "Margin: top 0px"
+   ]
+  },
+  "mt-0.5": {
+   "props": {
+    "mt": 2
+   },
+   "text": [
+    "Margin: top 2px"
+   ]
+  },
+  "mt-1": {
+   "props": {
+    "mt": 4
+   },
+   "text": [
+    "Margin: top 4px"
+   ]
+  },
+  "mt-1.5": {
+   "props": {
+    "mt": 6
+   },
+   "text": [
+    "Margin: top 6px"
+   ]
+  },
+  "mt-10": {
+   "props": {
+    "mt": 40
+   },
+   "text": [
+    "Margin: top 40px"
+   ]
+  },
+  "mt-11": {
+   "props": {
+    "mt": 44
+   },
+   "text": [
+    "Margin: top 44px"
+   ]
+  },
+  "mt-12": {
+   "props": {
+    "mt": 48
+   },
+   "text": [
+    "Margin: top 48px"
+   ]
+  },
+  "mt-14": {
+   "props": {
+    "mt": 56
+   },
+   "text": [
+    "Margin: top 56px"
+   ]
+  },
+  "mt-16": {
+   "props": {
+    "mt": 64
+   },
+   "text": [
+    "Margin: top 64px"
+   ]
+  },
+  "mt-2": {
+   "props": {
+    "mt": 8
+   },
+   "text": [
+    "Margin: top 8px"
+   ]
+  },
+  "mt-2.5": {
+   "props": {
+    "mt": 10
+   },
+   "text": [
+    "Margin: top 10px"
+   ]
+  },
+  "mt-20": {
+   "props": {
+    "mt": 80
+   },
+   "text": [
+    "Margin: top 80px"
+   ]
+  },
+  "mt-24": {
+   "props": {
+    "mt": 96
+   },
+   "text": [
+    "Margin: top 96px"
+   ]
+  },
+  "mt-28": {
+   "props": {
+    "mt": 112
+   },
+   "text": [
+    "Margin: top 112px"
+   ]
+  },
+  "mt-3": {
+   "props": {
+    "mt": 12
+   },
+   "text": [
+    "Margin: top 12px"
+   ]
+  },
+  "mt-3.5": {
+   "props": {
+    "mt": 14
+   },
+   "text": [
+    "Margin: top 14px"
+   ]
+  },
+  "mt-32": {
+   "props": {
+    "mt": 128
+   },
+   "text": [
+    "Margin: top 128px"
+   ]
+  },
+  "mt-36": {
+   "props": {
+    "mt": 144
+   },
+   "text": [
+    "Margin: top 144px"
+   ]
+  },
+  "mt-4": {
+   "props": {
+    "mt": 16
+   },
+   "text": [
+    "Margin: top 16px"
+   ]
+  },
+  "mt-40": {
+   "props": {
+    "mt": 160
+   },
+   "text": [
+    "Margin: top 160px"
+   ]
+  },
+  "mt-44": {
+   "props": {
+    "mt": 176
+   },
+   "text": [
+    "Margin: top 176px"
+   ]
+  },
+  "mt-48": {
+   "props": {
+    "mt": 192
+   },
+   "text": [
+    "Margin: top 192px"
+   ]
+  },
+  "mt-5": {
+   "props": {
+    "mt": 20
+   },
+   "text": [
+    "Margin: top 20px"
+   ]
+  },
+  "mt-52": {
+   "props": {
+    "mt": 208
+   },
+   "text": [
+    "Margin: top 208px"
+   ]
+  },
+  "mt-56": {
+   "props": {
+    "mt": 224
+   },
+   "text": [
+    "Margin: top 224px"
+   ]
+  },
+  "mt-6": {
+   "props": {
+    "mt": 24
+   },
+   "text": [
+    "Margin: top 24px"
+   ]
+  },
+  "mt-60": {
+   "props": {
+    "mt": 240
+   },
+   "text": [
+    "Margin: top 240px"
+   ]
+  },
+  "mt-64": {
+   "props": {
+    "mt": 256
+   },
+   "text": [
+    "Margin: top 256px"
+   ]
+  },
+  "mt-7": {
+   "props": {
+    "mt": 28
+   },
+   "text": [
+    "Margin: top 28px"
+   ]
+  },
+  "mt-72": {
+   "props": {
+    "mt": 288
+   },
+   "text": [
+    "Margin: top 288px"
+   ]
+  },
+  "mt-8": {
+   "props": {
+    "mt": 32
+   },
+   "text": [
+    "Margin: top 32px"
+   ]
+  },
+  "mt-80": {
+   "props": {
+    "mt": 320
+   },
+   "text": [
+    "Margin: top 320px"
+   ]
+  },
+  "mt-9": {
+   "props": {
+    "mt": 36
+   },
+   "text": [
+    "Margin: top 36px"
+   ]
+  },
+  "mt-96": {
+   "props": {
+    "mt": 384
+   },
+   "text": [
+    "Margin: top 384px"
+   ]
+  },
+  "mt-auto": {
+   "props": {
+    "mt": "auto"
+   },
+   "text": [
+    "Margin: top centred"
+   ]
+  },
+  "mt-px": {
+   "props": {
+    "mt": 1
+   },
+   "text": [
+    "Margin: top 1px"
+   ]
+  },
+  "mx-0": {
+   "props": {
+    "ml": 0,
+    "mr": 0
+   },
+   "text": [
+    "Margin: right 0px, left 0px"
+   ]
+  },
+  "mx-0.5": {
+   "props": {
+    "ml": 2,
+    "mr": 2
+   },
+   "text": [
+    "Margin: right 2px, left 2px"
+   ]
+  },
+  "mx-1": {
+   "props": {
+    "ml": 4,
+    "mr": 4
+   },
+   "text": [
+    "Margin: right 4px, left 4px"
+   ]
+  },
+  "mx-1.5": {
+   "props": {
+    "ml": 6,
+    "mr": 6
+   },
+   "text": [
+    "Margin: right 6px, left 6px"
+   ]
+  },
+  "mx-10": {
+   "props": {
+    "ml": 40,
+    "mr": 40
+   },
+   "text": [
+    "Margin: right 40px, left 40px"
+   ]
+  },
+  "mx-11": {
+   "props": {
+    "ml": 44,
+    "mr": 44
+   },
+   "text": [
+    "Margin: right 44px, left 44px"
+   ]
+  },
+  "mx-12": {
+   "props": {
+    "ml": 48,
+    "mr": 48
+   },
+   "text": [
+    "Margin: right 48px, left 48px"
+   ]
+  },
+  "mx-14": {
+   "props": {
+    "ml": 56,
+    "mr": 56
+   },
+   "text": [
+    "Margin: right 56px, left 56px"
+   ]
+  },
+  "mx-16": {
+   "props": {
+    "ml": 64,
+    "mr": 64
+   },
+   "text": [
+    "Margin: right 64px, left 64px"
+   ]
+  },
+  "mx-2": {
+   "props": {
+    "ml": 8,
+    "mr": 8
+   },
+   "text": [
+    "Margin: right 8px, left 8px"
+   ]
+  },
+  "mx-2.5": {
+   "props": {
+    "ml": 10,
+    "mr": 10
+   },
+   "text": [
+    "Margin: right 10px, left 10px"
+   ]
+  },
+  "mx-20": {
+   "props": {
+    "ml": 80,
+    "mr": 80
+   },
+   "text": [
+    "Margin: right 80px, left 80px"
+   ]
+  },
+  "mx-24": {
+   "props": {
+    "ml": 96,
+    "mr": 96
+   },
+   "text": [
+    "Margin: right 96px, left 96px"
+   ]
+  },
+  "mx-28": {
+   "props": {
+    "ml": 112,
+    "mr": 112
+   },
+   "text": [
+    "Margin: right 112px, left 112px"
+   ]
+  },
+  "mx-3": {
+   "props": {
+    "ml": 12,
+    "mr": 12
+   },
+   "text": [
+    "Margin: right 12px, left 12px"
+   ]
+  },
+  "mx-3.5": {
+   "props": {
+    "ml": 14,
+    "mr": 14
+   },
+   "text": [
+    "Margin: right 14px, left 14px"
+   ]
+  },
+  "mx-32": {
+   "props": {
+    "ml": 128,
+    "mr": 128
+   },
+   "text": [
+    "Margin: right 128px, left 128px"
+   ]
+  },
+  "mx-36": {
+   "props": {
+    "ml": 144,
+    "mr": 144
+   },
+   "text": [
+    "Margin: right 144px, left 144px"
+   ]
+  },
+  "mx-4": {
+   "props": {
+    "ml": 16,
+    "mr": 16
+   },
+   "text": [
+    "Margin: right 16px, left 16px"
+   ]
+  },
+  "mx-40": {
+   "props": {
+    "ml": 160,
+    "mr": 160
+   },
+   "text": [
+    "Margin: right 160px, left 160px"
+   ]
+  },
+  "mx-44": {
+   "props": {
+    "ml": 176,
+    "mr": 176
+   },
+   "text": [
+    "Margin: right 176px, left 176px"
+   ]
+  },
+  "mx-48": {
+   "props": {
+    "ml": 192,
+    "mr": 192
+   },
+   "text": [
+    "Margin: right 192px, left 192px"
+   ]
+  },
+  "mx-5": {
+   "props": {
+    "ml": 20,
+    "mr": 20
+   },
+   "text": [
+    "Margin: right 20px, left 20px"
+   ]
+  },
+  "mx-52": {
+   "props": {
+    "ml": 208,
+    "mr": 208
+   },
+   "text": [
+    "Margin: right 208px, left 208px"
+   ]
+  },
+  "mx-56": {
+   "props": {
+    "ml": 224,
+    "mr": 224
+   },
+   "text": [
+    "Margin: right 224px, left 224px"
+   ]
+  },
+  "mx-6": {
+   "props": {
+    "ml": 24,
+    "mr": 24
+   },
+   "text": [
+    "Margin: right 24px, left 24px"
+   ]
+  },
+  "mx-60": {
+   "props": {
+    "ml": 240,
+    "mr": 240
+   },
+   "text": [
+    "Margin: right 240px, left 240px"
+   ]
+  },
+  "mx-64": {
+   "props": {
+    "ml": 256,
+    "mr": 256
+   },
+   "text": [
+    "Margin: right 256px, left 256px"
+   ]
+  },
+  "mx-7": {
+   "props": {
+    "ml": 28,
+    "mr": 28
+   },
+   "text": [
+    "Margin: right 28px, left 28px"
+   ]
+  },
+  "mx-72": {
+   "props": {
+    "ml": 288,
+    "mr": 288
+   },
+   "text": [
+    "Margin: right 288px, left 288px"
+   ]
+  },
+  "mx-8": {
+   "props": {
+    "ml": 32,
+    "mr": 32
+   },
+   "text": [
+    "Margin: right 32px, left 32px"
+   ]
+  },
+  "mx-80": {
+   "props": {
+    "ml": 320,
+    "mr": 320
+   },
+   "text": [
+    "Margin: right 320px, left 320px"
+   ]
+  },
+  "mx-9": {
+   "props": {
+    "ml": 36,
+    "mr": 36
+   },
+   "text": [
+    "Margin: right 36px, left 36px"
+   ]
+  },
+  "mx-96": {
+   "props": {
+    "ml": 384,
+    "mr": 384
+   },
+   "text": [
+    "Margin: right 384px, left 384px"
+   ]
+  },
+  "mx-auto": {
+   "props": {
+    "ml": "auto",
+    "mr": "auto"
+   },
+   "text": [
+    "Centred horizontally, by an automatic left and right margin"
+   ]
+  },
+  "mx-px": {
+   "props": {
+    "ml": 1,
+    "mr": 1
+   },
+   "text": [
+    "Margin: right 1px, left 1px"
+   ]
+  },
+  "my-0": {
+   "props": {
+    "mb": 0,
+    "mt": 0
+   },
+   "text": [
+    "Margin: top 0px, bottom 0px"
+   ]
+  },
+  "my-0.5": {
+   "props": {
+    "mb": 2,
+    "mt": 2
+   },
+   "text": [
+    "Margin: top 2px, bottom 2px"
+   ]
+  },
+  "my-1": {
+   "props": {
+    "mb": 4,
+    "mt": 4
+   },
+   "text": [
+    "Margin: top 4px, bottom 4px"
+   ]
+  },
+  "my-1.5": {
+   "props": {
+    "mb": 6,
+    "mt": 6
+   },
+   "text": [
+    "Margin: top 6px, bottom 6px"
+   ]
+  },
+  "my-10": {
+   "props": {
+    "mb": 40,
+    "mt": 40
+   },
+   "text": [
+    "Margin: top 40px, bottom 40px"
+   ]
+  },
+  "my-11": {
+   "props": {
+    "mb": 44,
+    "mt": 44
+   },
+   "text": [
+    "Margin: top 44px, bottom 44px"
+   ]
+  },
+  "my-12": {
+   "props": {
+    "mb": 48,
+    "mt": 48
+   },
+   "text": [
+    "Margin: top 48px, bottom 48px"
+   ]
+  },
+  "my-14": {
+   "props": {
+    "mb": 56,
+    "mt": 56
+   },
+   "text": [
+    "Margin: top 56px, bottom 56px"
+   ]
+  },
+  "my-16": {
+   "props": {
+    "mb": 64,
+    "mt": 64
+   },
+   "text": [
+    "Margin: top 64px, bottom 64px"
+   ]
+  },
+  "my-2": {
+   "props": {
+    "mb": 8,
+    "mt": 8
+   },
+   "text": [
+    "Margin: top 8px, bottom 8px"
+   ]
+  },
+  "my-2.5": {
+   "props": {
+    "mb": 10,
+    "mt": 10
+   },
+   "text": [
+    "Margin: top 10px, bottom 10px"
+   ]
+  },
+  "my-20": {
+   "props": {
+    "mb": 80,
+    "mt": 80
+   },
+   "text": [
+    "Margin: top 80px, bottom 80px"
+   ]
+  },
+  "my-24": {
+   "props": {
+    "mb": 96,
+    "mt": 96
+   },
+   "text": [
+    "Margin: top 96px, bottom 96px"
+   ]
+  },
+  "my-28": {
+   "props": {
+    "mb": 112,
+    "mt": 112
+   },
+   "text": [
+    "Margin: top 112px, bottom 112px"
+   ]
+  },
+  "my-3": {
+   "props": {
+    "mb": 12,
+    "mt": 12
+   },
+   "text": [
+    "Margin: top 12px, bottom 12px"
+   ]
+  },
+  "my-3.5": {
+   "props": {
+    "mb": 14,
+    "mt": 14
+   },
+   "text": [
+    "Margin: top 14px, bottom 14px"
+   ]
+  },
+  "my-32": {
+   "props": {
+    "mb": 128,
+    "mt": 128
+   },
+   "text": [
+    "Margin: top 128px, bottom 128px"
+   ]
+  },
+  "my-36": {
+   "props": {
+    "mb": 144,
+    "mt": 144
+   },
+   "text": [
+    "Margin: top 144px, bottom 144px"
+   ]
+  },
+  "my-4": {
+   "props": {
+    "mb": 16,
+    "mt": 16
+   },
+   "text": [
+    "Margin: top 16px, bottom 16px"
+   ]
+  },
+  "my-40": {
+   "props": {
+    "mb": 160,
+    "mt": 160
+   },
+   "text": [
+    "Margin: top 160px, bottom 160px"
+   ]
+  },
+  "my-44": {
+   "props": {
+    "mb": 176,
+    "mt": 176
+   },
+   "text": [
+    "Margin: top 176px, bottom 176px"
+   ]
+  },
+  "my-48": {
+   "props": {
+    "mb": 192,
+    "mt": 192
+   },
+   "text": [
+    "Margin: top 192px, bottom 192px"
+   ]
+  },
+  "my-5": {
+   "props": {
+    "mb": 20,
+    "mt": 20
+   },
+   "text": [
+    "Margin: top 20px, bottom 20px"
+   ]
+  },
+  "my-52": {
+   "props": {
+    "mb": 208,
+    "mt": 208
+   },
+   "text": [
+    "Margin: top 208px, bottom 208px"
+   ]
+  },
+  "my-56": {
+   "props": {
+    "mb": 224,
+    "mt": 224
+   },
+   "text": [
+    "Margin: top 224px, bottom 224px"
+   ]
+  },
+  "my-6": {
+   "props": {
+    "mb": 24,
+    "mt": 24
+   },
+   "text": [
+    "Margin: top 24px, bottom 24px"
+   ]
+  },
+  "my-60": {
+   "props": {
+    "mb": 240,
+    "mt": 240
+   },
+   "text": [
+    "Margin: top 240px, bottom 240px"
+   ]
+  },
+  "my-64": {
+   "props": {
+    "mb": 256,
+    "mt": 256
+   },
+   "text": [
+    "Margin: top 256px, bottom 256px"
+   ]
+  },
+  "my-7": {
+   "props": {
+    "mb": 28,
+    "mt": 28
+   },
+   "text": [
+    "Margin: top 28px, bottom 28px"
+   ]
+  },
+  "my-72": {
+   "props": {
+    "mb": 288,
+    "mt": 288
+   },
+   "text": [
+    "Margin: top 288px, bottom 288px"
+   ]
+  },
+  "my-8": {
+   "props": {
+    "mb": 32,
+    "mt": 32
+   },
+   "text": [
+    "Margin: top 32px, bottom 32px"
+   ]
+  },
+  "my-80": {
+   "props": {
+    "mb": 320,
+    "mt": 320
+   },
+   "text": [
+    "Margin: top 320px, bottom 320px"
+   ]
+  },
+  "my-9": {
+   "props": {
+    "mb": 36,
+    "mt": 36
+   },
+   "text": [
+    "Margin: top 36px, bottom 36px"
+   ]
+  },
+  "my-96": {
+   "props": {
+    "mb": 384,
+    "mt": 384
+   },
+   "text": [
+    "Margin: top 384px, bottom 384px"
+   ]
+  },
+  "my-auto": {
+   "props": {
+    "mb": "auto",
+    "mt": "auto"
+   },
+   "text": [
+    "Centred vertically, by an automatic top and bottom margin"
+   ]
+  },
+  "my-px": {
+   "props": {
+    "mb": 1,
+    "mt": 1
+   },
+   "text": [
+    "Margin: top 1px, bottom 1px"
+   ]
+  },
   "order-0": {
    "props": {
     "order": 0
@@ -11901,7 +14097,8 @@
     "rounded": 4
    },
    "text": [
-    "4px corner radius, painted by tkwind"
+    "4px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-": {
@@ -11909,7 +14106,8 @@
     "rounded": 4
    },
    "text": [
-    "4px corner radius, painted by tkwind"
+    "4px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-2xl": {
@@ -11917,7 +14115,8 @@
     "rounded": 16
    },
    "text": [
-    "16px corner radius, painted by tkwind"
+    "16px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-3xl": {
@@ -11925,7 +14124,8 @@
     "rounded": 24
    },
    "text": [
-    "24px corner radius, painted by tkwind"
+    "24px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-full": {
@@ -11933,7 +14133,8 @@
     "rounded": 9999
    },
    "text": [
-    "Fully rounded corners, a pill shape, painted by tkwind"
+    "Fully rounded corners, a pill shape, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-lg": {
@@ -11941,7 +14142,8 @@
     "rounded": 8
    },
    "text": [
-    "8px corner radius, painted by tkwind"
+    "8px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-md": {
@@ -11949,7 +14151,8 @@
     "rounded": 6
    },
    "text": [
-    "6px corner radius, painted by tkwind"
+    "6px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-none": {
@@ -11965,7 +14168,8 @@
     "rounded": 2
    },
    "text": [
-    "2px corner radius, painted by tkwind"
+    "2px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "rounded-xl": {
@@ -11973,7 +14177,8 @@
     "rounded": 12
    },
    "text": [
-    "12px corner radius, painted by tkwind"
+    "12px corner radius, painted by tkwind",
+    "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
   "shadow": {
@@ -12044,6 +14249,566 @@
    },
    "text": [
     "A 4px raised bevel standing in for a shadow (Tk cannot draw real shadows)"
+   ]
+  },
+  "space-x-0": {
+   "props": {
+    "space_x": 0
+   },
+   "text": [
+    "0px between children side by side"
+   ]
+  },
+  "space-x-0.5": {
+   "props": {
+    "space_x": 2
+   },
+   "text": [
+    "2px between children side by side"
+   ]
+  },
+  "space-x-1": {
+   "props": {
+    "space_x": 4
+   },
+   "text": [
+    "4px between children side by side"
+   ]
+  },
+  "space-x-1.5": {
+   "props": {
+    "space_x": 6
+   },
+   "text": [
+    "6px between children side by side"
+   ]
+  },
+  "space-x-10": {
+   "props": {
+    "space_x": 40
+   },
+   "text": [
+    "40px between children side by side"
+   ]
+  },
+  "space-x-11": {
+   "props": {
+    "space_x": 44
+   },
+   "text": [
+    "44px between children side by side"
+   ]
+  },
+  "space-x-12": {
+   "props": {
+    "space_x": 48
+   },
+   "text": [
+    "48px between children side by side"
+   ]
+  },
+  "space-x-14": {
+   "props": {
+    "space_x": 56
+   },
+   "text": [
+    "56px between children side by side"
+   ]
+  },
+  "space-x-16": {
+   "props": {
+    "space_x": 64
+   },
+   "text": [
+    "64px between children side by side"
+   ]
+  },
+  "space-x-2": {
+   "props": {
+    "space_x": 8
+   },
+   "text": [
+    "8px between children side by side"
+   ]
+  },
+  "space-x-2.5": {
+   "props": {
+    "space_x": 10
+   },
+   "text": [
+    "10px between children side by side"
+   ]
+  },
+  "space-x-20": {
+   "props": {
+    "space_x": 80
+   },
+   "text": [
+    "80px between children side by side"
+   ]
+  },
+  "space-x-24": {
+   "props": {
+    "space_x": 96
+   },
+   "text": [
+    "96px between children side by side"
+   ]
+  },
+  "space-x-28": {
+   "props": {
+    "space_x": 112
+   },
+   "text": [
+    "112px between children side by side"
+   ]
+  },
+  "space-x-3": {
+   "props": {
+    "space_x": 12
+   },
+   "text": [
+    "12px between children side by side"
+   ]
+  },
+  "space-x-3.5": {
+   "props": {
+    "space_x": 14
+   },
+   "text": [
+    "14px between children side by side"
+   ]
+  },
+  "space-x-32": {
+   "props": {
+    "space_x": 128
+   },
+   "text": [
+    "128px between children side by side"
+   ]
+  },
+  "space-x-36": {
+   "props": {
+    "space_x": 144
+   },
+   "text": [
+    "144px between children side by side"
+   ]
+  },
+  "space-x-4": {
+   "props": {
+    "space_x": 16
+   },
+   "text": [
+    "16px between children side by side"
+   ]
+  },
+  "space-x-40": {
+   "props": {
+    "space_x": 160
+   },
+   "text": [
+    "160px between children side by side"
+   ]
+  },
+  "space-x-44": {
+   "props": {
+    "space_x": 176
+   },
+   "text": [
+    "176px between children side by side"
+   ]
+  },
+  "space-x-48": {
+   "props": {
+    "space_x": 192
+   },
+   "text": [
+    "192px between children side by side"
+   ]
+  },
+  "space-x-5": {
+   "props": {
+    "space_x": 20
+   },
+   "text": [
+    "20px between children side by side"
+   ]
+  },
+  "space-x-52": {
+   "props": {
+    "space_x": 208
+   },
+   "text": [
+    "208px between children side by side"
+   ]
+  },
+  "space-x-56": {
+   "props": {
+    "space_x": 224
+   },
+   "text": [
+    "224px between children side by side"
+   ]
+  },
+  "space-x-6": {
+   "props": {
+    "space_x": 24
+   },
+   "text": [
+    "24px between children side by side"
+   ]
+  },
+  "space-x-60": {
+   "props": {
+    "space_x": 240
+   },
+   "text": [
+    "240px between children side by side"
+   ]
+  },
+  "space-x-64": {
+   "props": {
+    "space_x": 256
+   },
+   "text": [
+    "256px between children side by side"
+   ]
+  },
+  "space-x-7": {
+   "props": {
+    "space_x": 28
+   },
+   "text": [
+    "28px between children side by side"
+   ]
+  },
+  "space-x-72": {
+   "props": {
+    "space_x": 288
+   },
+   "text": [
+    "288px between children side by side"
+   ]
+  },
+  "space-x-8": {
+   "props": {
+    "space_x": 32
+   },
+   "text": [
+    "32px between children side by side"
+   ]
+  },
+  "space-x-80": {
+   "props": {
+    "space_x": 320
+   },
+   "text": [
+    "320px between children side by side"
+   ]
+  },
+  "space-x-9": {
+   "props": {
+    "space_x": 36
+   },
+   "text": [
+    "36px between children side by side"
+   ]
+  },
+  "space-x-96": {
+   "props": {
+    "space_x": 384
+   },
+   "text": [
+    "384px between children side by side"
+   ]
+  },
+  "space-x-px": {
+   "props": {
+    "space_x": 1
+   },
+   "text": [
+    "1px between children side by side"
+   ]
+  },
+  "space-y-0": {
+   "props": {
+    "space_y": 0
+   },
+   "text": [
+    "0px between children stacked"
+   ]
+  },
+  "space-y-0.5": {
+   "props": {
+    "space_y": 2
+   },
+   "text": [
+    "2px between children stacked"
+   ]
+  },
+  "space-y-1": {
+   "props": {
+    "space_y": 4
+   },
+   "text": [
+    "4px between children stacked"
+   ]
+  },
+  "space-y-1.5": {
+   "props": {
+    "space_y": 6
+   },
+   "text": [
+    "6px between children stacked"
+   ]
+  },
+  "space-y-10": {
+   "props": {
+    "space_y": 40
+   },
+   "text": [
+    "40px between children stacked"
+   ]
+  },
+  "space-y-11": {
+   "props": {
+    "space_y": 44
+   },
+   "text": [
+    "44px between children stacked"
+   ]
+  },
+  "space-y-12": {
+   "props": {
+    "space_y": 48
+   },
+   "text": [
+    "48px between children stacked"
+   ]
+  },
+  "space-y-14": {
+   "props": {
+    "space_y": 56
+   },
+   "text": [
+    "56px between children stacked"
+   ]
+  },
+  "space-y-16": {
+   "props": {
+    "space_y": 64
+   },
+   "text": [
+    "64px between children stacked"
+   ]
+  },
+  "space-y-2": {
+   "props": {
+    "space_y": 8
+   },
+   "text": [
+    "8px between children stacked"
+   ]
+  },
+  "space-y-2.5": {
+   "props": {
+    "space_y": 10
+   },
+   "text": [
+    "10px between children stacked"
+   ]
+  },
+  "space-y-20": {
+   "props": {
+    "space_y": 80
+   },
+   "text": [
+    "80px between children stacked"
+   ]
+  },
+  "space-y-24": {
+   "props": {
+    "space_y": 96
+   },
+   "text": [
+    "96px between children stacked"
+   ]
+  },
+  "space-y-28": {
+   "props": {
+    "space_y": 112
+   },
+   "text": [
+    "112px between children stacked"
+   ]
+  },
+  "space-y-3": {
+   "props": {
+    "space_y": 12
+   },
+   "text": [
+    "12px between children stacked"
+   ]
+  },
+  "space-y-3.5": {
+   "props": {
+    "space_y": 14
+   },
+   "text": [
+    "14px between children stacked"
+   ]
+  },
+  "space-y-32": {
+   "props": {
+    "space_y": 128
+   },
+   "text": [
+    "128px between children stacked"
+   ]
+  },
+  "space-y-36": {
+   "props": {
+    "space_y": 144
+   },
+   "text": [
+    "144px between children stacked"
+   ]
+  },
+  "space-y-4": {
+   "props": {
+    "space_y": 16
+   },
+   "text": [
+    "16px between children stacked"
+   ]
+  },
+  "space-y-40": {
+   "props": {
+    "space_y": 160
+   },
+   "text": [
+    "160px between children stacked"
+   ]
+  },
+  "space-y-44": {
+   "props": {
+    "space_y": 176
+   },
+   "text": [
+    "176px between children stacked"
+   ]
+  },
+  "space-y-48": {
+   "props": {
+    "space_y": 192
+   },
+   "text": [
+    "192px between children stacked"
+   ]
+  },
+  "space-y-5": {
+   "props": {
+    "space_y": 20
+   },
+   "text": [
+    "20px between children stacked"
+   ]
+  },
+  "space-y-52": {
+   "props": {
+    "space_y": 208
+   },
+   "text": [
+    "208px between children stacked"
+   ]
+  },
+  "space-y-56": {
+   "props": {
+    "space_y": 224
+   },
+   "text": [
+    "224px between children stacked"
+   ]
+  },
+  "space-y-6": {
+   "props": {
+    "space_y": 24
+   },
+   "text": [
+    "24px between children stacked"
+   ]
+  },
+  "space-y-60": {
+   "props": {
+    "space_y": 240
+   },
+   "text": [
+    "240px between children stacked"
+   ]
+  },
+  "space-y-64": {
+   "props": {
+    "space_y": 256
+   },
+   "text": [
+    "256px between children stacked"
+   ]
+  },
+  "space-y-7": {
+   "props": {
+    "space_y": 28
+   },
+   "text": [
+    "28px between children stacked"
+   ]
+  },
+  "space-y-72": {
+   "props": {
+    "space_y": 288
+   },
+   "text": [
+    "288px between children stacked"
+   ]
+  },
+  "space-y-8": {
+   "props": {
+    "space_y": 32
+   },
+   "text": [
+    "32px between children stacked"
+   ]
+  },
+  "space-y-80": {
+   "props": {
+    "space_y": 320
+   },
+   "text": [
+    "320px between children stacked"
+   ]
+  },
+  "space-y-9": {
+   "props": {
+    "space_y": 36
+   },
+   "text": [
+    "36px between children stacked"
+   ]
+  },
+  "space-y-96": {
+   "props": {
+    "space_y": 384
+   },
+   "text": [
+    "384px between children stacked"
+   ]
+  },
+  "space-y-px": {
+   "props": {
+    "space_y": 1
+   },
+   "text": [
+    "1px between children stacked"
    ]
   },
   "text-2xl": {
@@ -12480,21 +15245,20 @@
   }
  },
  "counts": {
-  "candidates_rejected": 8949,
-  "classes": 1551
+  "candidates_rejected": 14064,
+  "classes": 1873
  },
- "generated_at": "2026-12-24T21:50:18+00:00",
+ "generated_at": "2026-12-27T20:40:04+00:00",
  "generated_from": {
-  "file": "tkwind-rounded-8ad5bdc1.py",
-  "sha256": "52303a3714a347a8e79a5c114d0cd1754f40a7848df3ebc32baca8282128344f"
+  "file": "tkwind.py",
+  "sha256": "1a8a5c9ef502b8ed0f60bf3b66306735fb361bca8e597ac3247fe0a78c00aa0b"
  },
  "generator": "tools/generate_classes.py",
  "source_features": {
-  "auto_padding": false,
+  "auto_padding": true,
   "rounded_paints": true
  },
- "source_version_in_file": "0.1.0",
- "tkwind_version": "0.1.1",
+ "tkwind_version": "0.1.5",
  "variants": {
   "breakpoints": [
    [
