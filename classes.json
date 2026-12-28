@@ -3983,6 +3983,102 @@
     "Border colour #09090b"
    ]
   },
+  "col-span-1": {
+   "props": {
+    "col_span": 1
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-10": {
+   "props": {
+    "col_span": 10
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-11": {
+   "props": {
+    "col_span": 11
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-12": {
+   "props": {
+    "col_span": 12
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-2": {
+   "props": {
+    "col_span": 2
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-3": {
+   "props": {
+    "col_span": 3
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-4": {
+   "props": {
+    "col_span": 4
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-5": {
+   "props": {
+    "col_span": 5
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-6": {
+   "props": {
+    "col_span": 6
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-7": {
+   "props": {
+    "col_span": 7
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-8": {
+   "props": {
+    "col_span": 8
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "col-span-9": {
+   "props": {
+    "col_span": 9
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
   "cursor-arrow": {
    "props": {
     "cursor": "arrow"
@@ -4077,6 +4173,14 @@
    },
    "text": [
     "The mouse cursor becomes watch over this widget"
+   ]
+  },
+  "describe": {
+   "props": {
+    "describe": true
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
    ]
   },
   "fg-amber-100": {
@@ -6443,6 +6547,122 @@
    },
    "text": [
     "1px gap between the children"
+   ]
+  },
+  "grid": {
+   "props": {
+    "grid": true
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-1": {
+   "props": {
+    "grid": true,
+    "grid_cols": 1
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-10": {
+   "props": {
+    "grid": true,
+    "grid_cols": 10
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-11": {
+   "props": {
+    "grid": true,
+    "grid_cols": 11
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-12": {
+   "props": {
+    "grid": true,
+    "grid_cols": 12
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-2": {
+   "props": {
+    "grid": true,
+    "grid_cols": 2
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-3": {
+   "props": {
+    "grid": true,
+    "grid_cols": 3
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-4": {
+   "props": {
+    "grid": true,
+    "grid_cols": 4
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-5": {
+   "props": {
+    "grid": true,
+    "grid_cols": 5
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-6": {
+   "props": {
+    "grid": true,
+    "grid_cols": 6
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-7": {
+   "props": {
+    "grid": true,
+    "grid_cols": 7
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-8": {
+   "props": {
+    "grid": true,
+    "grid_cols": 8
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "grid-cols-9": {
+   "props": {
+    "grid": true,
+    "grid_cols": 9
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
    ]
   },
   "h-0": {
@@ -14181,6 +14401,102 @@
     "On a widget that draws its own text, padding is raised to the radius when it is smaller, so text is never cut by the corner"
    ]
   },
+  "row-span-1": {
+   "props": {
+    "row_span": 1
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-10": {
+   "props": {
+    "row_span": 10
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-11": {
+   "props": {
+    "row_span": 11
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-12": {
+   "props": {
+    "row_span": 12
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-2": {
+   "props": {
+    "row_span": 2
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-3": {
+   "props": {
+    "row_span": 3
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-4": {
+   "props": {
+    "row_span": 4
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-5": {
+   "props": {
+    "row_span": 5
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-6": {
+   "props": {
+    "row_span": 6
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-7": {
+   "props": {
+    "row_span": 7
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-8": {
+   "props": {
+    "row_span": 8
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
+  "row-span-9": {
+   "props": {
+    "row_span": 9
+   },
+   "text": [
+    "Accepted by tkwind and kept on the style dict, with nothing to paint"
+   ]
+  },
   "shadow": {
    "props": {
     "border_color": "#e5e7eb",
@@ -15245,20 +15561,20 @@
   }
  },
  "counts": {
-  "candidates_rejected": 14064,
-  "classes": 1873
+  "candidates_rejected": 15796,
+  "classes": 1911
  },
- "generated_at": "2026-12-27T20:40:04+00:00",
+ "generated_at": "2026-12-28T12:42:08+00:00",
  "generated_from": {
   "file": "tkwind.py",
-  "sha256": "1a8a5c9ef502b8ed0f60bf3b66306735fb361bca8e597ac3247fe0a78c00aa0b"
+  "sha256": "46bf088fb445c6b12738d436138604f2863160a869f5ff6c8890a668b7d6c5e2"
  },
  "generator": "tools/generate_classes.py",
  "source_features": {
   "auto_padding": true,
   "rounded_paints": true
  },
- "tkwind_version": "0.1.5",
+ "tkwind_version": "0.2.1",
  "variants": {
   "breakpoints": [
    [
@@ -15280,6 +15596,7 @@
   ],
   "states": [
    "hover",
+   "focus",
    "disabled"
   ]
  }
